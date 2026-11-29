@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T05:22:45+00:00",
+"generated": "2026-11-29T05:20:03+00:00",
 "count": 2245,
 "by_code": {
 "forbidden": 392,
@@ -1478,8 +1478,8 @@
 "note": "HTTP 429 at https://www.pitt.k12.nc.us/cms/lib/NC01001178/Centricity/Domain/13/Agenda%2010.2.2017.pdf",
 "platform": "site",
 "url": "https://www.pitt.k12.nc.us/board/board-of-education",
-"attempts": 5,
-"last": "2026-11-26"
+"attempts": 6,
+"last": "2026-11-29"
 },
 {
 "nces_id": "634590",
@@ -20036,11 +20036,11 @@
 "state": "Arizona",
 "students": 1688,
 "code": "timeout",
-"note": "HTTPSConnectionPool(host='ww17.afprephigh.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:",
+"note": "HTTPSConnectionPool(host='ww17.afprephigh.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'",
 "platform": "site",
 "url": "https://ww17.afprephigh.org/",
-"attempts": 1,
-"last": "2026-11-27"
+"attempts": 2,
+"last": "2026-11-29"
 },
 {
 "nces_id": "630510",
@@ -20183,8 +20183,8 @@
 "note": "HTTPSConnectionPool(host='www.lawcosd.org', port=443): Max retries exceeded with url: /77401_2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail",
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2",
-"attempts": 1,
-"last": "2026-11-27"
+"attempts": 2,
+"last": "2026-11-29"
 },
 {
 "nces_id": "5510950",
