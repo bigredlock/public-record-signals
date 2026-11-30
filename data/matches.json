@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-29T05:19:57+00:00",
+"generated": "2026-11-30T05:34:50+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -69021,6 +69021,31 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (security)"
+},
+{
+"id": "6cf3a10be5b91de2",
+"district": "Leyden CHSD 212",
+"state": "Illinois",
+"nces_id": "1722740",
+"students": 3527,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.leyden212.org/uploaded/11-12-26_Regular_Mtg_Agenda.pdf",
+"page": 1,
+"title": "November 12, 2026 Board Meeting",
+"date": "2026-11-12",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "y of the Building Principal 3) 4:10 Fiscal and Business Management 4) 4:80 Accounting and Audits 5) 4:110 Transportation 6) 4:170 Safety 7) 5:10 Equal Employment Opportunity and Minority Recruitment 8) 5:80 Court Duty",
+"found": "2026-11-30",
+"page_hash": "fac6da891833",
+"seq": 6366,
+"group_key": "d9e990e0df86cf51",
+"text_hash": "fac6da891833",
+"disposition": "low",
+"reason": "generic words only (safety)"
 },
 {
 "id": "0906ed17f914ff81",

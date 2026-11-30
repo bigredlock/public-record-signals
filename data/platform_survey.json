@@ -78,7 +78,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "3630660": {
 "vendors": [
@@ -266,7 +266,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-28"
+"seen": "2026-11-30"
 },
 "3904914": {
 "vendors": [
@@ -280,47 +280,48 @@
 "civicplus_agendacenter",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2502160": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904682": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "509840": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3407170": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904877": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "5100180": {
 "vendors": [
-"boarddocs"
+"boarddocs",
+"youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1800480": {
 "vendors": [
@@ -333,39 +334,39 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "101720": {
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1734260": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "5504320": {
 "vendors": [
 "boarddocs",
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3624240": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1930240": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1906810": {
 "vendors": [
@@ -373,7 +374,7 @@
 "diligent",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1809630": {
 "vendors": [
@@ -381,13 +382,13 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3610950": {
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3416860": {
 "vendors": [
@@ -400,53 +401,53 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904807": {
 "vendors": [
 "boarddocs",
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1200720": {
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3905028": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "4023800": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2728080": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3602730": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904485": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "802190": {
 "vendors": [
@@ -454,39 +455,39 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2900590": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904576": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904381": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2700288": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2622320": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3904355": {
 "vendors": [
@@ -494,58 +495,58 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "802280": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1908730": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3606500": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "512960": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3700105": {
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2728380": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3414010": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "601560": {
 "vendors": [
 "google_drive",
 "onboard"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "4106930": {
 "vendors": [
@@ -564,26 +565,26 @@
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "5305310": {
 "vendors": [
 "boarddocs",
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1700320": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1734540": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "5102310": {
 "vendors": [
@@ -591,65 +592,65 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "4222530": {
 "vendors": [
 "boarddocs"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2608070": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "617430": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3405070": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "5103980": {
 "vendors": [
 "boarddocs",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3405580": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "3400779": {
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "2100360": {
 "vendors": [
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1920250": {
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-11"
+"seen": "2026-11-30"
 },
 "1807680": {
 "vendors": [
@@ -2755,7 +2756,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "4503900": {
 "vendors": [
@@ -3245,7 +3246,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "2507020": {
 "vendors": [
@@ -3471,7 +3472,7 @@
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "4821660": {
 "vendors": [
@@ -5770,7 +5771,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-27"
+"seen": "2026-11-30"
 },
 "2705790": {
 "vendors": [
@@ -6106,7 +6107,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "4814310": {
 "vendors": [
@@ -6127,7 +6128,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "628140": {
 "vendors": [
@@ -6186,7 +6187,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "4801400": {
 "vendors": [
@@ -6368,7 +6369,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "627060": {
 "vendors": [
@@ -6528,7 +6529,7 @@
 "vendors": [
 "google_drive"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "3413200": {
 "vendors": [
@@ -6617,7 +6618,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "2626010": {
 "vendors": [
@@ -10195,7 +10196,7 @@
 "google_drive",
 "simbli_eboard"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "631180": {
 "vendors": [
@@ -15735,7 +15736,7 @@
 "simbli_eboard",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "2507860": {
 "vendors": [
@@ -16950,7 +16951,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "602450": {
 "vendors": [
@@ -17036,7 +17037,7 @@
 "vendors": [
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "1737350": {
 "vendors": [
@@ -18616,7 +18617,7 @@
 "google_drive",
 "youtube"
 ],
-"seen": "2026-11-29"
+"seen": "2026-11-30"
 },
 "3403930": {
 "vendors": [
@@ -29018,18 +29019,24 @@
 "simbli_eboard"
 ],
 "seen": "2026-11-28"
+},
+"2620980": {
+"vendors": [
+"boardbook"
+],
+"seen": "2026-11-30"
 }
 },
 "summary": {
-"generated": "2026-11-29T05:19:45+00:00",
-"districts_surveyed": 4247,
+"generated": "2026-11-30T05:34:39+00:00",
+"districts_surveyed": 4248,
 "icp_districts_by_vendor": {
-"youtube": 2897,
+"youtube": 2898,
 "google_drive": 2780,
 "boarddocs": 830,
 "simbli_eboard": 604,
 "diligent": 311,
-"boardbook": 199,
+"boardbook": 200,
 "meetingdocs_other": 64,
 "swagit": 34,
 "granicus": 34,

@@ -1,11 +1,11 @@
 {
-"generated": "2026-11-29T05:20:03+00:00",
-"count": 2245,
+"generated": "2026-11-30T05:34:54+00:00",
+"count": 2246,
 "by_code": {
 "forbidden": 392,
 "no_reader_civicclerk": 3,
 "no_reader_eboard": 132,
-"robots": 466,
+"robots": 467,
 "site_blocked": 226,
 "no_reader_diligent": 50,
 "no_portal_found": 803,
@@ -884,8 +884,8 @@
 "note": "400 Client Error: 'Agenda Draft Status' or 'Agenda Status Not Vievable By The Public' is not setup in settings. Value should be greater than 0. for url: https://webapi.legistar.com/v1/ousd/events?$fil",
 "platform": "legistar",
 "url": "https://ousd.legistar.com",
-"attempts": 6,
-"last": "2026-11-27"
+"attempts": 7,
+"last": "2026-11-30"
 },
 {
 "nces_id": "638010",
@@ -4340,11 +4340,11 @@
 "state": "North Carolina",
 "students": 10451,
 "code": "rate_limited",
-"note": "HTTP 429 at https://www.wilsonschoolsnc.net/cms/lib/NC50010787/Centricity/Domain/97/Student%20Hearings%20in%20Closed%20Session%20Aug.%2014%202024.pdf",
+"note": "HTTP 429 at https://www.wilsonschoolsnc.net/cms/lib/NC50010787/Centricity/Domain/97/Special%20Board%20Meeting%20Aug%2014.pdf",
 "platform": "site",
 "url": "https://www.wilsonschoolsnc.net/about-us/board-of-education/overview",
-"attempts": 1,
-"last": "2026-11-27"
+"attempts": 2,
+"last": "2026-11-30"
 },
 {
 "nces_id": "624090",
@@ -20975,8 +20975,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/redhook/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/redhook/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-11"
+"attempts": 2,
+"last": "2026-11-30"
 },
 {
 "nces_id": "5400120",
@@ -21215,8 +21215,20 @@
 "note": "HTTP 403 at https://www.wmlcps.org/school_board/boarddocs",
 "platform": "site",
 "url": "https://www.wmlcps.org/school_board",
+"attempts": 2,
+"last": "2026-11-30"
+},
+{
+"nces_id": "3400759",
+"district": "BelovED Community Charter",
+"state": "New Jersey",
+"students": 1573,
+"code": "robots",
+"note": "robots.txt disallows https://www.belovedccs.org/board_admin/meeting_calendar___minutes",
+"platform": "site",
+"url": "https://www.belovedccs.org/board_admin/meeting_calendar___minutes",
 "attempts": 1,
-"last": "2026-11-11"
+"last": "2026-11-30"
 },
 {
 "nces_id": "1300090",
