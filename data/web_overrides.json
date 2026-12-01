@@ -17,17 +17,35 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.santarosaschools.org"
  },
+ "1300001": {
+  "added": "2026-12-01",
+  "district": "Troup County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.troup.org"
+ },
  "1300120": {
   "added": "2026-11-19",
   "district": "Atlanta Public Schools",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.atlantapublicschools.us"
  },
+ "1300290": {
+  "added": "2026-12-01",
+  "district": "Barrow County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.barrow.k12.ga.us"
+ },
  "1300420": {
   "added": "2026-11-24",
   "district": "Bibb County",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.bcsdk12.net"
+ },
+ "1300630": {
+  "added": "2026-12-01",
+  "district": "Bulloch County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.bulloch.k12.ga.us"
  },
  "1301020": {
   "added": "2026-11-19",
@@ -59,11 +77,23 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.dekalbschoolsga.org"
  },
+ "1301830": {
+  "added": "2026-12-01",
+  "district": "Dougherty County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.docoschools.org"
+ },
  "1301860": {
   "added": "2026-11-24",
   "district": "Douglas County",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.dcssga.org"
+ },
+ "1301980": {
+  "added": "2026-12-01",
+  "district": "Effingham County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.effinghamschools.com"
  },
  "1302130": {
   "added": "2026-11-24",
@@ -76,6 +106,12 @@
   "district": "Fulton County",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.fultonschools.org"
+ },
+ "1302400": {
+  "added": "2026-12-01",
+  "district": "Glynn County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.glynn.k12.ga.us"
  },
  "1302550": {
   "added": "2026-11-19",
@@ -95,6 +131,12 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.hcbe.net"
  },
+ "1302940": {
+  "added": "2026-12-01",
+  "district": "Jackson County",
+  "source": "weekly repair 2026-12-01: HubSpot domain + web search, district domain",
+  "web": "https://jacksonschoolsga.org"
+ },
  "1303870": {
   "added": "2026-11-19",
   "district": "Muscogee County",
@@ -113,11 +155,35 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.rcboe.org"
  },
+ "1304410": {
+  "added": "2026-12-01",
+  "district": "Rockdale County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.rockdaleschools.org"
+ },
+ "1305390": {
+  "added": "2026-12-01",
+  "district": "Walton County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.walton.k12.ga.us"
+ },
+ "1305700": {
+  "added": "2026-12-01",
+  "district": "Whitfield County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.wcsga.net"
+ },
  "1600360": {
   "added": "2026-11-24",
   "district": "BOISE INDEPENDENT DISTRICT",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.boiseschools.org"
+ },
+ "1600930": {
+  "added": "2026-12-01",
+  "district": "BONNEVILLE JOINT DISTRICT",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://d93schools.org"
  },
  "1602100": {
   "added": "2026-11-19",
@@ -125,11 +191,35 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.westada.org"
  },
+ "1602340": {
+  "added": "2026-12-01",
+  "district": "NAMPA SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.nsd131.org"
+ },
+ "1602640": {
+  "added": "2026-12-01",
+  "district": "POCATELLO DISTRICT",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.sd25.us"
+ },
  "1709930": {
   "added": "2026-11-19",
   "district": "Chicago Public Schools Dist 299",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.cps.edu"
+ },
+ "1810290": {
+  "added": "2026-12-01",
+  "district": "South Bend Community School Corp",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.sb.school"
+ },
+ "2102490": {
+  "added": "2026-12-01",
+  "district": "Hardin County",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.hardin.kyschools.us"
  },
  "2200090": {
   "added": "2026-11-24",
@@ -173,6 +263,12 @@
   "source": "weekly repair 2026-11-24: replaced failed override via web search",
   "web": "https://lpssonline.com"
  },
+ "2200900": {
+  "added": "2026-12-01",
+  "district": "Lafourche Parish",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.mylpsd.com"
+ },
  "2201020": {
   "added": "2026-11-24",
   "district": "Livingston Parish",
@@ -197,11 +293,29 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.tangischools.org"
  },
+ "2201740": {
+  "added": "2026-12-01",
+  "district": "Terrebonne Parish",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.tpsd.org"
+ },
  "2628560": {
   "added": "2026-11-24",
   "district": "Plymouth-Canton Community Schools",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.pccsk12.com"
+ },
+ "2634260": {
+  "added": "2026-12-01",
+  "district": "Troy School District",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.troy.k12.mi.us"
+ },
+ "3170110": {
+  "added": "2026-12-01",
+  "district": "ELKHORN PUBLIC SCHOOLS",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.elkhornweb.org"
  },
  "3172840": {
   "added": "2026-11-19",
@@ -221,11 +335,41 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.ops.org"
  },
+ "3175270": {
+  "added": "2026-12-01",
+  "district": "PAPILLION LA VISTA COMMUNITY SCHOOLS",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.plcschools.org"
+ },
+ "3304590": {
+  "added": "2026-12-01",
+  "district": "Manchester School District",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.mansd.org"
+ },
+ "3416290": {
+  "added": "2026-12-01",
+  "district": "Trenton Public School District",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.trentonk12.org"
+ },
+ "3703270": {
+  "added": "2026-12-01",
+  "district": "Nash County Public Schools",
+  "source": "weekly repair 2026-12-01: web search, district domain (NCES had typo ww.)",
+  "web": "https://www.ncpschools.net"
+ },
  "3703450": {
   "added": "2026-11-24",
   "district": "Onslow County Schools",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.onslow.k12.nc.us"
+ },
+ "3904384": {
+  "added": "2026-12-01",
+  "district": "Dayton City",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.dps.k12.oh.us"
  },
  "406330": {
   "added": "2026-11-24",
@@ -236,8 +380,8 @@
  "408800": {
   "added": "2026-11-24",
   "district": "Tucson Unified District (4403)",
-  "source": "weekly repair 2026-11-24: web search, district domain",
-  "web": "https://www.tusd1.org"
+  "source": "weekly repair 2026-12-01: web search: Governing Board site on district domain (tusd1.org failed HTTPError)",
+  "web": "https://govboard.tusd1.org"
  },
  "4400900": {
   "added": "2026-11-24",
@@ -269,6 +413,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.pfisd.net"
  },
+ "4837020": {
+  "added": "2026-12-01",
+  "district": "RICHARDSON ISD",
+  "source": "weekly repair 2026-12-01: web search, district domain (risd.org timed out)",
+  "web": "https://web.risd.org"
+ },
  "4900480": {
   "added": "2026-11-19",
   "district": "Kane District",
@@ -282,6 +432,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.npsk12.com"
  },
+ "5103000": {
+  "added": "2026-12-01",
+  "district": "Portsmouth City Public Schools",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.ppsk12.us"
+ },
  "5300300": {
   "added": "2026-11-24",
   "district": "Auburn School District",
@@ -294,6 +450,18 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://bsd405.org"
  },
+ "5301080": {
+  "added": "2026-12-01",
+  "district": "Central Kitsap School District",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.ckschools.org"
+ },
+ "5301410": {
+  "added": "2026-12-01",
+  "district": "Clover Park School District",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.cloverpark.k12.wa.us"
+ },
  "5302400": {
   "added": "2026-11-24",
   "district": "Edmonds School District",
@@ -305,6 +473,12 @@
   "district": "Kent School District",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.kent.k12.wa.us"
+ },
+ "5305850": {
+  "added": "2026-12-01",
+  "district": "North Thurston Public Schools",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.ntps.org"
  },
  "5306570": {
   "added": "2026-11-24",
@@ -336,6 +510,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://kcs.kana.k12.wv.us"
  },
+ "5401620": {
+  "added": "2026-12-01",
+  "district": "Wood County Schools",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.woodcountyschoolswv.com"
+ },
  "5509600": {
   "added": "2026-11-19",
   "district": "Milwaukee School District",
@@ -353,5 +533,11 @@
   "district": "Santa Ana Unified",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.sausd.us"
+ },
+ "641280": {
+  "added": "2026-12-01",
+  "district": "Walnut Valley Unified",
+  "source": "weekly repair 2026-12-01: web search, district domain",
+  "web": "https://www.wvusd.org"
  }
 }
