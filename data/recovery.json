@@ -1,18 +1,18 @@
 {
-"generated": "2026-11-30T05:34:54+00:00",
-"count": 2246,
+"generated": "2026-12-01T06:34:11+00:00",
+"count": 2252,
 "by_code": {
-"forbidden": 392,
+"forbidden": 393,
 "no_reader_civicclerk": 3,
 "no_reader_eboard": 132,
-"robots": 467,
+"robots": 468,
 "site_blocked": 226,
 "no_reader_diligent": 50,
 "no_portal_found": 803,
-"bot_wall": 158,
+"bot_wall": 160,
 "error": 1,
 "rate_limited": 2,
-"not_found": 9,
+"not_found": 11,
 "no_reader_granicus": 1,
 "timeout": 2
 },
@@ -23,11 +23,11 @@
 "state": "California",
 "students": 408026,
 "code": "forbidden",
-"note": "HTTP 403 at https://www.lausd.org/apps/events/2026/11/17/49059082/?REC_ID=49059082&id=0",
+"note": "HTTP 403 at https://www.lausd.org/boe",
 "platform": "site",
 "url": "https://www.lausd.org/boe",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1201440",
@@ -74,8 +74,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/tn/scsk12/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/tn/scsk12/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1201080",
@@ -153,8 +153,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/tx/austinisd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/tx/austinisd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5509600",
@@ -189,8 +189,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/lbusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/lbusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1201920",
@@ -333,8 +333,8 @@
 "note": "HTTP 403 at http://ccsd.sharpschool.net/UserFiles/Servers/Server_2973281/File/Commitee/AFAGENDA20170606%20(REVISED).pdf",
 "platform": "site",
 "url": "https://www.ccsdschools.com/board-of-education",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600098",
@@ -388,8 +388,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nc/ccsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nc/ccsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "634410",
@@ -400,8 +400,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/sfusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/sfusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2601103",
@@ -412,8 +412,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/mi/detroit/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/mi/detroit/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4502490",
@@ -424,8 +424,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/sc/horry/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/sc/horry/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2200840",
@@ -460,8 +460,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/columbus/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/columbus/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1201260",
@@ -496,8 +496,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/sbcusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/sbcusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "609030",
@@ -520,8 +520,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/khsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/khsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "200180",
@@ -532,8 +532,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ak/asdk12/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ak/asdk12/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600087",
@@ -592,8 +592,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nc/ucps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nc/ucps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "408800",
@@ -623,8 +623,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/sc/berkeley/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/sc/berkeley/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1602100",
@@ -654,8 +654,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/aurora/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/aurora/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600100",
@@ -738,8 +738,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ut/washk12/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ut/washk12/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1200510",
@@ -824,8 +824,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/cps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/cps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "806900",
@@ -836,8 +836,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/adams12/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/adams12/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600122",
@@ -896,8 +896,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/susd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/susd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "614400",
@@ -920,8 +920,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/fusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/fusd/board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4022770",
@@ -932,8 +932,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ok/okcps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ok/okcps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600088",
@@ -987,8 +987,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nc/dpsnc/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nc/dpsnc/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600153",
@@ -1011,8 +1011,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/vsba/scpsva/Board.nsf/pfiles/DXHPBG63D1CD/$file/2026%20CIP%20ADVISORY%20COMMITEE%20PRESENTATION.pdf",
 "platform": "site",
 "url": "https://www.staffordschools.net/about-us/school-board",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1304020",
@@ -1042,8 +1042,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/lwsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/lwsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1302880",
@@ -1097,8 +1097,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/buffalo/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/buffalo/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1908970",
@@ -1219,8 +1219,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/sc/rsd2/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/sc/rsd2/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1301410",
@@ -1250,8 +1250,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/bcsdca/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/bcsdca/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "802490",
@@ -1262,8 +1262,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/bvsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/bvsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5100270",
@@ -1274,8 +1274,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/vsba/arlington/Board.nsf/files/DSXLGV564A5E/$file/B-3.6.30%20School%20Board%20Advisory%20Councils.pdf",
 "platform": "site",
 "url": "https://www.apsva.us/advisory-councils/",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1302610",
@@ -1346,8 +1346,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/ipsd/Board.nsf/files/DBDJV34EF4B5/$file/WV%20NV%20Birk%20Early%20Design_REV1.pdf",
 "platform": "site",
 "url": "https://www.ipsd.org/",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3407830",
@@ -1358,8 +1358,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nj/jcps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nj/jcps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600086",
@@ -1382,8 +1382,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/d49/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/d49/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "611110",
@@ -1442,8 +1442,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wi/mmsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wi/mmsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3703330",
@@ -1526,8 +1526,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/olenoh/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/olenoh/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "628650",
@@ -1605,8 +1605,8 @@
 "note": "HTTP 403 at http://rialto-ca.schoolloop.com/file/1516954812366/1563002528876/657094212604748467.pdf",
 "platform": "site",
 "url": "https://www.rialto.k12.ca.us/our-board/agendas-minutes",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1301500",
@@ -1641,8 +1641,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/hemetusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/hemetusd/board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2400660",
@@ -1653,8 +1653,8 @@
 "note": "404 Client Error: Not Found for url: https://www.wcpsmd.com/school-board/board-meetings",
 "platform": "site",
 "url": "https://www.wcpsmd.com/school-board/board-meetings",
-"attempts": 2,
-"last": "2026-11-23"
+"attempts": 3,
+"last": "2026-12-01"
 },
 {
 "nces_id": "633860",
@@ -1689,8 +1689,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/downey/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/downey/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5302820",
@@ -1701,8 +1701,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/fwsd210/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/fwsd210/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "803060",
@@ -1713,8 +1713,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/d11/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/d11/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2200270",
@@ -1744,8 +1744,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/rochny/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/rochny/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3904480",
@@ -1756,8 +1756,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/swcsoh/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/swcsoh/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4503360",
@@ -1768,8 +1768,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/sc/rcsd1/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/sc/rcsd1/board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "613890",
@@ -1804,8 +1804,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/in/evsc/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/in/evsc/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "640150",
@@ -1859,8 +1859,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/tps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/tps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5103240",
@@ -1868,11 +1868,11 @@
 "state": "Virginia",
 "students": 20962,
 "code": "forbidden",
-"note": "HTTP 403 at https://www.rvaschools.net/school-board-policies",
+"note": "HTTP 403 at https://www.rvaschools.net/boarddocs",
 "platform": "site",
 "url": "https://www.rvaschools.net/258090_3",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "100390",
@@ -1895,8 +1895,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/tn/wcschools/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/tn/wcschools/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "600027",
@@ -1943,8 +1943,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wv/berkeley/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wv/berkeley/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "611820",
@@ -1955,8 +1955,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/esuhsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/esuhsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600120",
@@ -1979,8 +1979,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/pghboe/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/pghboe/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "200510",
@@ -2087,8 +2087,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/smusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/smusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5303930",
@@ -2111,8 +2111,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ct/nhps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ct/nhps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1303930",
@@ -2147,8 +2147,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wi/gbapsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wi/gbapsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "629580",
@@ -2183,8 +2183,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/lakota/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/lakota/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "628470",
@@ -2255,8 +2255,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nj/edisontsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nj/edisontsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1200240",
@@ -2291,8 +2291,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/dublin/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/dublin/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4205310",
@@ -2303,8 +2303,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/cbuc/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/cbuc/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4101980",
@@ -2327,8 +2327,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/mi/aaps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/mi/aaps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4202280",
@@ -2339,8 +2339,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/alen/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/alen/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1730270",
@@ -2351,8 +2351,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/oswego308/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/il/oswego308/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2908370",
@@ -2375,8 +2375,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/reading/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/reading/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "629490",
@@ -2387,8 +2387,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/pvusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/pvusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "102100",
@@ -2411,8 +2411,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/guhsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/guhsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "609620",
@@ -2495,8 +2495,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ct/stamford/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ct/stamford/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1812810",
@@ -2507,8 +2507,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/in/wayne/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/in/wayne/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "626640",
@@ -2531,8 +2531,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/naperville203/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/il/naperville203/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3416290",
@@ -2567,8 +2567,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/salinas/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/salinas/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5310110",
@@ -2579,8 +2579,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/yakima/Board.nsf/files/DYVQWS6B545D/$file/October%202026%20Bond%20Construction%20Update.pdf",
 "platform": "site",
 "url": "https://www.ysd7.org/",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "616325",
@@ -2591,8 +2591,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/hlpusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/hlpusd/board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "625150",
@@ -2629,18 +2629,6 @@
 "url": "",
 "attempts": 0,
 "last": "2026-11-07"
-},
-{
-"nces_id": "3900180",
-"district": "Ohio Virtual Academy",
-"state": "Ohio",
-"students": 15339,
-"code": "forbidden",
-"note": "HTTP 403 at https://ohva.k12.com/about-our-school/school-board/",
-"platform": "site",
-"url": "https://ohva.k12.com/about-our-school/school-board/",
-"attempts": 1,
-"last": "2026-11-16"
 },
 {
 "nces_id": "1300290",
@@ -2699,8 +2687,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/cvsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/cvsd/board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "408850",
@@ -2711,8 +2699,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/az/vail/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/az/vail/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "628250",
@@ -2723,8 +2711,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/oside/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/oside/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5307230",
@@ -2735,8 +2723,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/rpswa/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/rpswa/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3600084",
@@ -2771,8 +2759,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/d365u/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/il/d365u/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2905310",
@@ -2819,8 +2807,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/nlmusd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/nlmusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1301980",
@@ -2855,8 +2843,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/va/fcpsva/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/va/fcpsva/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4703780",
@@ -2891,8 +2879,8 @@
 "note": "HTTP 403 at https://esb.k12albemarle.org/Reference_Library/ESB_Policies_and_Regulations/Policies//BBA.pdf",
 "platform": "site",
 "url": "https://www.k12albemarle.org/school-board",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4900390",
@@ -2903,8 +2891,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ut/ironcsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ut/ironcsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "641280",
@@ -2987,8 +2975,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/ceres/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/ceres/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2616440",
@@ -2999,8 +2987,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/mi/grand/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/mi/grand/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1741250",
@@ -3011,8 +2999,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/wps60/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/il/wps60/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "600017",
@@ -3059,8 +3047,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/cusdk8/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/cusdk8/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "600158",
@@ -3083,8 +3071,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/az/azcsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/az/azcsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2200900",
@@ -3155,8 +3143,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/down/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/down/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4702580",
@@ -3251,8 +3239,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/beth/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/beth/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5300380",
@@ -3263,8 +3251,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/bgps/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/bgps/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1302400",
@@ -3335,8 +3323,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/cdsd/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/cdsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "2508430",
@@ -3359,8 +3347,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/il/thsd211/Board.nsf/Public",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/il/thsd211/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "604290",
@@ -10439,8 +10427,8 @@
 "note": "404 Client Error: Not Found for url: https://www.mtps.org/apps/pages/index.jsp?uREC_ID=807355&type=d&pREC_ID=2671250",
 "platform": "site",
 "url": "https://www.mtps.org/apps/pages/index.jsp?uREC_ID=807355&type=d&pREC_ID=2671250",
-"attempts": 1,
-"last": "2026-11-23"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4226390",
@@ -12851,8 +12839,8 @@
 "note": "404 Client Error: Not Found for url: https://www.edgewoodschools.com/board-of-education",
 "platform": "site",
 "url": "https://www.edgewoodschools.com/board-of-education",
-"attempts": 1,
-"last": "2026-11-23"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "616080",
@@ -20039,8 +20027,8 @@
 "note": "HTTPSConnectionPool(host='ww17.afprephigh.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'",
 "platform": "site",
 "url": "https://ww17.afprephigh.org/",
-"attempts": 2,
-"last": "2026-11-29"
+"attempts": 3,
+"last": "2026-12-01"
 },
 {
 "nces_id": "630510",
@@ -20183,8 +20171,8 @@
 "note": "HTTPSConnectionPool(host='www.lawcosd.org', port=443): Max retries exceeded with url: /77401_2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail",
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2",
-"attempts": 2,
-"last": "2026-11-29"
+"attempts": 3,
+"last": "2026-12-01"
 },
 {
 "nces_id": "5510950",
@@ -21339,6 +21327,18 @@
 "last": "2026-11-20"
 },
 {
+"nces_id": "5101690",
+"district": "Grayson County Public Schools",
+"state": "Virginia",
+"students": 1561,
+"code": "not_found",
+"note": "404 Client Error: Not Found for url: https://www.grayson.k12.va.us/school-board-boe-f45e06f7",
+"platform": "site",
+"url": "https://www.grayson.k12.va.us/school-board-boe-f45e06f7",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "3302340",
 "district": "Claremont School District",
 "state": "New Hampshire",
@@ -21459,6 +21459,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "1800960",
+"district": "Brown County School Corporation",
+"state": "Indiana",
+"students": 1549,
+"code": "forbidden",
+"note": "HTTP 403 at https://browncountyschools.com/about-bcs/district-info-school-board/",
+"platform": "site",
+"url": "https://browncountyschools.com/",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "1810590",
 "district": "South Vermillion Com Sch Corp",
 "state": "Indiana",
@@ -21567,6 +21579,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "1715480",
+"district": "Forest Ridge SD 142",
+"state": "Illinois",
+"students": 1539,
+"code": "robots",
+"note": "robots.txt disallows https://4.files.edl.io/52a3/11/18/26/155730-de9bffcd-4880-4c62-b1ef-d2d0c31ceb12.pdf",
+"platform": "site",
+"url": "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1754963&type=d&pREC_ID=1935811",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "4008040",
 "district": "CLEVELAND",
 "state": "Oklahoma",
@@ -21591,6 +21615,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "642560",
+"district": "Willits Unified",
+"state": "California",
+"students": 1534,
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030296 | fallback: Blocked",
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030296",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "2003300",
 "district": "Labette County",
 "state": "Kansas",
@@ -21613,6 +21649,18 @@
 "url": "https://eagleridge-academy.community.diligentoneplatform.com/Portal/\\\\\\",
 "attempts": 0,
 "last": "2026-11-10"
+},
+{
+"nces_id": "4220250",
+"district": "Richland SD",
+"state": "Pennsylvania",
+"students": 1531,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.richlandsd.com/apps/events/2026/12/1/36063889/?REC_ID=36063889&id=0",
+"platform": "site",
+"url": "https://www.richlandsd.com/apps/events/2026/12/1/36063889/?REC_ID=36063889&id=0",
+"attempts": 1,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1705310",
@@ -21735,6 +21783,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "639180",
+"district": "Thermalito Union Elementary",
+"state": "California",
+"students": 1515,
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031141 | fallback: HTTPError",
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031141",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "1600060",
 "district": "AMERICAN FALLS JOINT DISTRICT",
 "state": "Idaho",
@@ -21815,8 +21875,8 @@
 "note": "HTTP 403 at https://www.dunmoreschooldistrict.net/district/school_board_policies",
 "platform": "site",
 "url": "https://www.dunmoreschooldistrict.net/school_board",
-"attempts": 1,
-"last": "2026-11-11"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "3502070",
@@ -21867,6 +21927,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "4200051",
+"district": "Mathematics Science & Technology Community CS",
+"state": "Pennsylvania",
+"students": 1502,
+"code": "not_found",
+"note": "404 Client Error: Not Found for url: https://www.mastschools.org/o/masti/page/boardmeetingstream",
+"platform": "site",
+"url": "https://www.mastschools.org/o/masti/page/boardmeetingstream",
+"attempts": 1,
+"last": "2026-12-01"
+},
+{
 "nces_id": "3418330",
 "district": "Woodstown-Pilesgrove Regional School District",
 "state": "New Jersey",
@@ -21899,8 +21971,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/waterloocsd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/waterloocsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-11"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "4821810",
@@ -22007,8 +22079,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/visd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/visd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "103150",
@@ -22031,8 +22103,8 @@
 "note": "HTTP 403 at https://www.crcsd.org/297859_2",
 "platform": "site",
 "url": "https://www.crcsd.org/board-of-education",
-"attempts": 1,
-"last": "2026-11-16"
+"attempts": 2,
+"last": "2026-12-01"
 },
 {
 "nces_id": "1733870",
