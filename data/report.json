@@ -1,64 +1,62 @@
 {
-"generated": "2026-12-01T06:34:08+00:00",
-"run_id": "20261201T041352Z",
+"generated": "2026-12-02T06:49:44+00:00",
+"run_id": "20261202T042928Z",
 "status": "partial",
-"last_agenda_run": "2026-12-01",
-"districts_read": 149,
-"new_matches": 57,
-"feed_size": 4231,
-"walked_total": 5751,
-"checked_last_7_days": 2513,
-"failed_total": 1037,
-"deferred": 292,
+"last_agenda_run": "2026-12-02",
+"districts_read": 202,
+"new_matches": 26,
+"feed_size": 4253,
+"walked_total": 5755,
+"checked_last_7_days": 1625,
+"failed_total": 1082,
+"deferred": 549,
 "ledger": {
-"records": 6423,
-"review": 1125,
+"records": 6449,
+"review": 1129,
 "changed": 3,
-"low": 3103,
-"duplicate": 2192,
-"groups": 4032,
-"next_seq": 6424
+"low": 3121,
+"duplicate": 2196,
+"groups": 4052,
+"next_seq": 6450
 },
 "counts": {
-"classified": 0,
-"discovered": 545,
-"queued": 545,
-"failed": 104,
-"failed_forbidden": 94,
-"failed_not_found": 5,
-"fetched": 149,
-"parsed_matches": 347,
-"new_records": 57,
-"disp_low": 34,
-"duplicated": 302,
-"failed_timeout": 2,
-"fallback_reads": 23,
-"disp_changed": 1,
-"qualified": 11,
-"failed_robots": 1,
-"failed_bot_wall": 2,
-"disp_review": 10,
-"disp_duplicate": 12,
-"deferred": 292,
+"classified": 32,
+"discovered": 808,
+"queued": 808,
+"failed": 57,
+"failed_forbidden": 47,
+"failed_bot_wall": 8,
+"fetched": 202,
+"fallback_reads": 24,
+"parsed_matches": 277,
+"duplicated": 255,
+"failed_not_found": 1,
+"new_records": 26,
+"disp_low": 18,
+"disp_duplicate": 4,
+"disp_review": 4,
+"qualified": 4,
+"failed_timeout": 1,
+"deferred": 549,
 "not_queued": 0,
 "money_matches": 131
 },
 "sources": {
 "classify": {
-"last_attempted": "2026-12-01T04:13:52+00:00",
-"last_success": "2026-12-01T04:13:52+00:00"
+"last_attempted": "2026-12-02T04:29:31+00:00",
+"last_success": "2026-12-02T04:29:31+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-01T06:33:53+00:00",
+"last_attempted": "2026-12-02T06:49:28+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-01T06:34:01+00:00",
-"last_success": "2026-12-01T06:34:01+00:00"
+"last_attempted": "2026-12-02T06:49:37+00:00",
+"last_success": "2026-12-02T06:49:37+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-01T06:34:04+00:00",
-"last_success": "2026-12-01T06:34:04+00:00"
+"last_attempted": "2026-12-02T06:49:40+00:00",
+"last_success": "2026-12-02T06:49:40+00:00"
 }
 },
 "blocked": [
@@ -831,11 +829,11 @@
 },
 {
 "nces_id": "3700012",
-"code": "rate_limited",
-"note": "HTTP 429 at https://www.pitt.k12.nc.us/cms/lib/NC01001178/Centricity/Domain/13/Agenda%2010.2.2017.pdf",
-"attempts": 6,
-"last": "2026-11-29",
-"retry_after": "2026-12-01",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.pitt.k12.nc.us/board/board-of-education",
+"attempts": 7,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
 "district": "Pitt County Schools",
 "state": "North Carolina",
 "students": 24470,
@@ -1649,6 +1647,19 @@
 "url": "https://go.boarddocs.com/ca/cusdk8/Board.nsf/Public"
 },
 {
+"nces_id": "4820190",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.fsisd.net/about-fsisd/school-board",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "FORT STOCKTON ISD",
+"state": "Texas",
+"students": 13480,
+"platform": "site",
+"url": "https://www.fsisd.net/about-fsisd/school-board"
+},
+{
 "nces_id": "401680",
 "code": "forbidden",
 "note": "HTTP 403 at https://go.boarddocs.com/az/azcsd/Board.nsf/Public",
@@ -2364,6 +2375,19 @@
 "url": "https://www.brandywineschools.org/about/school-board"
 },
 {
+"nces_id": "3412930",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.paps.net/board-of-education/overview",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Perth Amboy Public School District",
+"state": "New Jersey",
+"students": 10220,
+"platform": "site",
+"url": "https://www.paps.net/board-of-education/overview"
+},
+{
 "nces_id": "629610",
 "code": "forbidden",
 "note": "HTTP 403 at https://go.boarddocs.com/ca/pausd/Board.nsf/Public",
@@ -2635,35 +2659,9 @@
 "students": 9429,
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/casdpa/Board.nsf/Public"
-},
-{
-"nces_id": "5306180",
-"code": "forbidden",
-"note": "HTTP 403 at https://go.boarddocs.com/wa/osd111/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-22",
-"retry_after": "2026-12-06",
-"district": "Olympia School District",
-"state": "Washington",
-"students": 9386,
-"platform": "boarddocs",
-"url": "https://go.boarddocs.com/wa/osd111/Board.nsf/Public"
-},
-{
-"nces_id": "5400510",
-"code": "forbidden",
-"note": "HTTP 403 at https://go.boarddocs.com/wv/harrison/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-22",
-"retry_after": "2026-12-06",
-"district": "Harrison County Schools",
-"state": "West Virginia",
-"students": 9358,
-"platform": "boarddocs",
-"url": "https://go.boarddocs.com/wv/harrison/Board.nsf/Public"
 }
 ],
-"blocked_count": 863,
+"blocked_count": 900,
 "errors": [
 {
 "nces_id": "3701500",
@@ -4421,6 +4419,19 @@
 "url": "https://www.edgewoodschools.com/board-of-education"
 },
 {
+"nces_id": "610440",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030748 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Cypress Elementary",
+"state": "California",
+"students": 3272,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030748"
+},
+{
 "nces_id": "637890",
 "code": "bot_wall",
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030456 | fallback: Blocked",
@@ -4432,6 +4443,19 @@
 "students": 3193,
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030456"
+},
+{
+"nces_id": "1907590",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=150080 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Clear Creek Amana Comm School District",
+"state": "Iowa",
+"students": 3156,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=150080"
 },
 {
 "nces_id": "632640",
@@ -4447,12 +4471,25 @@
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030379"
 },
 {
+"nces_id": "622800",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030307 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Los Gatos-Saratoga Union High",
+"state": "California",
+"students": 3084,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030307"
+},
+{
 "nces_id": "634290",
 "code": "not_found",
 "note": "404 Client Error: Not Found for url: https://www.scsdk8.org/apps/pages/School_Board_Election_Information",
-"attempts": 1,
-"last": "2026-11-24",
-"retry_after": "2026-12-01",
+"attempts": 2,
+"last": "2026-12-02",
+"retry_after": "2026-12-09",
 "district": "San Carlos Elementary",
 "state": "California",
 "students": 2877,
@@ -4614,19 +4651,6 @@
 "students": 2269,
 "platform": "site",
 "url": "https://www.bsd44.org/school-board"
-},
-{
-"nces_id": "3904352",
-"code": "not_found",
-"note": "404 Client Error: Not Found for url: https://www.athenscsd.org/quick-links/board-of-education",
-"attempts": 1,
-"last": "2026-11-24",
-"retry_after": "2026-12-01",
-"district": "Athens City School District",
-"state": "Ohio",
-"students": 2267,
-"platform": "site",
-"url": "https://www.athenscsd.org/quick-links/board-of-education"
 },
 {
 "nces_id": "637560",
@@ -4900,6 +4924,84 @@
 "students": 1502,
 "platform": "site",
 "url": "https://www.mastschools.org/o/masti/page/boardmeetingstream"
+},
+{
+"nces_id": "630360",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030634 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Pierce Joint Unified",
+"state": "California",
+"students": 1447,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030634"
+},
+{
+"nces_id": "3625290",
+"code": "timeout",
+"note": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-03",
+"district": "RYE NECK UNION FREE SCHOOL DISTRICT",
+"state": "New York",
+"students": 1437,
+"platform": "site",
+"url": "http://www.ryeneck.k12.ny.us/"
+},
+{
+"nces_id": "600116",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030585 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Chawanakee Unified",
+"state": "California",
+"students": 1409,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030585"
+},
+{
+"nces_id": "1908310",
+"code": "bot_wall",
+"note": "bot protection page at https://www.crestonschools.org/37535_2",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Creston Comm School District",
+"state": "Iowa",
+"students": 1348,
+"platform": "site",
+"url": "https://www.crestonschools.org/37535_2"
+},
+{
+"nces_id": "507320",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032257 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "HARMONY GROVE SCHOOL DISTRICT (Saline)",
+"state": "Arkansas",
+"students": 1269,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032257"
+},
+{
+"nces_id": "1913470",
+"code": "bot_wall",
+"note": "bot protection page at https://www.hdcsd.org/326046_2",
+"attempts": 1,
+"last": "2026-12-02",
+"retry_after": "2026-12-16",
+"district": "Hampton-Dumont Comm School District",
+"state": "Iowa",
+"students": 1268,
+"platform": "site",
+"url": "https://www.hdcsd.org/board-of-education"
 },
 {
 "nces_id": "5601700",
