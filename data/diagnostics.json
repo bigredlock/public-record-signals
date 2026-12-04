@@ -1,10 +1,10 @@
 {
-"generated": "2026-12-03T06:55:52+00:00",
+"generated": "2026-12-04T06:06:15+00:00",
 "by_code": {
-"forbidden": 594,
+"forbidden": 596,
 "robots": 470,
 "error": 1,
-"not_found": 10,
+"not_found": 9,
 "bot_wall": 172,
 "timeout": 4
 },
@@ -468,9 +468,9 @@
 "nces_id": "2200840",
 "code": "forbidden",
 "note": "HTTP 403 at https://go.boarddocs.com/la/jppss/Board.nsf/Public | fallback: Blocked",
-"attempts": 1,
-"last": "2026-11-19",
-"retry_after": "2026-12-03",
+"attempts": 2,
+"last": "2026-12-04",
+"retry_after": "2026-12-18",
 "district": "Jefferson Parish",
 "state": "Louisiana",
 "students": 46790,
@@ -520,9 +520,9 @@
 "nces_id": "1201260",
 "code": "forbidden",
 "note": "HTTP 403 at https://www.marionschools.net/school_board/agendas_minutes",
-"attempts": 1,
-"last": "2026-11-19",
-"retry_after": "2026-12-03",
+"attempts": 2,
+"last": "2026-12-04",
+"retry_after": "2026-12-18",
 "district": "MARION",
 "state": "Florida",
 "students": 46352,
@@ -9579,11 +9579,11 @@
 },
 {
 "nces_id": "2512270",
-"code": "not_found",
-"note": "404 Client Error: Not Found for url: https://www.wellesleyps.org/schoolcommittee/minutes-archive/agendas-presentations-minutes-2026-27/",
-"attempts": 2,
-"last": "2026-11-26",
-"retry_after": "2026-12-03",
+"code": "forbidden",
+"note": "HTTP 403 at https://wellesleyps.org/schoolcommittee/minutes-archive/agendas-presentations-minutes-2026-27/",
+"attempts": 3,
+"last": "2026-12-04",
+"retry_after": "2026-12-18",
 "district": "Wellesley",
 "state": "Massachusetts",
 "students": 3986,
@@ -13114,6 +13114,19 @@
 "url": "https://www.maconaquah.k12.in.us/apps/pages/index.jsp?uREC_ID=3791535&type=d&pREC_ID=2450634"
 },
 {
+"nces_id": "3621720",
+"code": "forbidden",
+"note": "HTTP 403 at https://go.boarddocs.com/ny/olean/Board.nsf/Public | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-04",
+"retry_after": "2026-12-18",
+"district": "OLEAN CITY SCHOOL DISTRICT",
+"state": "New York",
+"students": 1883,
+"platform": "boarddocs",
+"url": "https://go.boarddocs.com/ny/olean/Board.nsf/Public"
+},
+{
 "nces_id": "4200891",
 "code": "not_found",
 "note": "404 Client Error: Not Found for url: https://www.mastschools.org/o/mastii/page/boardmeetingstream",
@@ -13346,19 +13359,6 @@
 "students": 1786,
 "platform": "site",
 "url": "https://www.mtairy.k12.nc.us/apps/pages/index.jsp?uREC_ID=334417&type=d&pREC_ID=742162"
-},
-{
-"nces_id": "2619100",
-"code": "forbidden",
-"note": "HTTP 403 at https://www.icschools.us/board_of_education2/board_of_education",
-"attempts": 1,
-"last": "2026-11-19",
-"retry_after": "2026-12-03",
-"district": "Imlay City Community Schools",
-"state": "Michigan",
-"students": 1782,
-"platform": "site",
-"url": "https://www.icschools.us/board_of_education2/board_of_education"
 },
 {
 "nces_id": "4218450",
@@ -13996,6 +13996,19 @@
 "students": 1569,
 "platform": "site",
 "url": "https://www.saranac.org/77153_2"
+},
+{
+"nces_id": "4224300",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.upperadams.org/about-us/school-board",
+"attempts": 1,
+"last": "2026-12-04",
+"retry_after": "2026-12-18",
+"district": "Upper Adams SD",
+"state": "Pennsylvania",
+"students": 1568,
+"platform": "site",
+"url": "https://www.upperadams.org/about-us/school-board"
 },
 {
 "nces_id": "3614400",

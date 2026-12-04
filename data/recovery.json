@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-03T06:56:12+00:00",
-"count": 2452,
+"generated": "2026-12-04T06:06:29+00:00",
+"count": 2453,
 "by_code": {
-"forbidden": 594,
+"forbidden": 596,
 "no_reader_civicclerk": 3,
 "no_reader_eboard": 134,
 "robots": 470,
@@ -11,7 +11,7 @@
 "no_portal_found": 773,
 "bot_wall": 172,
 "error": 1,
-"not_found": 10,
+"not_found": 9,
 "timeout": 4,
 "no_reader_granicus": 1
 },
@@ -591,8 +591,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/la/jppss/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/la/jppss/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-11-19"
+"attempts": 2,
+"last": "2026-12-04"
 },
 {
 "nces_id": "4826580",
@@ -639,8 +639,8 @@
 "note": "HTTP 403 at https://www.marionschools.net/school_board/agendas_minutes",
 "platform": "site",
 "url": "https://www.marionschools.net/school_board",
-"attempts": 1,
-"last": "2026-11-19"
+"attempts": 2,
+"last": "2026-12-04"
 },
 {
 "nces_id": "3600151",
@@ -13042,12 +13042,12 @@
 "district": "Wellesley",
 "state": "Massachusetts",
 "students": 3986,
-"code": "not_found",
-"note": "404 Client Error: Not Found for url: https://www.wellesleyps.org/schoolcommittee/minutes-archive/agendas-presentations-minutes-2026-27/",
+"code": "forbidden",
+"note": "HTTP 403 at https://wellesleyps.org/schoolcommittee/minutes-archive/agendas-presentations-minutes-2026-27/",
 "platform": "site",
 "url": "https://wellesleyps.org/schoolcommittee/minutes-archive/agendas-presentations-minutes-2026-27/",
-"attempts": 2,
-"last": "2026-11-26"
+"attempts": 3,
+"last": "2026-12-04"
 },
 {
 "nces_id": "620070",
@@ -20586,6 +20586,18 @@
 "last": "2026-11-10"
 },
 {
+"nces_id": "3621720",
+"district": "OLEAN CITY SCHOOL DISTRICT",
+"state": "New York",
+"students": 1883,
+"code": "forbidden",
+"note": "HTTP 403 at https://go.boarddocs.com/ny/olean/Board.nsf/Public | fallback: Blocked",
+"platform": "boarddocs",
+"url": "https://go.boarddocs.com/ny/olean/Board.nsf/Public",
+"attempts": 1,
+"last": "2026-12-04"
+},
+{
 "nces_id": "2912540",
 "district": "FREDERICKTOWN R-I",
 "state": "Missouri",
@@ -21184,18 +21196,6 @@
 "url": "http://usd368.org",
 "attempts": 0,
 "last": "2026-11-10"
-},
-{
-"nces_id": "2619100",
-"district": "Imlay City Community Schools",
-"state": "Michigan",
-"students": 1782,
-"code": "forbidden",
-"note": "HTTP 403 at https://www.icschools.us/board_of_education2/board_of_education",
-"platform": "site",
-"url": "https://www.icschools.us/board_of_education2/board_of_education",
-"attempts": 1,
-"last": "2026-11-19"
 },
 {
 "nces_id": "3700300",
@@ -23176,6 +23176,18 @@
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032174",
 "attempts": 0,
 "last": "2026-11-10"
+},
+{
+"nces_id": "4224300",
+"district": "Upper Adams SD",
+"state": "Pennsylvania",
+"students": 1568,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.upperadams.org/about-us/school-board",
+"platform": "site",
+"url": "https://www.upperadams.org/about-us/school-board",
+"attempts": 1,
+"last": "2026-12-04"
 },
 {
 "nces_id": "3700356",
