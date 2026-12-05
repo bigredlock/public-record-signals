@@ -1,19 +1,19 @@
 {
-"generated": "2026-12-04T06:06:29+00:00",
-"count": 2453,
+"generated": "2026-12-05T05:32:17+00:00",
+"count": 2470,
 "by_code": {
-"forbidden": 596,
+"forbidden": 616,
 "no_reader_civicclerk": 3,
-"no_reader_eboard": 134,
+"no_reader_eboard": 132,
 "robots": 470,
 "site_blocked": 238,
 "no_reader_diligent": 52,
 "no_portal_found": 773,
-"bot_wall": 172,
+"bot_wall": 173,
 "error": 1,
-"not_found": 9,
-"timeout": 4,
-"no_reader_granicus": 1
+"not_found": 8,
+"no_reader_granicus": 1,
+"timeout": 3
 },
 "districts": [
 {
@@ -1584,19 +1584,24 @@
 "district": "Richmond County",
 "state": "Georgia",
 "students": 28923,
-"code": "no_reader_eboard",
-"note": "",
+"code": "forbidden",
+"note": "district site: HTTP 403 at https://www.rcboe.org/about-us12/board-of-education/board",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=4137&amp;revid=plusN9z4sxop9qO5pBQQe7kNg==&amp;ptid=amIgTZiB9plushNjl6WXhfiOQ==&amp;secid=p6v70fD4K8ukRv6vtplusTtSg==&amp;PG=6&amp;IRP=0",
-"attempts": 0,
-"last": "2026-11-25",
-"history": [
+"attempts": 1,
+"last": "2026-12-05"
+},
 {
-"agenda_url": "",
-"platform": "none",
-"until": "2026-11-25"
-}
-]
+"nces_id": "5308700",
+"district": "Tacoma School District",
+"state": "Washington",
+"students": 28847,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.tacomaschools.org/about/school-board",
+"platform": "site",
+"url": "https://www.tacomaschools.org/about/school-board",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "4503390",
@@ -1714,6 +1719,30 @@
 "last": "2026-12-01"
 },
 {
+"nces_id": "2200330",
+"district": "Calcasieu Parish",
+"state": "Louisiana",
+"students": 27851,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.cpsb.org/our-district/board/boardmeetingagendas",
+"platform": "site",
+"url": "https://www.cpsb.org/our-district/board/boardmeetingagendas",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
+"nces_id": "3703450",
+"district": "Onslow County Schools",
+"state": "North Carolina",
+"students": 27551,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.onslow.k12.nc.us/our-district/board-of-education/board-of-education",
+"platform": "site",
+"url": "https://www.onslow.k12.nc.us/our-district/board-of-education/board-of-education",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "1302610",
 "district": "Hall County",
 "state": "Georgia",
@@ -1748,6 +1777,18 @@
 "url": "https://www.lexington1.net/about-lex1/school-board",
 "attempts": 1,
 "last": "2026-12-03"
+},
+{
+"nces_id": "5102670",
+"district": "Norfolk City Public Schools",
+"state": "Virginia",
+"students": 26807,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.npsk12.com/our-division/school-board",
+"platform": "site",
+"url": "https://www.npsk12.com/our-division/school-board",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "2011640",
@@ -1846,6 +1887,18 @@
 "last": "2026-12-01"
 },
 {
+"nces_id": "4502010",
+"district": "Dorchester 02",
+"state": "South Carolina",
+"students": 25928,
+"code": "forbidden",
+"note": "HTTP 403 at https://go.boarddocs.com/sc/ddtw/Board.nsf/Public | fallback: Blocked",
+"platform": "boarddocs",
+"url": "https://go.boarddocs.com/sc/ddtw/Board.nsf/Public",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "5102640",
 "district": "Newport News City Public Schools",
 "state": "Virginia",
@@ -1916,6 +1969,18 @@
 "url": "https://www.iltexas.org/",
 "attempts": 1,
 "last": "2026-12-03"
+},
+{
+"nces_id": "4834830",
+"district": "PFLUGERVILLE ISD",
+"state": "Texas",
+"students": 25477,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.pfisd.net/about-us/pfisd-board-of-trustees",
+"platform": "site",
+"url": "https://www.pfisd.net/about-us/pfisd-board-of-trustees",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "623610",
@@ -2074,6 +2139,18 @@
 "last": "2026-11-24"
 },
 {
+"nces_id": "2200090",
+"district": "Ascension Parish",
+"state": "Louisiana",
+"students": 23743,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.ascensionschools.org",
+"platform": "site",
+"url": "https://www.ascensionschools.org",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "3600101",
 "district": "NEW YORK CITY GEOGRAPHIC DISTRICT #29",
 "state": "New York",
@@ -2177,6 +2254,18 @@
 "last": "2026-11-24"
 },
 {
+"nces_id": "5306960",
+"district": "Puyallup School District",
+"state": "Washington",
+"students": 23026,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.puyallupsd.org/about-us/departments/capital-projects/community-participation/ferrucci-and-glacier-view-boundary-review-scut/brcfeedback",
+"platform": "site",
+"url": "https://www.puyallupsd.org/about-us/departments/capital-projects/community-participation/ferrucci-and-glacier-view-boundary-review-scut/brcfeedback",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "4826130",
 "district": "LA JOYA ISD",
 "state": "Texas",
@@ -2199,6 +2288,18 @@
 "url": "https://www.greeleyschools.org/our-district/board-of-education",
 "attempts": 1,
 "last": "2026-12-03"
+},
+{
+"nces_id": "4842960",
+"district": "TOMBALL ISD",
+"state": "Texas",
+"students": 22913,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.tomballisd.net/about-tisd/leadership/board-of-trustees",
+"platform": "site",
+"url": "https://www.tomballisd.net/about-tisd/leadership/board-of-trustees",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "616920",
@@ -2464,19 +2565,12 @@
 "district": "Bibb County",
 "state": "Georgia",
 "students": 21334,
-"code": "no_reader_eboard",
-"note": "",
+"code": "forbidden",
+"note": "district site: HTTP 403 at https://www.bcsdk12.net/",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/AboutUs/AboutUs.aspx?S=4013&amp;TID=1",
-"attempts": 0,
-"last": "2026-11-25",
-"history": [
-{
-"agenda_url": "http://www.bibb.k12.ga.us",
-"platform": "none",
-"until": "2026-11-25"
-}
-]
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "3904490",
@@ -2573,6 +2667,18 @@
 "url": "https://www.rvaschools.net/258090_3",
 "attempts": 2,
 "last": "2026-12-01"
+},
+{
+"nces_id": "5302400",
+"district": "Edmonds School District",
+"state": "Washington",
+"students": 20955,
+"code": "forbidden",
+"note": "HTTP 403 at https://go.boarddocs.com/wa/edmonds/Board.nsf/Public | fallback: Blocked",
+"platform": "boarddocs",
+"url": "https://go.boarddocs.com/wa/edmonds/Board.nsf/Public",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "100390",
@@ -2683,6 +2789,30 @@
 "last": "2026-11-16"
 },
 {
+"nces_id": "5300390",
+"district": "Bellevue School District",
+"state": "Washington",
+"students": 20339,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.bsd405.org/about-us/school-board/public-comments",
+"platform": "site",
+"url": "https://www.bsd405.org/about-us/school-board/public-comments",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
+"nces_id": "4400900",
+"district": "Providence",
+"state": "Rhode Island",
+"students": 20250,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.providenceschools.org/about-us/school-board",
+"platform": "site",
+"url": "https://www.providenceschools.org/about-us/school-board",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "3702010",
 "district": "Harnett County Schools",
 "state": "North Carolina",
@@ -2753,6 +2883,18 @@
 "url": "",
 "attempts": 0,
 "last": "2026-11-07"
+},
+{
+"nces_id": "1302130",
+"district": "Fayette County",
+"state": "Georgia",
+"students": 19800,
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4067 | fallback: Blocked",
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4067",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "2926850",
@@ -2935,6 +3077,18 @@
 "last": "2026-11-24"
 },
 {
+"nces_id": "2201680",
+"district": "Tangipahoa Parish",
+"state": "Louisiana",
+"students": 19077,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.tangischools.org/district/news/details/~board/district-announcements/post/school-board-meetings",
+"platform": "site",
+"url": "https://www.tangischools.org/district/news/details/~board/district-announcements/post/school-board-meetings",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "4900870",
 "district": "Salt Lake District",
 "state": "Utah",
@@ -2945,6 +3099,18 @@
 "url": "https://www.slcschools.org/board-of-education",
 "attempts": 1,
 "last": "2026-11-16"
+},
+{
+"nces_id": "5306570",
+"district": "Pasco School District",
+"state": "Washington",
+"students": 18913,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.psd1.org/about/school-board",
+"platform": "site",
+"url": "https://www.psd1.org/about/school-board",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "634880",
@@ -3103,6 +3269,18 @@
 "last": "2026-12-03"
 },
 {
+"nces_id": "5300300",
+"district": "Auburn School District",
+"state": "Washington",
+"students": 18174,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.auburn.wednet.edu/our-district/school-board",
+"platform": "site",
+"url": "https://www.auburn.wednet.edu/our-district/school-board",
+"attempts": 1,
+"last": "2026-12-05"
+},
+{
 "nces_id": "641190",
 "district": "Vista Unified",
 "state": "California",
@@ -3257,6 +3435,18 @@
 "url": "",
 "attempts": 0,
 "last": "2026-11-07"
+},
+{
+"nces_id": "2201200",
+"district": "Ouachita Parish",
+"state": "Louisiana",
+"students": 17435,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.opsb.net/about-us/school-board",
+"platform": "site",
+"url": "https://www.opsb.net/about-us/school-board",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "2802190",
@@ -3677,6 +3867,18 @@
 "url": "https://www.tooeleschools.org/board-of-education",
 "attempts": 1,
 "last": "2026-12-03"
+},
+{
+"nces_id": "2628560",
+"district": "Plymouth-Canton Community Schools",
+"state": "Michigan",
+"students": 16083,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.pccsk12.com/about/board",
+"platform": "site",
+"url": "https://www.pccsk12.com/about/board",
+"attempts": 1,
+"last": "2026-12-05"
 },
 {
 "nces_id": "1727710",
@@ -4943,18 +5145,6 @@
 "note": "HTTP 403 at https://www.madison-schools.com/district-info/school-board",
 "platform": "site",
 "url": "https://www.madison-schools.com/district-info/school-board",
-"attempts": 1,
-"last": "2026-12-03"
-},
-{
-"nces_id": "4801441",
-"district": "GREAT HEARTS TEXAS",
-"state": "Texas",
-"students": 12926,
-"code": "timeout",
-"note": "HTTPSConnectionPool(host='texas.greatheartsamerica.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='texas.greatheartsamerica.org', port=443) at 0",
-"platform": "site",
-"url": "https://texas.greatheartsamerica.org/",
 "attempts": 1,
 "last": "2026-12-03"
 },
@@ -19690,12 +19880,12 @@
 "district": "Licking Valley Local",
 "state": "Ohio",
 "students": 2035,
-"code": "not_found",
-"note": "404 Client Error: Not Found for url: https://www.lvschools.us/district/board-of-ed",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.lvschools.us/district/board-of-ed",
 "platform": "site",
 "url": "https://www.lvschools.us/district/board-of-ed",
-"attempts": 1,
-"last": "2026-11-27"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "1705910",
@@ -20558,8 +20748,8 @@
 "note": "district site: HTTP 403 at https://www.robla.k12.ca.us/apps/events/2026/11/12/35820881/?REC_ID=35820881&id=0",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36030208",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "4200093",
@@ -20630,8 +20820,8 @@
 "note": "404 Client Error: Not Found for url: https://www.mastschools.org/o/mastii/page/boardmeetingstream",
 "platform": "site",
 "url": "https://www.mastschools.org/o/mastii/page/boardmeetingstream",
-"attempts": 1,
-"last": "2026-11-27"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "2932310",
@@ -21842,8 +22032,8 @@
 "note": "district site: bot protection page at https://www.pittsgrove.net/board_of_education/b_o_e_agenda",
 "platform": "eboard",
 "url": "http://simbli.eboardsolutions.com/Meetings/MeetingListing.aspx?S=60861",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "620730",
@@ -21923,11 +22113,11 @@
 "state": "Arizona",
 "students": 1688,
 "code": "timeout",
-"note": "HTTPSConnectionPool(host='ww17.afprephigh.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:",
+"note": "HTTPSConnectionPool(host='ww17.afprephigh.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)'",
 "platform": "site",
 "url": "https://ww17.afprephigh.org/",
-"attempts": 4,
-"last": "2026-12-03"
+"attempts": 5,
+"last": "2026-12-05"
 },
 {
 "nces_id": "630510",
@@ -22070,8 +22260,8 @@
 "note": "HTTPSConnectionPool(host='www.lawcosd.org', port=443): Max retries exceeded with url: /77401_2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail",
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2",
-"attempts": 4,
-"last": "2026-12-03"
+"attempts": 5,
+"last": "2026-12-05"
 },
 {
 "nces_id": "5510950",
@@ -22787,11 +22977,11 @@
 "state": "New York",
 "students": 1604,
 "code": "forbidden",
-"note": "district site: HTTP 403 at https://go.boarddocs.com/ny/hhufsd/Board.nsf/files/DD6TLX77F3D1/$file/FMS%20Flood%20and%20Bond%20Update%201_22_2025.pdf",
+"note": "district site: HTTP 403 at https://www.hohschools.org/boe/budget-vote-school-board-election/home",
 "platform": "diligent",
 "url": "https://hoh-schools.community.diligentoneplatform.com/Portal/Default.aspx",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "4208490",
@@ -23270,8 +23460,8 @@
 "note": "district site: bot protection page at https://www.vscsd.org/school-board",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031132",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-05"
 },
 {
 "nces_id": "4215990",
