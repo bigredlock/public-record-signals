@@ -1653,24 +1653,98 @@
 "ocr_docs": 16,
 "image_only_pages": 0
 }
+},
+{
+"run_id": "20261206T030157Z",
+"started": "2026-12-06T03:01:57+00:00",
+"finished": "2026-12-06T05:22:22+00:00",
+"status": "partial",
+"counts": {
+"classified": 0,
+"discovered": 1292,
+"queued": 1292,
+"fetched": 731,
+"failed": 236,
+"failed_forbidden": 216,
+"failed_error": 1,
+"parsed_matches": 1042,
+"duplicated": 1005,
+"fallback_reads": 161,
+"new_records": 44,
+"disp_low": 30,
+"disp_review": 5,
+"qualified": 7,
+"disp_changed": 2,
+"disp_duplicate": 7,
+"failed_timeout": 3,
+"failed_bot_wall": 13,
+"failed_not_found": 2,
+"failed_js_required": 1,
+"deferred": 325,
+"not_queued": 0,
+"money_matches": 132
+},
+"sources": {
+"classify": {
+"ok": true,
+"note": ""
+},
+"agendas": {
+"ok": false,
+"note": "budget reached"
+},
+"usaspending": {
+"ok": true,
+"note": ""
+},
+"grants_gov": {
+"ok": true,
+"note": ""
+}
+},
+"notes": [],
+"yield": {
+"boardbook": {
+"reads": 79,
+"matches": 101
+},
+"fallback": {
+"reads": 161,
+"matches": 132
+},
+"site": {
+"reads": 491,
+"matches": 677
+}
+},
+"minutes": 140.1,
+"http": {
+"fetched": 2420,
+"pdfs": 382,
+"pdf_pages": 2567,
+"ocr_pages": 37,
+"ocr_docs": 25,
+"image_only_pages": 617,
+"docs_skipped_time": 30
+}
 }
 ],
 "sources": {
 "classify": {
-"last_attempted": "2026-12-05T03:11:57+00:00",
-"last_success": "2026-12-05T03:11:57+00:00"
+"last_attempted": "2026-12-06T03:01:57+00:00",
+"last_success": "2026-12-06T03:01:57+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-05T05:31:58+00:00",
+"last_attempted": "2026-12-06T05:22:02+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-05T05:32:06+00:00",
-"last_success": "2026-12-05T05:32:06+00:00"
+"last_attempted": "2026-12-06T05:22:18+00:00",
+"last_success": "2026-12-06T05:22:18+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-05T05:32:09+00:00",
-"last_success": "2026-12-05T05:32:09+00:00"
+"last_attempted": "2026-12-06T05:22:22+00:00",
+"last_success": "2026-12-06T05:22:22+00:00"
 }
 }
 }
