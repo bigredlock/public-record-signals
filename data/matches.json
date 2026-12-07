@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-06T05:22:31+00:00",
+"generated": "2026-12-07T05:32:10+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -3640,6 +3640,33 @@
 "reason": "new specific term on page first seen at seq 1694"
 },
 {
+"id": "163da30819989f43",
+"district": "CEDAR HILL ISD",
+"state": "Texas",
+"nces_id": "4813230",
+"students": 6253,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1600?meeting=779738",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-01",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": "Public Meeting Agenda: December 1, 2026 1:30 - Safety and Security Meeting - BoardBook Premier Download View Options: Show Everything Presenter Agenda Item Type Description Recommended Motion(s) Attachments Hide Everything December 1, 2026 1:30 - Safety and Security Meeting Agenda Agenda I. Agenda Review Agenda Item Type: Action Item II. Pledges Agenda Item Type: Action Item III. Weekly Door Sweep Logs Agenda Item Type: Action Item IV. Intruder Detection Audits Agenda Item Type: Action Item V. District Vulnerability Audit Expectations and Timeline Agenda Item Type: Action",
+"found": "2026-12-07",
+"page_hash": "eba576d02df5",
+"seq": 6571,
+"group_key": "b297d29aff0232b1",
+"text_hash": "eba576d02df5",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "a750d8766962f0ba",
 "district": "PATTONVILLE R-III",
 "state": "Missouri",
@@ -3715,6 +3742,33 @@
 "text_hash": "",
 "disposition": "review",
 "reason": "specific term"
+},
+{
+"id": "831fdbbb2201c7f3",
+"district": "CANUTILLO ISD",
+"state": "Texas",
+"nces_id": "4812780",
+"students": 5747,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/864?meeting=781600",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": "c commits a Class B misdemeanor. Any exceptions will be communicated in accordance with applicable policies and regulations) 2.A. Safety and Security Update – Discussion regarding ongoing safety communication protocols and incident reporting procedures 2.B. District Vulnerability Audit – Discussion regarding the TEA District Vulnerability Audit Final Report 2.C. District-Wide Intruder Detection Audit Report – Review and Discussion of Audit Findings Specific to Individual Campus 2.D. New Business - Discuss any new business brought forward by the Safety and Security Committee 3. NEW BUSINESS (continued); OTHER 3.A. Safety and Security Update – Discussion regarding ongoing safety communication protocols and incident reporting procedures. 3.B. District Vulnerability Audit – Discussion regarding the TEA District Vulnerability Audit Final Report 3.C. District-Wide Intruder Detection Audit Report – Review and Discussion of Audit Findings Specific to Individual Campus 3.D. New Business — Discuss any new business brought forward by the Safety and Security Committee 4. ADJOURNMENT Web Viewer << Back to the Public Page for Canutillo ISD",
+"found": "2026-12-07",
+"page_hash": "e25da6dfe6e2",
+"seq": 6574,
+"group_key": "91d0c0a6ce3a930c",
+"text_hash": "e25da6dfe6e2",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6573"
 },
 {
 "id": "2f014fb3315c34bb",
@@ -30916,6 +30970,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "d73e92f799ec1775",
+"district": "FORT BEND ISD",
+"state": "Texas",
+"nces_id": "4819650",
+"students": 79663,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/649?meeting=777879",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-07",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "n 551.072 - Consider purchase, exchange, lease, or value of real property, Section 551.074 - Personnel matters, Section 551.076 - Security matters, Section 551.082 - Student discipline matter or complaint, or Section 551.0821 - Personally identifiable information abou",
+"found": "2026-12-07",
+"page_hash": "0708c3cdb3c9",
+"seq": 6560,
+"group_key": "eff19ddd4f6cd272",
+"text_hash": "0708c3cdb3c9",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "84689a2ce630d3d9",
 "district": "IDEA PUBLIC SCHOOLS",
 "state": "Texas",
@@ -46888,6 +46967,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "c2b18af1ac929d80",
+"district": "Berkeley Unified",
+"state": "California",
+"nces_id": "604740",
+"students": 9162,
+"source_type": "agenda",
+"platform": "site",
+"url": "http://www.berkeleyschools.net/wp-content/uploads/2026/12/Board-Minutes-10.21.26-final-1.pdf",
+"page": 2,
+"title": "Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "rictions on student access to YouTube. Board discussion focused on appropriate technology use in classrooms, screen time, student safety and privacy, AI, and the need for clear guidelines and consistent implementation. The Board also discussed reviewing related poli",
+"found": "2026-12-07",
+"page_hash": "4e57fd818236",
+"seq": 6564,
+"group_key": "a72bf399d05758f9",
+"text_hash": "4e57fd818236",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "805e82f4dd2f1bdf",
 "district": "West Hartford School District",
 "state": "Connecticut",
@@ -47565,6 +47669,31 @@
 "seq": 1263,
 "group_key": "4366a2f6672f19eb",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "0a6bc9894907e019",
+"district": "DULUTH PUBLIC SCHOOL DISTRICT",
+"state": "Minnesota",
+"nces_id": "2711040",
+"students": 8723,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/963?meeting=780193",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-07",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "cilities Department Report Attachments: ( 1 ) Facilities Report - December 2026 Board Report 12/3/2026 at 1:29 PM 2.B.4) Health & Safety Report Attachments: ( 1 ) Safety Report - December 2026 Meeting 12/4/2026 at 10:12 AM 2.B.5) Technology Department Report Attachments: ( 1 ) Technology Report - D",
+"found": "2026-12-07",
+"page_hash": "7f90a0089082",
+"seq": 6565,
+"group_key": "c0ba8fbe6e12c515",
+"text_hash": "7f90a0089082",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -50180,6 +50309,32 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "353d6a2740cfe314",
+"district": "COPPERAS COVE ISD",
+"state": "Texas",
+"nces_id": "4815240",
+"students": 7761,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/665?meeting=780145",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-07",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "condary Counseling Report Digital Learning Report 6.C) Operations & Support 1) Health / Nursing 2) Child Nutrition & Warehouse 3) Safety & Security 4) Transportation 5) Maintenance & Facilities Attachments: ( 6 ) Health _ Nursing Report Warehouse Report Child Nutrition Report Safety & Security Report Transportation Report Maintenance Report 6.D) Specialized Programs and Activities 1) Athletics 2) CTE 3) Fine Arts Attachm",
+"found": "2026-12-07",
+"page_hash": "178f0bd388cb",
+"seq": 6566,
+"group_key": "51c3d95478eb9a31",
+"text_hash": "178f0bd388cb",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "59dab3c129c8a797",
 "district": "MELISSA ISD",
 "state": "Texas",
@@ -51128,6 +51283,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "7b0a4718a503f7be",
+"district": "State Specialty Schools I- Georgia Connections Academy",
+"state": "Georgia",
+"nces_id": "1300227",
+"students": 7148,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.connectionsacademy.com/content/dam/pvs/ca/portals/85/documents/board/26-27/GACA-Meeting-Minutes-261015-APPROVED.pdf",
+"page": 3,
+"title": "Minutes",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Schools (PVS) Update Ms. Sanford provided updates on the school’s back-to-school events and the recently implemented KnowBe4 cybersecurity training program. XI. Adjournment and Confirmation of Next Meeting – Thursday, November 12, 2026, at 5:00 pm Mr. Julal noted that",
+"found": "2026-12-07",
+"page_hash": "ece2593b84d0",
+"seq": 6567,
+"group_key": "f13d6112e24d7d03",
+"text_hash": "ece2593b84d0",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "6c5aeb3014f7236b",
 "district": "South Orange-Maplewood School District",
 "state": "New Jersey",
@@ -51686,6 +51866,32 @@
 "seq": 1508,
 "group_key": "45958ac63dd2fca8",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "6f6a316f99977756",
+"district": "LA PORTE ISD",
+"state": "Texas",
+"nces_id": "4826190",
+"students": 7099,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/767?meeting=778625",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "hrough those channels. VIII. Administrative Reports VIII.A. Superintendent's Report VIII.B. Budget & Finance Update VIII.C. Bond, Safety & Security Update IX. Consent Agenda IX.A. Determine and Approve any Consent Agenda Items. IX.B. Approve Board Meeting Minutes. IX.B.1. Regu",
+"found": "2026-12-07",
+"page_hash": "712d6a5d03f2",
+"seq": 6568,
+"group_key": "c8ab86205f7b779c",
+"text_hash": "712d6a5d03f2",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
 },
@@ -53101,6 +53307,31 @@
 "seq": 5926,
 "group_key": "2683ee388617f820",
 "text_hash": "2c8c9c86f1ce",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "30584105764a331e",
+"district": "DeKalb CUSD 428",
+"state": "Illinois",
+"nces_id": "1712000",
+"students": 6771,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.dist428.org/departments/business_finance/tax_levy_dashboard_page",
+"page": null,
+"title": "Tax Levy Dashboard Page",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "s FAQs Health Services Contact & Schedule Information Human Resources Careers Contact Us Union Information Emergency Management & Safety I Love U Guys Standard Response Protocol Student & Family Services AI Guidance Data Dashboard Families in transition & Education",
+"found": "2026-12-07",
+"page_hash": "b8ab57f80108",
+"seq": 6569,
+"group_key": "8ae9e3aad0c8fd7a",
+"text_hash": "b8ab57f80108",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -55151,6 +55382,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "6f7908d7e0d26981",
+"district": "McFarland School District",
+"state": "Wisconsin",
+"nces_id": "5508910",
+"students": 5921,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1757?meeting=779234",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-07",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "utA@mcfsd.org. 5. McFarland High School Student Report 6. Informational Items : 6.A. Athletics Update (Paul Ackley) 6.B. District Safety Plan (Mike Klementz) 6.C. Notice of Educational Options per WI Act 55 Section 118.57 6.D. Resolutions for WASB Delegate Assembly",
+"found": "2026-12-07",
+"page_hash": "73cc162acb56",
+"seq": 6572,
+"group_key": "90f3e85bd6cf2939",
+"text_hash": "73cc162acb56",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "0ca151a0ca3ea168",
 "district": "Smyrna School District",
 "state": "Delaware",
@@ -55660,6 +55916,32 @@
 "text_hash": "c1810636763b",
 "disposition": "low",
 "reason": "generic words only (secure)"
+},
+{
+"id": "ec0a9ee5e7d68409",
+"district": "CANUTILLO ISD",
+"state": "Texas",
+"nces_id": "4812780",
+"students": 5747,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/864?meeting=781600",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Public Meeting Agenda: December 17, 2026 at 5:00 PM - Safety and Security Meeting - BoardBook Premier Download View Options: Show Everything Presenter Attachments Hide Everything December 17, 2026 at 5:00 PM - Safety and Security Meeting Agenda Agenda 1. GENERAL FUNCTIONS-OTHER 1.A. Call to Order 1.B. Roll Call 2. EXECUTIVE SESSION To Consult with Attorney",
+"found": "2026-12-07",
+"page_hash": "e25da6dfe6e2",
+"seq": 6573,
+"group_key": "91d0c0a6ce3a930c",
+"text_hash": "e25da6dfe6e2",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "5d384413571cd5b0",
@@ -56488,6 +56770,132 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (security)"
+},
+{
+"id": "c4bddda646cbd3bf",
+"district": "Oak Harbor School District",
+"state": "Washington",
+"nces_id": "5305940",
+"students": 5635,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.ohsd.net/school-construction-bond-2027",
+"page": null,
+"title": "2027 School Construction Bond",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "oposed return to K–5 elementary schools and two middle schools, serving grades 6–8. The project would also address accessibility, safety, security, seismic considerations, and energy efficiency, with updated instructional spaces, student support services, and food preparation facilities. Transportation Center - Safety & Efficiency Why is this project needed? The proposed bond would replace the district's Transportation Center, originally built i",
+"found": "2026-12-07",
+"page_hash": "d60f0559ae05",
+"seq": 6575,
+"group_key": "e7681311e6a0c729",
+"text_hash": "d60f0559ae05",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "9e427c7ce2adb116",
+"district": "Oak Harbor School District",
+"state": "Washington",
+"nces_id": "5305940",
+"students": 5635,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ohsd.net/10250_2",
+"page": null,
+"title": "School Board",
+"date": "",
+"matched": [
+"securing"
+],
+"strong": false,
+"snippet": "Board of Directors. The Superintendent serves as secretary to the board and is responsible for providing effective leadership and securing the best educational opportunities for children. They are responsible for fulfilling the mission of the schools to improve studen",
+"found": "2026-12-07",
+"page_hash": "3e28fe57abcf",
+"seq": 6578,
+"group_key": "2b91edaed2737fe1",
+"text_hash": "3e28fe57abcf",
+"disposition": "low",
+"reason": "generic words only (securing)"
+},
+{
+"id": "37a4a2b7032ef141",
+"district": "Oak Harbor School District",
+"state": "Washington",
+"nces_id": "5305940",
+"students": 5635,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ohsd.net/schoolboard",
+"page": null,
+"title": "About Our School Board",
+"date": "",
+"matched": [
+"securing"
+],
+"strong": false,
+"snippet": "Board of Directors. The Superintendent serves as secretary to the board and is responsible for providing effective leadership and securing the best educational opportunities for children. They are responsible for fulfilling the mission of the schools to improve studen",
+"found": "2026-12-07",
+"page_hash": "3e28fe57abcf",
+"seq": 6579,
+"group_key": "1a04bd7a2174d78d",
+"text_hash": "3e28fe57abcf",
+"disposition": "low",
+"reason": "generic words only (securing)"
+},
+{
+"id": "6718065dfa0132e3",
+"district": "Oak Harbor School District",
+"state": "Washington",
+"nces_id": "5305940",
+"students": 5635,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ohsd.net/boardmembers",
+"page": null,
+"title": "School Board Members",
+"date": "",
+"matched": [
+"secure"
+],
+"strong": false,
+"snippet": "roviding a safe and supportive environment for all who grace our school facilities is vital to our district’s success. She helped secure the grant funding to rebuild Crescent Harbor Elementary and HomeConnection/Hand-in-Hand Early Learning Center. Nicole has five ch",
+"found": "2026-12-07",
+"page_hash": "19613a762aaf",
+"seq": 6580,
+"group_key": "d0a81f6ca864d29f",
+"text_hash": "19613a762aaf",
+"disposition": "low",
+"reason": "generic words only (secure)"
+},
+{
+"id": "4c9b848b24354c5f",
+"district": "Oak Harbor School District",
+"state": "Washington",
+"nces_id": "5305940",
+"students": 5635,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ohsd.net/boardgoals",
+"page": null,
+"title": "School Board Goals",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "dshow, Coffee Councils, neighborhood informational meetings, and digital updates) explaining how bond projects connect to student safety, academic quality, and long-term facility stewardship. Action Step 1.3: Engage community leaders, civic organizations, military l",
+"found": "2026-12-07",
+"page_hash": "c7f6639114d6",
+"seq": 6581,
+"group_key": "399542c498d43d0b",
+"text_hash": "c7f6639114d6",
+"disposition": "low",
+"reason": "generic words only (safety)"
 },
 {
 "id": "80688f9759918fa9",
@@ -66596,6 +67004,81 @@
 "seq": 2768,
 "group_key": "01050efe1039770c",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "a837420dafcbed6a",
+"district": "Moorestown Township Public School District",
+"state": "New Jersey",
+"nces_id": "3410710",
+"students": 3919,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.mtps.com/board_of_education/archived_meeting_documents/july_2019_-_june_2020_meeting_agendas__minutes",
+"page": null,
+"title": "July 2019 - June 2020 Meeting Agendas/Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Plan School Performance District Reports Special Law Enforcement Officers State of the District StopIt Incident Reporting Student Safety Data System Report Superintendent's Message Transportation Website Accessibility Board Archived Meeting Documents July 2024 - Jun",
+"found": "2026-12-07",
+"page_hash": "99cca8c35e12",
+"seq": 6587,
+"group_key": "9d3c7c2f8353d30e",
+"text_hash": "99cca8c35e12",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "4ea41e0f83a5c883",
+"district": "Moorestown Township Public School District",
+"state": "New Jersey",
+"nces_id": "3410710",
+"students": 3919,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.mtps.com/UserFiles/Servers/Server_254927/File/Board%20Of%20Education/Meeting%20Documents/July%202024%20-%20June%202025/01.07.25%20Board%20Reorg%20Agenda_accessible.pdf",
+"page": 3,
+"title": "Agenda",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "urlington County Insurance Pool Joint Insurance Fund 8. Title IX Coordinator Dr. Karen Benton as Title IX Coordinator 9. District Safety Specialist Brian Carter as District Safety Specialist 10. Custodian of Records James Heiser as Custodian of Records 11. District 504 Coordinator Dr. Karen Benton as Distric",
+"found": "2026-12-07",
+"page_hash": "ffe959d4fa7f",
+"seq": 6588,
+"group_key": "b3f7f6e0cf6f2578",
+"text_hash": "ffe959d4fa7f",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "94a98d522e137b45",
+"district": "Moorestown Township Public School District",
+"state": "New Jersey",
+"nces_id": "3410710",
+"students": 3919,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.mtps.com/UserFiles/Servers/Server_254927/File/Board%20Of%20Education/Meeting%20Documents/July%202024%20-%20June%202025/1.21.25%20Minutes_accessible.pdf",
+"page": 10,
+"title": "Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Valley Avenue, spoke about enhancing gifted and talented program. Kristina Milligan from Home and School spoke about the Internet Safety Seminar open to all parents to be held at the UES on Thursday, January 23, 2025. Cecelia Coleman, 215 East Main Street, expressed",
+"found": "2026-12-07",
+"page_hash": "e1058bd97ee2",
+"seq": 6589,
+"group_key": "7d64013ca48785a7",
+"text_hash": "e1058bd97ee2",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -90621,6 +91104,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "2b48366fbf1e39e0",
+"district": "GIDDINGS ISD",
+"state": "Texas",
+"nces_id": "4820640",
+"students": 1900,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/710?meeting=778724",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-10",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "or GISD 7)d) Discuss/Approve the Proposed Lists of Library Materials to be Purchased 8) Reports/Discussion 8)a) Facilities Report Security and Facility Updates 8)b) Business Office Report Business Office Updates 8)c) Athletic Department Report Winter Sports 8)d) Eleme",
+"found": "2026-12-07",
+"page_hash": "7efcd2b0d13c",
+"seq": 6561,
+"group_key": "e99534e53270f020",
+"text_hash": "7efcd2b0d13c",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "8ac4d351e79cdce7",
 "district": "ST. ANTHONY-NEW BRIGHTON SCHOOLS",
 "state": "Minnesota",
@@ -95994,6 +96502,32 @@
 "text_hash": "02f50ad4712c",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "5584eba758783ec4",
+"district": "MOUNT VERNON ISD",
+"state": "Texas",
+"nces_id": "4831770",
+"students": 1608,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1766?meeting=775731",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Public Meeting Agenda: December 8, 2026 at 12:00 PM - Safety & Security Meeting - BoardBook Premier View Options: Show Everything Hide Everything December 8, 2026 at 12:00 PM - Safety & Security Meeting Agenda Agenda 1. Welcome - Call to Order 2. Closed Session 2.A. Pursuant to Texas Gov’t Code § 551.089, Deliberate security assessments or deployments relating to information resources technology; certain network security information; or the deployment, or specific occasions for implementation, of security personnel, critical infrastructure, or security devices. 3. Reconvene to open session - consider any action items 4. Adjourn Web Viewer << Back to the Public Page for Mt. Vernon",
+"found": "2026-12-07",
+"page_hash": "7415cdbc19fc",
+"seq": 6562,
+"group_key": "ed14e4aec377910d",
+"text_hash": "7415cdbc19fc",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "dcbf5b8b0958da91",
@@ -107247,6 +107781,31 @@
 "text_hash": "b87b4436575c",
 "disposition": "low",
 "reason": "generic words only (security)"
+},
+{
+"id": "e0c7ad22dccacedf",
+"district": "Lake and Peninsula Borough School District",
+"state": "Alaska",
+"nces_id": "200485",
+"students": 320,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1232?meeting=778574",
+"page": null,
+"title": "Agenda",
+"date": "2026-11-19",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "HED BUSINESS 10.a. Fall 2026 Policy Updates Description: Second Reading - For Approval Attachments: ( 9 ) BP 4112.5_4212.5_4312.5 SECURITY CHECK - ALL PERSONNEL (Clean) DRAFT 9/23/2026 at 5:21 PM BP 4112.6_4212.6_4312.6 PERSONNEL RECORDS - ALL PERSONNEL (Clean) DRAFT",
+"found": "2026-12-07",
+"page_hash": "1fbaf0617c4c",
+"seq": 6563,
+"group_key": "a0188c08468e9c2c",
+"text_hash": "1fbaf0617c4c",
+"disposition": "low",
+"reason": "page text changed since seq 5628"
 },
 {
 "id": "028b3ed4482adfee",
