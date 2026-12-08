@@ -5,6 +5,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.alachuaschools.net"
  },
+ "1200360": {
+  "added": "2026-12-08",
+  "district": "COLUMBIA",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES columbia.k12.fl.us unreachable)",
+  "web": "https://www.columbiak12.com"
+ },
  "1201260": {
   "added": "2026-11-19",
   "district": "MARION",
@@ -41,11 +47,23 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.bcsdk12.net"
  },
+ "1300570": {
+  "added": "2026-12-08",
+  "district": "Bryan County",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.bryancountyschools.org"
+ },
  "1300630": {
   "added": "2026-12-01",
   "district": "Bulloch County",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.bulloch.k12.ga.us"
+ },
+ "1300930": {
+  "added": "2026-12-08",
+  "district": "Catoosa County",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.catoosa.k12.ga.us"
  },
  "1301020": {
   "added": "2026-11-19",
@@ -113,6 +131,12 @@
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.glynn.k12.ga.us"
  },
+ "1302520": {
+  "added": "2026-12-08",
+  "district": "Griffin-Spalding County",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.gscs.org"
+ },
  "1302550": {
   "added": "2026-11-19",
   "district": "Gwinnett County",
@@ -136,6 +160,18 @@
   "district": "Jackson County",
   "source": "weekly repair 2026-12-01: HubSpot domain + web search, district domain",
   "web": "https://jacksonschoolsga.org"
+ },
+ "1303300": {
+  "added": "2026-12-08",
+  "district": "Liberty County",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.lcsb.org"
+ },
+ "1303390": {
+  "added": "2026-12-08",
+  "district": "Lowndes County",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.lowndes.k12.ga.us"
  },
  "1303870": {
   "added": "2026-11-19",
@@ -179,11 +215,23 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.boiseschools.org"
  },
+ "1600600": {
+  "added": "2026-12-08",
+  "district": "VALLIVUE SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.vallivue.org"
+ },
  "1600930": {
   "added": "2026-12-01",
   "district": "BONNEVILLE JOINT DISTRICT",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://d93schools.org"
+ },
+ "1601530": {
+  "added": "2026-12-08",
+  "district": "IDAHO FALLS DISTRICT",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.ifschools.org"
  },
  "1602100": {
   "added": "2026-11-19",
@@ -203,11 +251,29 @@
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.sd25.us"
  },
+ "1603240": {
+  "added": "2026-12-08",
+  "district": "TWIN FALLS DISTRICT",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.tfsd.org"
+ },
  "1709930": {
   "added": "2026-11-19",
   "district": "Chicago Public Schools Dist 299",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.cps.edu"
+ },
+ "1803940": {
+  "added": "2026-12-08",
+  "district": "Greater Clark County Schools",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES gcs.k12.in.us dead)",
+  "web": "https://www.gccschools.com"
+ },
+ "1804320": {
+  "added": "2026-12-08",
+  "district": "School City of Hammond",
+  "source": "weekly repair 2026-12-08: web search, https bare host (NCES www host SSL error)",
+  "web": "https://hammond.k12.in.us"
  },
  "1810290": {
   "added": "2026-12-01",
@@ -251,6 +317,12 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.ebrschools.org"
  },
+ "2200720": {
+  "added": "2026-12-08",
+  "district": "Iberia Parish",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.iberiaschools.org"
+ },
  "2200840": {
   "added": "2026-11-19",
   "district": "Jefferson Parish",
@@ -258,10 +330,10 @@
   "web": "https://www.jpschools.org"
  },
  "2200870": {
-  "added": "2026-11-24",
+  "added": "2026-12-08",
   "district": "Lafayette Parish",
-  "source": "weekly repair 2026-11-24: replaced failed override via web search",
-  "web": "https://lpssonline.com"
+  "source": "weekly repair 2026-12-08: web search, www host; replaces failed bare lpssonline.com (SSL)",
+  "web": "https://www.lpssonline.com"
  },
  "2200900": {
   "added": "2026-12-01",
@@ -280,6 +352,12 @@
   "district": "Ouachita Parish",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.opsb.net"
+ },
+ "2201560": {
+  "added": "2026-12-08",
+  "district": "St. Landry Parish",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.slpsb.org"
  },
  "2201650": {
   "added": "2026-11-19",
@@ -310,6 +388,18 @@
   "district": "Troy School District",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.troy.k12.mi.us"
+ },
+ "3100016": {
+  "added": "2026-12-08",
+  "district": "GRAND ISLAND PUBLIC SCHOOLS",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.gips.org"
+ },
+ "3103810": {
+  "added": "2026-12-08",
+  "district": "BELLEVUE PUBLIC SCHOOLS",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.bellevuepublicschools.org"
  },
  "3170110": {
   "added": "2026-12-01",
@@ -347,11 +437,35 @@
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.mansd.org"
  },
+ "3304980": {
+  "added": "2026-12-08",
+  "district": "Nashua School District",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.nashua.edu"
+ },
  "3416290": {
   "added": "2026-12-01",
   "district": "Trenton Public School District",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.trentonk12.org"
+ },
+ "3500990": {
+  "added": "2026-12-08",
+  "district": "FARMINGTON",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES fms.k12.nm.us dead)",
+  "web": "https://www.farmingtonschools.us"
+ },
+ "3501260": {
+  "added": "2026-12-08",
+  "district": "HOBBS",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES new. subdomain dead)",
+  "web": "https://www.hobbsschools.net"
+ },
+ "3629370": {
+  "added": "2026-12-08",
+  "district": "UTICA CITY SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-08: web search, https (NCES http URL SSL error)",
+  "web": "https://www.uticaschools.org"
  },
  "3703270": {
   "added": "2026-12-01",
@@ -378,10 +492,22 @@
   "web": "https://www.pxu.org"
  },
  "408800": {
-  "added": "2026-11-24",
+  "added": "2026-12-08",
   "district": "Tucson Unified District (4403)",
-  "source": "weekly repair 2026-12-01: web search: Governing Board site on district domain (tusd1.org failed HTTPError)",
-  "web": "https://govboard.tusd1.org"
+  "source": "weekly repair 2026-12-08: web search + HubSpot domain tusd1.org; replaces failed govboard.tusd1.org",
+  "web": "https://www.tusd1.org"
+ },
+ "4216410": {
+  "added": "2026-12-08",
+  "district": "Neshaminy SD",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES neshaminy.k12.pa.us dead)",
+  "web": "https://www.neshaminy.org"
+ },
+ "4400240": {
+  "added": "2026-12-08",
+  "district": "Cranston",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://cpsed.net"
  },
  "4400900": {
   "added": "2026-11-24",
@@ -486,17 +612,41 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.psd1.org"
  },
+ "5306690": {
+  "added": "2026-12-08",
+  "district": "Peninsula School District",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.psd401.net"
+ },
  "5306960": {
   "added": "2026-11-24",
   "district": "Puyallup School District",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.puyallupsd.org"
  },
+ "5308020": {
+  "added": "2026-12-08",
+  "district": "Snohomish School District",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.sno.wednet.edu"
+ },
+ "5308610": {
+  "added": "2026-12-08",
+  "district": "Sumner-Bonney Lake School District",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.sumnersd.org"
+ },
  "5308700": {
   "added": "2026-11-24",
   "district": "Tacoma School District",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.tacomaschools.org"
+ },
+ "5308760": {
+  "added": "2026-12-08",
+  "district": "Tahoma School District",
+  "source": "weekly repair 2026-12-08: web search, district domain",
+  "web": "https://www.tahomasd.us"
  },
  "5309270": {
   "added": "2026-11-24",
@@ -522,11 +672,23 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://mps.milwaukee.k12.wi.us"
  },
+ "602970": {
+  "added": "2026-12-08",
+  "district": "Arcadia Unified",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES ausd.k12.ca.us dead)",
+  "web": "https://www.ausd.net"
+ },
  "623340": {
   "added": "2026-11-24",
   "district": "Madera Unified",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.maderausd.org"
+ },
+ "634680": {
+  "added": "2026-12-08",
+  "district": "San Leandro Unified",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES sanleandro.k12.ca.us dead)",
+  "web": "https://www.slusd.us"
  },
  "635310": {
   "added": "2026-11-19",
@@ -539,5 +701,11 @@
   "district": "Walnut Valley Unified",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.wvusd.org"
+ },
+ "642480": {
+  "added": "2026-12-08",
+  "district": "Whittier Union High",
+  "source": "weekly repair 2026-12-08: web search, district domain (NCES wuhsd.k12.ca.us dead)",
+  "web": "https://www.wuhsd.org"
  }
 }
