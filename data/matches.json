@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T05:32:10+00:00",
+"generated": "2026-12-08T15:33:51+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -11720,6 +11720,33 @@
 "found": "2026-12-05",
 "seq": 6515,
 "group_key": "de23a44c3b9001f5",
+"text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "grant-o-bja-2026-172640",
+"district": "",
+"state": "",
+"nces_id": "",
+"students": 0,
+"source_type": "grant_window",
+"platform": "grants.gov",
+"url": "https://www.grants.gov/search-results-detail/362846",
+"page": null,
+"title": "BJA FY 2026 Invited to Apply -Byrne Discretionary Community Project Grants/Byrne Discretionary Grants Program",
+"date": "06/17/2026",
+"close_date": "01/05/2027",
+"agency": "Bureau of Justice Assistance",
+"status": "posted",
+"matched": [
+"safe schools"
+],
+"strong": true,
+"snippet": " O-BJA-2026-172640: BJA FY 2026 Invited to Apply -Byrne Discretionary Community Project Grants/Byrne Discretionary Grants Program (opens 06/17/2026, closes 01/05/2027)",
+"found": "2026-12-08",
+"seq": 6600,
+"group_key": "181e638b64dc71ba",
 "text_hash": "",
 "disposition": "review",
 "reason": "specific term"
@@ -43835,6 +43862,58 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "785b176953422eae",
+"district": "Ankeny Comm School District",
+"state": "Iowa",
+"nces_id": "1903690",
+"students": 12746,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ankenyschools.org/district/school-board/meeting-schedule/",
+"page": null,
+"title": "Board Meetings",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "rf Fields Project High School Fine Arts & Athletics Expansion Facility Master Plan Superintendent Podcasts Videos Staff Directory Safety and Security Drills Event Safety and Conduct Rules Report Safety Concerns Safety Data Sheets Careers Public Record Request Ankeny Schools Foundation Trophy 6 Mix Division State Champions • 6 Division I Soloists",
+"found": "2026-12-08",
+"page_hash": "12466f0908fc",
+"seq": 6591,
+"group_key": "8e1a0cb6d7246ca6",
+"text_hash": "12466f0908fc",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "7114cd0f5d74541b",
+"district": "Ankeny Comm School District",
+"state": "Iowa",
+"nces_id": "1903690",
+"students": 12746,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.ankenyschools.org/district/long-range-plan/g-o-bond/",
+"page": null,
+"title": "Bond Project Updates",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "rf Fields Project High School Fine Arts & Athletics Expansion Facility Master Plan Superintendent Podcasts Videos Staff Directory Safety and Security Drills Event Safety and Conduct Rules Report Safety Concerns Safety Data Sheets Careers Public Record Request Ankeny Schools Foundation icon 12,929 Currently have an enrollment of 12,929 students S",
+"found": "2026-12-08",
+"page_hash": "57ef57729895",
+"seq": 6592,
+"group_key": "52f0f9aa7f3ee23e",
+"text_hash": "57ef57729895",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "162b6791e91a8f53",
 "district": "Warren Consolidated Schools",
 "state": "Michigan",
@@ -55722,6 +55801,31 @@
 "reason": "generic words only (secure)"
 },
 {
+"id": "bae3104af95f70f2",
+"district": "Comm Cons SD 59",
+"state": "Illinois",
+"nces_id": "1713770",
+"students": 5869,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ccsd59.org/board-of-education/board-meeting-information/",
+"page": null,
+"title": "Board Meetings",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "s Illinois MealTime Online Login Entrada en línea de MealTime New Student Registration Inscripción de nuevos estudiantes Report a Safety Concern Consejos de seguridad School Nutrition and Menus Información de la nutrición escolar Transportation Transportation Band and Orchestra Banda y orquesta Clever Portal Portal de Clever District Calendar Calendario del distrito Family Reference Guide Guía de referencia familiar Performance and Accountability Rendimiento y responsabilidad Report a Safety Concern Consejos de seguridad Aesop Aesop Digital Resource Tools Herramientas de recursos digitales Field Trip Request Solicitud",
+"found": "2026-12-08",
+"page_hash": "f2fb0bcd36d4",
+"seq": 6593,
+"group_key": "7cfb3978e66cded5",
+"text_hash": "f2fb0bcd36d4",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "7d7b0138292b5a8b",
 "district": "Madison Elementary District (4270)",
 "state": "Arizona",
@@ -57303,6 +57407,31 @@
 "seq": 2095,
 "group_key": "84ddc7ace6cdbc0d",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "15dda45d673eaee7",
+"district": "FLOUR BLUFF ISD",
+"state": "Texas",
+"nces_id": "4819380",
+"students": 5559,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1439?meeting=775039",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-10",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "ersonnel Recommendations Attachments: ( 1 ) 14A4a. 26-27 Agenda Cover Page for Personnel 12-10-2026 Board Meeting 13.A.5. 551.076 Security Personnel, Devices, and Audits 13.A.6. 551.082 Student Discipline 13.A.7. 551.082 Employee-Employee Complaints 13.A.8. 551.0821 Personally Identifiable Information about Public School Student 13.A.9. 551.087 Economic Development Negotiations 13.A.10. 551.089 Information Resource Technology Security 13.B. Education Code: 13.B.1. 39.030 (a) Assessment Instruments 13.C. PUBLIC NOTICE is given pursuant to the Texas Open Meetings",
+"found": "2026-12-08",
+"page_hash": "86ef2629d7b4",
+"seq": 6599,
+"group_key": "c710599c02eacd78",
+"text_hash": "86ef2629d7b4",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
