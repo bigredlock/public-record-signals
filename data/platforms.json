@@ -105,9 +105,11 @@
 },
 "100030": {
 "agenda_url": "http://375 LEE ST",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: InvalidURL",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://375 LEE ST"
 },
 "100060": {
 "agenda_url": "https://andalusiacityschools.schoolinsites.com/boardofeducation",
@@ -131,9 +133,11 @@
 },
 "1000810": {
 "agenda_url": "http://www.laurel.k12.de.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.laurel.k12.de.us/"
 },
 "100090": {
 "agenda_url": "https://www.annistonschools.com/en-US",
@@ -238,9 +242,11 @@
 },
 "100195": {
 "agenda_url": "http://prs.school",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://prs.school"
 },
 "100202": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030884",
@@ -371,9 +377,11 @@
 },
 "100840": {
 "agenda_url": "http://www.colbert.k12.al.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.colbert.k12.al.us"
 },
 "100870": {
 "agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=2054",
@@ -391,9 +399,11 @@
 },
 "100960": {
 "agenda_url": "http://www.crenshawcounty.schoolinsites.com",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.crenshawcounty.schoolinsites.com"
 },
 "100990": {
 "agenda_url": "https://www.cullmancats.net/board-of-education",
@@ -771,9 +781,11 @@
 },
 "102820": {
 "agenda_url": "http://www.randolphboe.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.randolphboe.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.randolphboe.org"
 },
 "102850": {
 "agenda_url": "https://www.roanokecityschools.org/board-of-education",
@@ -1547,9 +1559,11 @@
 },
 "1300150": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1300180": {
 "agenda_url": "",
@@ -1578,9 +1592,11 @@
 },
 "1300240": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1300252": {
 "agenda_url": "https://www.acemacon.org/",
@@ -1613,9 +1629,11 @@
 },
 "1300360": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1300390": {
 "agenda_url": "https://www.berrienschools.org/",
@@ -1642,9 +1660,11 @@
 },
 "1300440": {
 "agenda_url": "http://www.bleckley.k12.ga.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.bleckley.k12.ga.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.bleckley.k12.ga.us"
 },
 "1300480": {
 "agenda_url": "",
@@ -1663,9 +1683,11 @@
 },
 "1300540": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1300570": {
 "agenda_url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=4018\\",
@@ -1735,9 +1757,11 @@
 },
 "1300810": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1300840": {
 "agenda_url": "",
@@ -1803,9 +1827,11 @@
 },
 "1301080": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1301110": {
 "agenda_url": "https://www.cherokeek12.net/board-of-education",
@@ -1900,9 +1926,11 @@
 },
 "1301470": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1301500": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4046",
@@ -1926,9 +1954,11 @@
 },
 "1301590": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1301620": {
 "agenda_url": "",
@@ -1979,9 +2009,11 @@
 },
 "1301770": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1301800": {
 "agenda_url": "",
@@ -2023,9 +2055,11 @@
 },
 "1301870": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1301890": {
 "agenda_url": "https://lcboe.net/338421_2",
@@ -2050,9 +2084,11 @@
 },
 "1302010": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1302040": {
 "agenda_url": "",
@@ -2070,9 +2106,11 @@
 },
 "1302100": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1302130": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4067",
@@ -2247,9 +2285,11 @@
 },
 "1302790": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1302820": {
 "agenda_url": "https://simbli.eboardsolutions.com/sb_meetings/sb_meetinglisting.aspx?s=4088",
@@ -2308,9 +2348,11 @@
 },
 "1302970": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1303000": {
 "agenda_url": "",
@@ -2441,9 +2483,11 @@
 },
 "1303630": {
 "agenda_url": "http://www.meriwether.k12.ga.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.meriwether.k12.ga.us"
 },
 "1303690": {
 "agenda_url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=4116",
@@ -2510,9 +2554,11 @@
 },
 "1303990": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1304020": {
 "agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=4125",
@@ -2577,9 +2623,11 @@
 },
 "1304320": {
 "agenda_url": "http://www.rabun.k12.ga.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.rabun.k12.ga.us"
 },
 "1304380": {
 "agenda_url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=4137&amp;revid=plusN9z4sxop9qO5pBQQe7kNg==&amp;ptid=amIgTZiB9plushNjl6WXhfiOQ==&amp;secid=p6v70fD4K8ukRv6vtplusTtSg==&amp;PG=6&amp;IRP=0",
@@ -2620,15 +2668,19 @@
 },
 "1304500": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1304540": {
 "agenda_url": "http://scboe.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://scboe.org"
 },
 "1304560": {
 "agenda_url": "",
@@ -2674,9 +2726,11 @@
 },
 "1304950": {
 "agenda_url": "http://home.rose.net/~tcschool/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://home.rose.net/~tcschool/"
 },
 "1304980": {
 "agenda_url": "",
@@ -2696,9 +2750,11 @@
 },
 "1305250": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1305280": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4155",
@@ -2717,9 +2773,11 @@
 },
 "1305340": {
 "agenda_url": "http://www.vidalia-city.k12.ga.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.vidalia-city.k12.ga.us"
 },
 "1305370": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4168",
@@ -2750,9 +2808,11 @@
 },
 "1305490": {
 "agenda_url": "http://wchs01.washington.high.washington.k12.ga.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://wchs01.washington.high.washington.k12.ga.us/"
 },
 "1305550": {
 "agenda_url": "",
@@ -2799,9 +2859,11 @@
 },
 "1305850": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1500030": {
 "agenda_url": "https://hawaiipublicschools.org/",
@@ -2825,9 +2887,11 @@
 },
 "1600004": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1600005": {
 "agenda_url": "",
@@ -2961,15 +3025,19 @@
 },
 "1600960": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1601020": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1601050": {
 "agenda_url": "",
@@ -2979,9 +3047,11 @@
 },
 "1601110": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1601140": {
 "agenda_url": "",
@@ -3034,9 +3104,11 @@
 },
 "1601710": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1601770": {
 "agenda_url": "",
@@ -3116,9 +3188,11 @@
 },
 "1602220": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1602250": {
 "agenda_url": "",
@@ -3195,9 +3269,11 @@
 },
 "1602910": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1602940": {
 "agenda_url": "",
@@ -3227,15 +3303,19 @@
 },
 "1603090": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1603180": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1603240": {
 "agenda_url": "https://www.tfsd.org/page/school-board",
@@ -3598,9 +3678,11 @@
 },
 "1706420": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1706480": {
 "agenda_url": "https://www.district87.org/page/board-of-education-members",
@@ -3611,9 +3693,11 @@
 },
 "1706510": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1706540": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/1717",
@@ -3839,9 +3923,11 @@
 },
 "1710530": {
 "agenda_url": "http://www.coalcity.k12.il.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.coalcity.k12.il.us"
 },
 "1710650": {
 "agenda_url": "https://www.kahoks.org/13287_1",
@@ -3933,9 +4019,11 @@
 },
 "1712450": {
 "agenda_url": "http://www.district148.net",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.district148.net"
 },
 "1712540": {
 "agenda_url": "http://www.dg58.org",
@@ -4360,9 +4448,11 @@
 },
 "1719560": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1719620": {
 "agenda_url": "",
@@ -4549,9 +4639,11 @@
 },
 "1722800": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1722830": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/3238",
@@ -4616,9 +4708,11 @@
 },
 "1723850": {
 "agenda_url": "http://www.lyons103.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.lyons103.org"
 },
 "1723880": {
 "agenda_url": "",
@@ -4691,15 +4785,19 @@
 },
 "1724720": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1724780": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1724870": {
 "agenda_url": "https://www.marshallk12.net/",
@@ -4724,9 +4822,11 @@
 },
 "1725020": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1725050": {
 "agenda_url": "https://www.mattoon.k12.il.us/",
@@ -5499,9 +5599,11 @@
 },
 "1740500": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1740800": {
 "agenda_url": "https://www.d121.org/ourschool/board-of-education",
@@ -5639,9 +5741,11 @@
 },
 "1743860": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "1743890": {
 "agenda_url": "https://go.boarddocs.com/il/zbths/Board.nsf/Public",
@@ -5719,9 +5823,11 @@
 },
 "1800390": {
 "agenda_url": "http://batesvilleinschools.com/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://batesvilleinschools.com/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://batesvilleinschools.com/"
 },
 "1800420": {
 "agenda_url": "https://www.baugo.org/school_board",
@@ -5732,9 +5838,17 @@
 },
 "1800450": {
 "agenda_url": "http://www.bgcs.k12.in.us/",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://www.bgcs.k12.in.us/",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.bgcs.k12.in.us/",
+"platform": "blocked",
+"web_tried": "http://www.bgcs.k12.in.us/"
 },
 "1800480": {
 "agenda_url": "https://www.benton.k12.in.us/47094_2",
@@ -6126,9 +6240,11 @@
 },
 "1804260": {
 "agenda_url": "http://www.hhsc.k12.in.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.hhsc.k12.in.us/"
 },
 "1804320": {
 "agenda_url": "https://hammond.k12.in.us",
@@ -6194,9 +6310,11 @@
 },
 "1804980": {
 "agenda_url": "http://www.jayschools.k12.in.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.jayschools.k12.in.us/"
 },
 "1805190": {
 "agenda_url": "https://www.jcsc.org/board",
@@ -6640,9 +6758,11 @@
 },
 "1809480": {
 "agenda_url": "http://www.rbbcsc.k12.in.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.rbbcsc.k12.in.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.rbbcsc.k12.in.us"
 },
 "1809510": {
 "agenda_url": "https://go.boarddocs.com/in/rcs/Board.nsf/Public",
@@ -6678,10 +6798,19 @@
 "platform": "site"
 },
 "1810020": {
+"agenda_url": "https://www.scsd2.k12.in.us/about/board",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.scsd2.k12.in.us",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://www.scsd2.k12.in.us",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_tried": "http://www.scsd2.k12.in.us"
 },
 "1810080": {
 "agenda_url": "https://www.scsc.k12.in.us/school-board",
@@ -6860,10 +6989,19 @@
 "web_tried": "http://www.tricreek.k12.in.us"
 },
 "1811580": {
+"agenda_url": "http://tlschools.com/",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://tlschools.com",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_tried": "http://tlschools.com"
 },
 "1811610": {
 "agenda_url": "https://www.uc.k12.in.us/",
@@ -6945,9 +7083,11 @@
 },
 "1812450": {
 "agenda_url": "http://www.wcs.k12.in.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.wcs.k12.in.us/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.wcs.k12.in.us/"
 },
 "1812720": {
 "agenda_url": "https://www.msdwt.k12.in.us/school-board-meeting-schedule",
@@ -6969,10 +7109,19 @@
 "platform": "site"
 },
 "1812880": {
+"agenda_url": "https://ww17.frankton-lapel.org/",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.frankton-lapel.org",
-"checked": "2026-11-09",
-"note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_tried": "http://www.frankton-lapel.org"
 },
 "1812900": {
 "agenda_url": "https://www.westnoble.k12.in.us/page/board-of-education",
@@ -7444,9 +7593,11 @@
 },
 "1916530": {
 "agenda_url": "http://www.lemars.k12.ia.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.lemars.k12.ia.us"
 },
 "1916680": {
 "agenda_url": "https://www.lewiscentral.org/",
@@ -7622,10 +7773,19 @@
 "platform": "site"
 },
 "1922470": {
+"agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36032269&amp;MID=34010",
+"checked": "2026-12-10",
+"fallback": "https://www.pellaschools.org/district/school-board/",
+"history": [
+{
 "agenda_url": "http://www.pellaschools.org",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://www.pellaschools.org",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "via board page",
+"platform": "eboard",
+"web_tried": "http://www.pellaschools.org"
 },
 "1922530": {
 "agenda_url": "https://www.perry.k12.ia.us/43281_1",
@@ -9032,15 +9192,19 @@
 },
 "2101740": {
 "agenda_url": "http://www.erlanger.k12.ky.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.erlanger.k12.ky.us/"
 },
 "2101760": {
 "agenda_url": "http://www.estill.k12.ky.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.estill.k12.ky.us/"
 },
 "2101860": {
 "agenda_url": "https://www.fcps.net/about/board-of-education",
@@ -9177,9 +9341,11 @@
 },
 "2102640": {
 "agenda_url": "http://www.hart.k12.ky.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.hart.k12.ky.us/"
 },
 "2102670": {
 "agenda_url": "https://www.hazard.kyschools.us/page/board-meeting-archive",
@@ -9209,9 +9375,11 @@
 },
 "2102940": {
 "agenda_url": "http://www.jackson.k12.ky.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.jackson.k12.ky.us/"
 },
 "2102990": {
 "agenda_url": "https://www.jefferson.kyschools.us/page/board-of-education",
@@ -9745,9 +9913,11 @@
 },
 "2200120": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200125": {
 "agenda_url": "",
@@ -9797,15 +9967,19 @@
 },
 "2200233": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200235": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200240": {
 "agenda_url": "",
@@ -9831,9 +10005,11 @@
 },
 "2200297": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200300": {
 "agenda_url": "https://caddoschools-org.community.diligentoneplatform.com/Portal/\\",
@@ -9893,9 +10069,11 @@
 },
 "2200480": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200510": {
 "agenda_url": "",
@@ -9937,15 +10115,19 @@
 },
 "2200660": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200690": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200720": {
 "agenda_url": "https://www.iberiaschools.org/126523_2",
@@ -9973,9 +10155,11 @@
 },
 "2200780": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200810": {
 "agenda_url": "",
@@ -10044,9 +10228,11 @@
 },
 "2200960": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2200990": {
 "agenda_url": "",
@@ -10104,9 +10290,11 @@
 },
 "2201170": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2201200": {
 "agenda_url": "https://www.opsb.net/about-us/school-board",
@@ -10134,9 +10322,11 @@
 },
 "2201260": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2201290": {
 "agenda_url": "",
@@ -10154,9 +10344,11 @@
 },
 "2201350": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2201380": {
 "agenda_url": "",
@@ -10325,9 +10517,11 @@
 },
 "2201980": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2202010": {
 "agenda_url": "",
@@ -11049,9 +11243,11 @@
 },
 "2502400": {
 "agenda_url": "http://bedfordps.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://bedfordps.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://bedfordps.org"
 },
 "2502430": {
 "agenda_url": "https://www.belchertownps.org/agenda-minutes/",
@@ -11437,9 +11633,11 @@
 },
 "2505790": {
 "agenda_url": "http://hanoverschools.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://hanoverschools.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://hanoverschools.org"
 },
 "2505970": {
 "agenda_url": "https://www.haverhill-ps.org/landing-meeting-minutes",
@@ -11772,9 +11970,17 @@
 },
 "2508820": {
 "agenda_url": "http://www.north-reading.k12.ma.us/Pages/index",
-"checked": "2026-11-09",
-"note": "unreachable: HTTPError",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://www.north-reading.k12.ma.us/Pages/index",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.north-reading.k12.ma.us/Pages/index",
+"platform": "blocked",
+"web_tried": "http://www.north-reading.k12.ma.us/Pages/index"
 },
 "2508850": {
 "agenda_url": "https://northamptonschools.org/",
@@ -11867,9 +12073,11 @@
 },
 "2509930": {
 "agenda_url": "http://www.randolph.k12.ma.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.randolph.k12.ma.us"
 },
 "2509990": {
 "agenda_url": "https://www.reading.k12.ma.us/en-US",
@@ -11907,9 +12115,11 @@
 },
 "2510500": {
 "agenda_url": "http://www.saugus.k12.ma.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.saugus.k12.ma.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.saugus.k12.ma.us"
 },
 "2510560": {
 "agenda_url": "https://www.scit.org/",
@@ -12010,9 +12220,11 @@
 },
 "2511220": {
 "agenda_url": "http://www.stonehamschools.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.stonehamschools.org"
 },
 "2511250": {
 "agenda_url": "https://www.stoughtonschools.org/page/school-committee-meetings-agendas-minutes",
@@ -12201,9 +12413,17 @@
 },
 "2512750": {
 "agenda_url": "http://www.westonschools.org",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://www.westonschools.org",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.westonschools.org",
+"platform": "blocked",
+"web_tried": "http://www.westonschools.org"
 },
 "2512780": {
 "agenda_url": "https://www.westportschools.org/about/westport-school-committee/past-agendas",
@@ -12256,9 +12476,11 @@
 },
 "2513170": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2513200": {
 "agenda_url": "https://www.woburnps.com/",
@@ -12420,9 +12642,11 @@
 },
 "2601118": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2601125": {
 "agenda_url": "https://www.nhaschools.com/schools/westfield-charter-academy",
@@ -12439,10 +12663,19 @@
 "platform": "site"
 },
 "2601950": {
+"agenda_url": "https://www.adrianmaples.org/district/board-of-education.php",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.theadrianmaples.com",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://www.theadrianmaples.com",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_tried": "http://www.theadrianmaples.com"
 },
 "2601980": {
 "agenda_url": "https://www.airportschools.com/en-US/pages/47b5c727-ac05-4a5e-be83-27b12a0fbbee",
@@ -13665,9 +13898,11 @@
 },
 "2622200": {
 "agenda_url": "http://www.lasd.net",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.lasd.net",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.lasd.net"
 },
 "2622290": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/1640",
@@ -14382,9 +14617,11 @@
 },
 "2635220": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "2635310": {
 "agenda_url": "",
@@ -14794,10 +15031,18 @@
 "platform": "site"
 },
 "2703150": {
+"agenda_url": "http://annandale.k12.mn.us",
+"checked": "2026-12-10",
+"history": [
+{
 "agenda_url": "http://www.annandale.k12.mn.us/",
-"checked": "2026-11-09",
-"note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://annandale.k12.mn.us",
+"platform": "blocked",
+"web_tried": "http://www.annandale.k12.mn.us/"
 },
 "2703180": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/2720",
@@ -15750,9 +15995,11 @@
 },
 "2800200": {
 "agenda_url": "http://www.houston.k12.ms.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.houston.k12.ms.us"
 },
 "2800390": {
 "agenda_url": "https://www.alcornschools.org/o/alcorn-school-district/page/school-board",
@@ -15887,9 +16134,11 @@
 },
 "2801220": {
 "agenda_url": "http://copiah.ms",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://copiah.ms"
 },
 "2801260": {
 "agenda_url": "https://www.corinth.k12.ms.us/about-us/board-of-trustees",
@@ -16103,9 +16352,11 @@
 },
 "2802460": {
 "agenda_url": "http://www.laurelschools.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.laurelschools.org/"
 },
 "2802490": {
 "agenda_url": "https://www.lawcosd.org/77401_2",
@@ -16233,10 +16484,19 @@
 "platform": "eboard"
 },
 "2803120": {
+"agenda_url": "https://www.newalbanyschools.us/",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://nasd.ms",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://nasd.ms",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_tried": "http://nasd.ms"
 },
 "2803150": {
 "agenda_url": "https://www.newton.k12.ms.us/69256_2",
@@ -16357,9 +16617,11 @@
 },
 "2803690": {
 "agenda_url": "http://www.pontotoc.k12.ms.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.pontotoc.k12.ms.us"
 },
 "2803720": {
 "agenda_url": "https://poplarvilleschools.org/board/",
@@ -16423,9 +16685,11 @@
 },
 "2804020": {
 "agenda_url": "http://smith.k12.ms.us/s1/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://smith.k12.ms.us/s1/"
 },
 "2804050": {
 "agenda_url": "https://www.spsd.k12.ms.us/page/school-board",
@@ -16604,9 +16868,11 @@
 },
 "2900591": {
 "agenda_url": "http://WWW.KIPPSTL.ORG",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://WWW.KIPPSTL.ORG",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://WWW.KIPPSTL.ORG"
 },
 "2900592": {
 "agenda_url": "https://www.gsastl.org/",
@@ -17880,9 +18146,11 @@
 },
 "3005280": {
 "agenda_url": "http://www.bsd1.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.bsd1.org"
 },
 "3007110": {
 "agenda_url": "https://www.cfmtschools.net/school-board/sd6-trustee-board-meeting-calendar",
@@ -18044,9 +18312,11 @@
 },
 "3100021": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3100022": {
 "agenda_url": "",
@@ -18064,21 +18334,27 @@
 },
 "3100088": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3100095": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3100098": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3100112": {
 "agenda_url": "",
@@ -18148,9 +18424,11 @@
 },
 "3103600": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3103810": {
 "agenda_url": "https://www.bellevuepublicschools.org",
@@ -18177,9 +18455,11 @@
 },
 "3104100": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3104950": {
 "agenda_url": "",
@@ -18403,9 +18683,11 @@
 },
 "3176450": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3176470": {
 "agenda_url": "",
@@ -18579,9 +18861,11 @@
 },
 "3300017": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3301740": {
 "agenda_url": "",
@@ -18627,9 +18911,11 @@
 },
 "3302610": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3302640": {
 "agenda_url": "",
@@ -18647,15 +18933,19 @@
 },
 "3303240": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3303330": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3303900": {
 "agenda_url": "https://www.hopkintonschools.org/en-US",
@@ -18666,9 +18956,11 @@
 },
 "3303930": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3303960": {
 "agenda_url": "https://sau2.k12.nh.us/ashland-school-board",
@@ -18691,9 +18983,11 @@
 },
 "3304050": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3304140": {
 "agenda_url": "",
@@ -18746,15 +19040,19 @@
 },
 "3304760": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3304830": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3304890": {
 "agenda_url": "",
@@ -18792,9 +19090,11 @@
 },
 "3305520": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3305550": {
 "agenda_url": "",
@@ -18866,9 +19166,11 @@
 },
 "3307170": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3307300": {
 "agenda_url": "",
@@ -18923,10 +19225,19 @@
 "platform": "blocked"
 },
 "3400745": {
+"agenda_url": "https://ilearnschools.org/passaic-arts-science-charter-school/",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://ilearnschools.org/passaic-arts-science-charter-school/",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://ilearnschools.org/passaic-arts-science-charter-school/",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_tried": "http://ilearnschools.org/passaic-arts-science-charter-school/"
 },
 "3400751": {
 "agenda_url": "https://www.greatoakslegacy.org/about/board-of-trustees",
@@ -18944,9 +19255,11 @@
 },
 "3400772": {
 "agenda_url": "http://www.masterynj.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.masterynj.org"
 },
 "3400777": {
 "agenda_url": "https://kippnj.org/",
@@ -19453,9 +19766,11 @@
 },
 "3406000": {
 "agenda_url": "http://gcsd.k12.nj.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://gcsd.k12.nj.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://gcsd.k12.nj.us"
 },
 "3406030": {
 "agenda_url": "https://www.gloucestertownshipschools.org/",
@@ -19568,9 +19883,11 @@
 },
 "3407290": {
 "agenda_url": "http://hillsidepsnj.sites.thrillshare.com/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://hillsidepsnj.sites.thrillshare.com/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://hillsidepsnj.sites.thrillshare.com/"
 },
 "3407350": {
 "agenda_url": "https://www.hoboken.k12.nj.us/board_of_education",
@@ -19846,9 +20163,11 @@
 },
 "3410050": {
 "agenda_url": "http://www.middlesex.k12.nj.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.middlesex.k12.nj.us"
 },
 "3410110": {
 "agenda_url": "https://go.boarddocs.com/nj/middletownk12/Board.nsf/Public",
@@ -20208,9 +20527,11 @@
 },
 "3413290": {
 "agenda_url": "http://www.pointpleasant.k12.nj.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.pointpleasant.k12.nj.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.pointpleasant.k12.nj.us"
 },
 "3413350": {
 "agenda_url": "https://www.plps-k12.org/en-US",
@@ -20249,9 +20570,11 @@
 },
 "3413620": {
 "agenda_url": "http://www.rvrhs.com",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.rvrhs.com",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.rvrhs.com"
 },
 "3413650": {
 "agenda_url": "https://go.boarddocs.com/nj/rtboe/Board.nsf/Public",
@@ -21468,9 +21791,11 @@
 },
 "3601203": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3602340": {
 "agenda_url": "https://www.spartanpride.org/boe",
@@ -21989,9 +22314,11 @@
 },
 "3610080": {
 "agenda_url": "http://district.eastchesterschools.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://district.eastchesterschools.org"
 },
 "3610200": {
 "agenda_url": "https://go.boarddocs.com/ny/edgemont/Board.nsf/Public",
@@ -22023,9 +22350,11 @@
 },
 "3610680": {
 "agenda_url": "http://www.elwood.k12.ny.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.elwood.k12.ny.us"
 },
 "3610710": {
 "agenda_url": "https://go.boarddocs.com/ny/uecsd/Board.nsf/Public",
@@ -22799,9 +23128,11 @@
 },
 "3620370": {
 "agenda_url": "http://www.nhart.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.nhart.org"
 },
 "3620400": {
 "agenda_url": "https://go.boarddocs.com/ny/nhpgcp/Board.nsf/Public",
@@ -23092,9 +23423,11 @@
 },
 "3623520": {
 "agenda_url": "http://www.pjschools.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.pjschools.org"
 },
 "3623580": {
 "agenda_url": "https://www.portnet.org/apps/pages/index.jsp?uREC_ID=2835139&type=d",
@@ -23160,10 +23493,19 @@
 "platform": "boarddocs"
 },
 "3624840": {
+"agenda_url": "https://www.rockypointufsd.org/boe",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.rockypointschools.org",
-"checked": "2026-11-09",
-"note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_tried": "http://www.rockypointschools.org"
 },
 "3624900": {
 "agenda_url": "https://www.romecsd.org/page/board-of-ed",
@@ -23507,9 +23849,17 @@
 },
 "3629430": {
 "agenda_url": "http://valleystream13.com/",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://valleystream13.com/",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://valleystream13.com/",
+"platform": "blocked",
+"web_tried": "http://valleystream13.com/"
 },
 "3629520": {
 "agenda_url": "http://www.vschsd.org/",
@@ -23722,10 +24072,18 @@
 "platform": "site"
 },
 "3700064": {
+"agenda_url": "http://lncs.org",
+"checked": "2026-12-10",
+"history": [
+{
 "agenda_url": "http://www.lncs.org",
-"checked": "2026-11-09",
-"note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://lncs.org",
+"platform": "blocked",
+"web_tried": "http://www.lncs.org"
 },
 "3700069": {
 "agenda_url": "https://franklinacademy.org/",
@@ -23749,9 +24107,11 @@
 },
 "3700104": {
 "agenda_url": "http://www.pccharter.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.pccharter.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.pccharter.org"
 },
 "3700105": {
 "agenda_url": "https://www.nhaschools.com/schools/phoenix-academy",
@@ -23846,9 +24206,11 @@
 },
 "3700334": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3700356": {
 "agenda_url": "",
@@ -23906,9 +24268,11 @@
 },
 "3700477": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "3700480": {
 "agenda_url": "https://www.burke.k12.nc.us/page/board-of-education",
@@ -24222,9 +24586,11 @@
 },
 "3702880": {
 "agenda_url": "http://w.martin.k12.nc.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://w.martin.k12.nc.us"
 },
 "3702940": {
 "agenda_url": "http://www.mcdowell.k12.nc.us",
@@ -24372,9 +24738,17 @@
 },
 "3703720": {
 "agenda_url": "http://www.polkschools.org",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://www.polkschools.org",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.polkschools.org",
+"platform": "blocked",
+"web_tried": "http://www.polkschools.org"
 },
 "3703780": {
 "agenda_url": "https://www.randolph.k12.nc.us/",
@@ -24668,9 +25042,11 @@
 },
 "3812540": {
 "agenda_url": "http://www.watford-city.k12.nd.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.watford-city.k12.nd.us"
 },
 "3812930": {
 "agenda_url": "https://www.milnor.k12.nd.us/en-US",
@@ -24994,9 +25370,11 @@
 },
 "3904391": {
 "agenda_url": "http://www.elcsd.k12.oh.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.elcsd.k12.oh.us/"
 },
 "3904393": {
 "agenda_url": "https://www.eaton.k12.oh.us/school-board",
@@ -25241,9 +25619,11 @@
 },
 "3904436": {
 "agenda_url": "http://www.maumee.k12.oh.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.maumee.k12.oh.us/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.maumee.k12.oh.us/"
 },
 "3904437": {
 "agenda_url": "https://go.boarddocs.com/oh/mayoh/Board.nsf/Public",
@@ -25625,9 +26005,11 @@
 },
 "3904511": {
 "agenda_url": "http://www.wilmingtoncityschools.com",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.wilmingtoncityschools.com"
 },
 "3904513": {
 "agenda_url": "http://www.worthington.k12.oh.us/",
@@ -26409,9 +26791,11 @@
 },
 "3904831": {
 "agenda_url": "http://www.canfield.access-k12.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.canfield.access-k12.org/"
 },
 "3904834": {
 "agenda_url": "https://go.boarddocs.com/oh/poland/Board.nsf/Public",
@@ -27036,10 +27420,18 @@
 "platform": "boarddocs"
 },
 "3910017": {
+"agenda_url": "http://bedfordschools.org",
+"checked": "2026-12-10",
+"history": [
+{
 "agenda_url": "http://www.bedfordschools.org/",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://bedfordschools.org",
+"platform": "blocked",
+"web_tried": "http://www.bedfordschools.org/"
 },
 "3910018": {
 "agenda_url": "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429309&type=d",
@@ -27227,9 +27619,11 @@
 },
 "400157": {
 "agenda_url": "http://www.sequoiachoice.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.sequoiachoice.org/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.sequoiachoice.org/"
 },
 "400190": {
 "agenda_url": "https://lpaarizona.org/",
@@ -27772,9 +28166,11 @@
 },
 "401500": {
 "agenda_url": "http://bcsd15.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://bcsd15.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://bcsd15.org"
 },
 "4015210": {
 "agenda_url": "https://www.hugoschools.com/36796_1",
@@ -27898,9 +28294,11 @@
 },
 "401940": {
 "agenda_url": "http://www.chinleusd.k12.az.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.chinleusd.k12.az.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.chinleusd.k12.az.us"
 },
 "4019440": {
 "agenda_url": "https://www.mcalester.k12.ok.us/board-of-education",
@@ -28454,9 +28852,11 @@
 },
 "405360": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "405460": {
 "agenda_url": "http://www.nadaburgsd.org",
@@ -28501,9 +28901,11 @@
 },
 "406070": {
 "agenda_url": "http://www.pusd10.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.pusd10.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.pusd10.org"
 },
 "406210": {
 "agenda_url": "https://go.boarddocs.com/az/psdaz/Board.nsf/Public",
@@ -29466,9 +29868,11 @@
 },
 "4200074": {
 "agenda_url": "http://www.PPACS.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.PPACS.org"
 },
 "4200075": {
 "agenda_url": "https://www.newfoundations.org/?start=1&a=2",
@@ -29491,10 +29895,19 @@
 "platform": "blocked"
 },
 "4200088": {
+"agenda_url": "https://www.pavcsk12.org/about-us/board",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://pavcsk12.org",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_tried": "http://pavcsk12.org"
 },
 "4200093": {
 "agenda_url": "https://ww16.firstphiladelphiacharter.org/?sub1=20261110-1359-39eb-ac85-3e723f5033a8",
@@ -29539,9 +29952,11 @@
 },
 "4200824": {
 "agenda_url": "http://www.centralvalleysd.org/District",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.centralvalleysd.org/District"
 },
 "4200887": {
 "agenda_url": "http://www.reachcyber.org",
@@ -29692,9 +30107,11 @@
 },
 "4203210": {
 "agenda_url": "http://www.bellevernonarea.net/bvasd/site/default.asp",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.bellevernonarea.net/bvasd/site/default.asp"
 },
 "4203240": {
 "agenda_url": "https://www.basd.net/",
@@ -29929,9 +30346,11 @@
 },
 "4205910": {
 "agenda_url": "http://www.chichestersd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.chichestersd.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.chichestersd.org"
 },
 "4206150": {
 "agenda_url": "https://www.clearfield.org/",
@@ -30018,9 +30437,11 @@
 },
 "4207080": {
 "agenda_url": "http://www.craw.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.craw.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.craw.org"
 },
 "4207110": {
 "agenda_url": "https://go.boarddocs.com/pa/cmdvsd/Board.nsf/Public",
@@ -30239,9 +30660,11 @@
 },
 "4209990": {
 "agenda_url": "http://www.fortleboeuf.net/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.fortleboeuf.net/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.fortleboeuf.net/"
 },
 "4210070": {
 "agenda_url": "https://www.fcasd.edu/about-us/school-board/meet-the-school-board",
@@ -30387,9 +30810,11 @@
 },
 "4211490": {
 "agenda_url": "http://www.hcsd.iu5.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.hcsd.iu5.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.hcsd.iu5.org"
 },
 "4211580": {
 "agenda_url": "https://go.boarddocs.com/pa/harr/Board.nsf/Public",
@@ -30459,9 +30884,11 @@
 },
 "4212030": {
 "agenda_url": "http://www.hopewellarea.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.hopewellarea.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.hopewellarea.org"
 },
 "4212090": {
 "agenda_url": "https://huntsd.org/keystone-agenda",
@@ -31045,9 +31472,11 @@
 },
 "4218740": {
 "agenda_url": "http://www.penncrest.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.penncrest.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.penncrest.org"
 },
 "4218750": {
 "agenda_url": "http://www.pennridge.org/psd/psd.htm",
@@ -31844,9 +32273,11 @@
 },
 "4400015": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400021": {
 "agenda_url": "",
@@ -31866,27 +32297,35 @@
 },
 "4400065": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400090": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400120": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400150": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400210": {
 "agenda_url": "",
@@ -31922,9 +32361,11 @@
 },
 "4400300": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400330": {
 "agenda_url": "",
@@ -32000,9 +32441,11 @@
 },
 "4400870": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4400900": {
 "agenda_url": "https://www.providenceschools.org/about-us/school-board",
@@ -32028,15 +32471,19 @@
 },
 "4400990": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4401020": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4401050": {
 "agenda_url": "",
@@ -32062,9 +32509,11 @@
 },
 "4401170": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4401200": {
 "agenda_url": "",
@@ -32444,9 +32893,11 @@
 },
 "4503780": {
 "agenda_url": "http://www.wcsd.k12.sc.us/Page/1",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.wcsd.k12.sc.us/Page/1"
 },
 "4503810": {
 "agenda_url": "https://www.york.k12.sc.us/our-district/strategic-change-agenda-2022-2027",
@@ -33232,9 +33683,11 @@
 },
 "4700850": {
 "agenda_url": "http://www.ccetc.org/",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [],
+"note": "unreachable: ConnectionError",
+"platform": "none",
+"web_tried": "http://www.ccetc.org/"
 },
 "4700900": {
 "agenda_url": "https://www.ccs-tn.net/boardmeetings",
@@ -33291,9 +33744,11 @@
 },
 "4701230": {
 "agenda_url": "http://www.fentress.k12tn.net",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.fentress.k12tn.net"
 },
 "4701260": {
 "agenda_url": "https://www.fssd.org/about-us/board-members",
@@ -33422,9 +33877,11 @@
 },
 "4701980": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "4702010": {
 "agenda_url": "https://www.huntingdonschools.net/",
@@ -33610,9 +34067,11 @@
 },
 "4703090": {
 "agenda_url": "http://mcs.k12tn.net/index.html",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://mcs.k12tn.net/index.html"
 },
 "4703150": {
 "agenda_url": "http://www.cityschools.net/administration/director",
@@ -33709,9 +34168,11 @@
 },
 "4703720": {
 "agenda_url": "http://scottcounty.net/schoolboard/director",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://scottcounty.net/schoolboard/director"
 },
 "4703750": {
 "agenda_url": "https://www.sequatchieschools.net/district0/board-of-education",
@@ -33815,9 +34276,11 @@
 },
 "4704440": {
 "agenda_url": "http://www.wayne-lea.wayne.k12.tn.us/",
-"checked": "2026-11-09",
-"note": "unreachable: ConnectTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [],
+"note": "unreachable: ConnectionError",
+"platform": "none",
+"web_tried": "http://www.wayne-lea.wayne.k12.tn.us/"
 },
 "4704470": {
 "agenda_url": "https://www.weakleyschools.com/page/school-board",
@@ -34244,9 +34707,11 @@
 },
 "4801410": {
 "agenda_url": "http://www.bobhopeschool.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.bobhopeschool.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.bobhopeschool.org"
 },
 "4801414": {
 "agenda_url": "https://www.promesapublicschools.org/",
@@ -34607,10 +35072,19 @@
 "platform": "boardbook"
 },
 "4810800": {
+"agenda_url": "https://meetings.boardbook.org/Public/Organization/866",
+"checked": "2026-12-10",
+"fallback": "https://www.bonhamisd.org/31696_1",
+"history": [
+{
 "agenda_url": "http://www.bonhamisd.org/",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://www.bonhamisd.org/",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "via board page",
+"platform": "boardbook",
+"web_tried": "http://www.bonhamisd.org/"
 },
 "4810890": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/904",
@@ -34669,9 +35143,11 @@
 },
 "4811460": {
 "agenda_url": "http://www.brockisd.net/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.brockisd.net/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.brockisd.net/"
 },
 "4811550": {
 "agenda_url": "https://brookesmithisd.net/board-of-trustees",
@@ -35172,9 +35648,11 @@
 },
 "4816950": {
 "agenda_url": "http://www.devineisd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.devineisd.org"
 },
 "4817040": {
 "agenda_url": "https://www.dibollisd.com/79780_2",
@@ -37039,9 +37517,11 @@
 },
 "4839180": {
 "agenda_url": "http://www.sisd.sangerisd.net",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.sisd.sangerisd.net"
 },
 "4839270": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/3257",
@@ -37768,9 +38248,11 @@
 },
 "4900270": {
 "agenda_url": "http://www.emerycsd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.emerycsd.org"
 },
 "4900300": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/3241",
@@ -38058,9 +38540,11 @@
 },
 "5000399": {
 "agenda_url": "http://www.fcsuvt.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.fcsuvt.org/"
 },
 "5000400": {
 "agenda_url": "https://www.orangesouthwest.org/schoolboard",
@@ -38144,9 +38628,11 @@
 },
 "5000431": {
 "agenda_url": "http://www.wssu.k12.vt.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.wssu.k12.vt.us/"
 },
 "5000433": {
 "agenda_url": "http://www.fnwsu.org/",
@@ -38375,9 +38861,11 @@
 },
 "5007470": {
 "agenda_url": "http://district.sf.sbschools.net/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://district.sf.sbschools.net/"
 },
 "5007530": {
 "agenda_url": "http://www.ssdvt.org/main/",
@@ -39006,9 +39494,11 @@
 },
 "5101740": {
 "agenda_url": "http://www.gcps1.com",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.gcps1.com",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.gcps1.com"
 },
 "5101770": {
 "agenda_url": "https://go.boarddocs.com/va/halifax/Board.nsf/Public",
@@ -39673,9 +40163,11 @@
 },
 "5300150": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5300240": {
 "agenda_url": "https://go.boarddocs.com/WA/apswa/Board.nsf/Public",
@@ -39974,9 +40466,11 @@
 },
 "5302370": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5302400": {
 "agenda_url": "https://go.boarddocs.com/wa/edmonds/Board.nsf/Public",
@@ -40162,9 +40656,11 @@
 },
 "5304260": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5304470": {
 "agenda_url": "",
@@ -40303,9 +40799,11 @@
 },
 "5305670": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5305700": {
 "agenda_url": "https://www.northbeachschools.org/our-district/board-of-directors/general-board-meeting-information",
@@ -40316,9 +40814,11 @@
 },
 "5305730": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5305760": {
 "agenda_url": "",
@@ -40404,9 +40904,11 @@
 },
 "5306450": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5306480": {
 "agenda_url": "https://www.othelloschools.org/about-osd/school-board",
@@ -40814,9 +41316,11 @@
 },
 "5309360": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5309450": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/997",
@@ -40888,9 +41392,11 @@
 },
 "5310050": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5310110": {
 "agenda_url": "https://www.ysd7.org/",
@@ -40933,9 +41439,11 @@
 },
 "5400090": {
 "agenda_url": "",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "no website in NCES",
-"platform": "none"
+"platform": "none",
+"web_tried": ""
 },
 "5400120": {
 "agenda_url": "",
@@ -40945,9 +41453,11 @@
 },
 "5400150": {
 "agenda_url": "http://brooke.schoolwires.net/Domain/4",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://brooke.schoolwires.net/Domain/4"
 },
 "5400180": {
 "agenda_url": "http://www.cabellcountyschools.com/",
@@ -41260,9 +41770,11 @@
 },
 "5401560": {
 "agenda_url": "http://www.edline.net/pages/wetzel_county_school_district",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.edline.net/pages/wetzel_county_school_district"
 },
 "5401620": {
 "agenda_url": "https://go.boarddocs.com/wv/woodwv/Board.nsf/Public",
@@ -41402,9 +41914,11 @@
 },
 "5500960": {
 "agenda_url": "http://www.bdusd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.bdusd.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.bdusd.org"
 },
 "5501050": {
 "agenda_url": "https://www.sdb.k12.wi.us/board-of-education-41/home",
@@ -41669,9 +42183,11 @@
 },
 "5505610": {
 "agenda_url": "http://www.grafton.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.grafton.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.grafton.k12.wi.us"
 },
 "5505670": {
 "agenda_url": "https://www.gk12.net/",
@@ -41725,9 +42241,11 @@
 },
 "5506180": {
 "agenda_url": "http://www.arrowheadschools.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.arrowheadschools.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.arrowheadschools.org"
 },
 "5506270": {
 "agenda_url": "https://www.hayward.k12.wi.us/district_information/board_of_education",
@@ -42096,9 +42614,11 @@
 },
 "5510590": {
 "agenda_url": "http://www.newlondon.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.newlondon.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.newlondon.k12.wi.us"
 },
 "5510620": {
 "agenda_url": "http://www.newrichmond.k12.wi.us",
@@ -42217,9 +42737,11 @@
 },
 "5512060": {
 "agenda_url": "http://www.portage.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.portage.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.portage.k12.wi.us"
 },
 "5512150": {
 "agenda_url": "http://www.pdc.k12.wi.us",
@@ -42249,15 +42771,19 @@
 },
 "5512660": {
 "agenda_url": "http://www.rsd.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.rsd.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.rsd.k12.wi.us"
 },
 "5512720": {
 "agenda_url": "http://www.rhinelander.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.rhinelander.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.rhinelander.k12.wi.us"
 },
 "5512810": {
 "agenda_url": "https://www.ricelake.k12.wi.us/boardofeducation",
@@ -42360,15 +42886,25 @@
 },
 "5514040": {
 "agenda_url": "http://www.sdsm.k12.wi.us",
-"checked": "2026-11-09",
-"note": "unreachable: ReadTimeout",
-"platform": "none"
+"checked": "2026-12-10",
+"history": [
+{
+"agenda_url": "http://www.sdsm.k12.wi.us",
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.sdsm.k12.wi.us",
+"platform": "blocked",
+"web_tried": "http://www.sdsm.k12.wi.us"
 },
 "5514160": {
 "agenda_url": "http://www.spartan.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.spartan.org"
 },
 "5514250": {
 "agenda_url": "https://www.rvschools.org/school-board",
@@ -42491,9 +43027,11 @@
 },
 "5515840": {
 "agenda_url": "http://www.waupaca.k12.wi.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.waupaca.k12.wi.us",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.waupaca.k12.wi.us"
 },
 "5515870": {
 "agenda_url": "https://go.boarddocs.com/wi/waupun/Board.nsf/Public",
@@ -42572,9 +43110,11 @@
 },
 "5516620": {
 "agenda_url": "http://www.wfbschools.com",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.wfbschools.com",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.wfbschools.com"
 },
 "5516680": {
 "agenda_url": "https://go.boarddocs.com/wi/wwusd/Board.nsf/Public",
@@ -42956,10 +43496,19 @@
 "platform": "site"
 },
 "600043": {
+"agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030843",
+"checked": "2026-12-10",
+"fallback": "https://www.scottsvalleyusd.org/",
+"history": [
+{
 "agenda_url": "http://www.scottsvalleyusd.org",
-"checked": "2026-11-09",
-"note": "HTTP 403 at http://www.scottsvalleyusd.org",
-"platform": "blocked"
+"platform": "blocked",
+"until": "2026-12-10"
+}
+],
+"note": "",
+"platform": "simbli",
+"web_tried": "http://www.scottsvalleyusd.org"
 },
 "600044": {
 "agenda_url": "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3779919&type=d&pREC_ID=2447102",
@@ -43024,9 +43573,11 @@
 },
 "600061": {
 "agenda_url": "http://www.riverbankusd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.riverbankusd.org"
 },
 "600062": {
 "agenda_url": "https://www.ojusd.org/district/curriculum-and-instruction/curriculum/instructional-minutes",
@@ -43229,9 +43780,11 @@
 },
 "601488": {
 "agenda_url": "http://palihigh.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://palihigh.org",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://palihigh.org"
 },
 "601500": {
 "agenda_url": "https://ofy.org/#board-notices",
@@ -43405,10 +43958,18 @@
 "platform": "simbli"
 },
 "601898": {
+"agenda_url": "http://www.myvaughncharter.com",
+"checked": "2026-12-10",
+"history": [
+{
 "agenda_url": "http://myvaughncharter.com",
-"checked": "2026-11-09",
-"note": "unreachable: HTTPError",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "HTTP 403 at http://www.myvaughncharter.com",
+"platform": "blocked",
+"web_tried": "http://myvaughncharter.com"
 },
 "601902": {
 "agenda_url": "https://www.ecrchs.net/",
@@ -43588,9 +44149,11 @@
 },
 "602284": {
 "agenda_url": "http://www.ocsarts.net/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "HTTP 403 at http://www.ocsarts.net/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.ocsarts.net/"
 },
 "602310": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030683",
@@ -44880,9 +45443,11 @@
 },
 "617220": {
 "agenda_url": "http://www.hilmar.k12.ca.us",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectTimeout",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.hilmar.k12.ca.us"
 },
 "617340": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030263",
@@ -45100,9 +45665,11 @@
 },
 "620850": {
 "agenda_url": "http://lamontesd.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: ConnectionError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://lamontesd.org/"
 },
 "620880": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030290",
@@ -46021,10 +46588,19 @@
 "platform": "none"
 },
 "632040": {
+"agenda_url": "https://www.reddingschools.net/school_board",
+"checked": "2026-12-10",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.reddingschools.net/home",
-"checked": "2026-11-09",
-"note": "unreachable: ReadTimeout",
-"platform": "none"
+"platform": "none",
+"until": "2026-12-10"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_tried": "http://www.reddingschools.net/home"
 },
 "632070": {
 "agenda_url": "https://www.redlandsusd.net/board-of-education",
@@ -46711,9 +47287,11 @@
 },
 "639000": {
 "agenda_url": "http://www.templetonusd.org",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.templetonusd.org"
 },
 "639180": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031141",
@@ -47277,9 +47855,11 @@
 },
 "802070": {
 "agenda_url": "http://www.alamosaschools.org/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "robots.txt disallows http://www.alamosaschools.org/",
-"platform": "blocked"
+"platform": "blocked",
+"web_tried": "http://www.alamosaschools.org/"
 },
 "802190": {
 "agenda_url": "https://go.boarddocs.com/co/asdco/Board.nsf/Public",
@@ -47397,9 +47977,11 @@
 },
 "803090": {
 "agenda_url": "http://www.cortez.k12.co.us/",
-"checked": "2026-11-09",
+"checked": "2026-12-10",
+"history": [],
 "note": "unreachable: SSLError",
-"platform": "none"
+"platform": "none",
+"web_tried": "http://www.cortez.k12.co.us/"
 },
 "803330": {
 "agenda_url": "https://www.deltaschools.com/en-US",

@@ -1,61 +1,6 @@
 {
 "runs": [
 {
-"run_id": "20261111T025900Z",
-"started": "2026-11-11T02:59:00+00:00",
-"finished": "2026-11-11T05:19:11+00:00",
-"status": "partial",
-"counts": {
-"classified": 823,
-"discovered": 1233,
-"queued": 1233,
-"fetched": 258,
-"parsed_matches": 328,
-"new_records": 160,
-"disp_review": 25,
-"qualified": 25,
-"disp_low": 90,
-"failed": 23,
-"failed_robots": 18,
-"fallback_reads": 34,
-"failed_forbidden": 5,
-"disp_duplicate": 45,
-"duplicated": 213,
-"deferred": 952,
-"not_queued": 0,
-"money_matches": 172
-},
-"sources": {
-"classify": {
-"ok": true,
-"note": ""
-},
-"agendas": {
-"ok": false,
-"note": "budget reached"
-},
-"usaspending": {
-"ok": true,
-"note": ""
-},
-"grants_gov": {
-"ok": true,
-"note": ""
-}
-},
-"notes": [],
-"minutes": 137.9,
-"http": {
-"fetched": 2002,
-"pdfs": 112,
-"pdf_pages": 628,
-"ocr_pages": 14,
-"ocr_docs": 18,
-"image_only_pages": 14,
-"docs_skipped_time": 9
-}
-},
-{
 "run_id": "20261112T025921Z",
 "started": "2026-11-12T02:59:21+00:00",
 "finished": "2026-11-12T05:19:33+00:00",
@@ -1887,24 +1832,100 @@
 "image_only_pages": 0,
 "docs_skipped_time": 29
 }
+},
+{
+"run_id": "20261210T165552Z",
+"started": "2026-12-10T16:55:52+00:00",
+"finished": "2026-12-10T19:16:07+00:00",
+"status": "partial",
+"counts": {
+"classified": 219,
+"discovered": 954,
+"queued": 954,
+"failed": 254,
+"failed_forbidden": 207,
+"fetched": 685,
+"fallback_reads": 85,
+"parsed_matches": 612,
+"duplicated": 540,
+"new_records": 97,
+"disp_low": 57,
+"disp_review": 15,
+"qualified": 15,
+"failed_not_found": 1,
+"failed_robots": 24,
+"failed_bot_wall": 16,
+"failed_timeout": 6,
+"disp_duplicate": 25,
+"deferred": 15,
+"not_queued": 0,
+"money_matches": 129
+},
+"sources": {
+"classify": {
+"ok": true,
+"note": ""
+},
+"agendas": {
+"ok": false,
+"note": "budget reached"
+},
+"usaspending": {
+"ok": true,
+"note": ""
+},
+"grants_gov": {
+"ok": true,
+"note": ""
+}
+},
+"notes": [],
+"yield": {
+"boardbook": {
+"reads": 88,
+"matches": 118
+},
+"fallback": {
+"reads": 85,
+"matches": 20
+},
+"pmn+none": {
+"reads": 1,
+"matches": 3
+},
+"site": {
+"reads": 511,
+"matches": 342
+}
+},
+"minutes": 136.5,
+"http": {
+"fetched": 2162,
+"pdfs": 209,
+"pdf_pages": 1094,
+"ocr_pages": 19,
+"ocr_docs": 21,
+"image_only_pages": 19,
+"docs_skipped_time": 13
+}
 }
 ],
 "sources": {
 "classify": {
-"last_attempted": "2026-12-09T14:55:13+00:00",
-"last_success": "2026-12-09T14:55:13+00:00"
+"last_attempted": "2026-12-10T16:59:21+00:00",
+"last_success": "2026-12-10T16:59:21+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-09T17:11:11+00:00",
+"last_attempted": "2026-12-10T19:15:53+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-09T17:11:19+00:00",
-"last_success": "2026-12-09T17:11:19+00:00"
+"last_attempted": "2026-12-10T19:16:04+00:00",
+"last_success": "2026-12-10T19:16:04+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-09T17:11:22+00:00",
-"last_success": "2026-12-09T17:11:22+00:00"
+"last_attempted": "2026-12-10T19:16:07+00:00",
+"last_success": "2026-12-10T19:16:07+00:00"
 }
 }
 }
