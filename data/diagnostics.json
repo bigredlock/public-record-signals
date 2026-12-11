@@ -1,11 +1,11 @@
 {
-"generated": "2026-12-10T19:15:53+00:00",
+"generated": "2026-12-11T20:30:43+00:00",
 "by_code": {
-"forbidden": 1461,
+"forbidden": 1462,
 "robots": 465,
 "bot_wall": 215,
-"not_found": 8,
-"timeout": 6,
+"not_found": 9,
+"timeout": 7,
 "js_required": 2
 },
 "failures": [
@@ -2233,6 +2233,19 @@
 "url": "https://go.boarddocs.com/in/evsc/Board.nsf/Public"
 },
 {
+"nces_id": "2007950",
+"code": "not_found",
+"note": "404 Client Error: Not Found for url: https://www.kckschools.org/board-of-education-meeting-notices",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-18",
+"district": "Kansas City",
+"state": "Kansas",
+"students": 21538,
+"platform": "site",
+"url": "https://www.kckschools.org/board-of-education-meeting-notices"
+},
+{
 "nces_id": "5300480",
 "code": "forbidden",
 "note": "HTTP 403 at https://www.bethelsd.org/about-our-district/board-of-directors",
@@ -2974,6 +2987,19 @@
 "url": "https://go.boarddocs.com/wi/gbapsd/Board.nsf/Public"
 },
 {
+"nces_id": "5507320",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.kusd.edu/board-education/",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-25",
+"district": "Kenosha School District",
+"state": "Wisconsin",
+"students": 18315,
+"platform": "site",
+"url": "https://www.kusd.edu/board-education/"
+},
+{
 "nces_id": "2803830",
 "code": "forbidden",
 "note": "HTTP 403 at https://www.rcsd.ms/about-rcsd/school-board-districts",
@@ -3128,6 +3154,19 @@
 "students": 17683,
 "platform": "site",
 "url": "https://www.rssed.org/70048_1"
+},
+{
+"nces_id": "627240",
+"code": "timeout",
+"note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-12",
+"district": "Newport-Mesa Unified",
+"state": "California",
+"students": 17635,
+"platform": "site",
+"url": "https://www.nmusd.us/default.aspx"
 },
 {
 "nces_id": "601620",

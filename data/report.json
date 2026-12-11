@@ -1,63 +1,61 @@
 {
-"generated": "2026-12-10T19:16:11+00:00",
-"run_id": "20261210T165552Z",
+"generated": "2026-12-11T20:31:00+00:00",
+"run_id": "20261211T181042Z",
 "status": "partial",
-"last_agenda_run": "2026-12-10",
-"districts_read": 685,
-"new_matches": 97,
-"feed_size": 4490,
+"last_agenda_run": "2026-12-11",
+"districts_read": 182,
+"new_matches": 50,
+"feed_size": 4528,
 "walked_total": 5817,
-"checked_last_7_days": 2836,
-"failed_total": 2157,
-"deferred": 15,
+"checked_last_7_days": 2722,
+"failed_total": 2160,
+"deferred": 185,
 "ledger": {
-"records": 6765,
-"review": 1175,
-"changed": 5,
-"low": 3310,
-"duplicate": 2275,
-"groups": 4252,
-"next_seq": 6766
+"records": 6815,
+"review": 1190,
+"changed": 7,
+"low": 3331,
+"duplicate": 2287,
+"groups": 4283,
+"next_seq": 6816
 },
 "counts": {
-"classified": 219,
-"discovered": 954,
-"queued": 954,
-"failed": 254,
-"failed_forbidden": 207,
-"fetched": 685,
-"fallback_reads": 85,
-"parsed_matches": 612,
-"duplicated": 540,
-"new_records": 97,
-"disp_low": 57,
+"classified": 331,
+"discovered": 370,
+"queued": 370,
+"fetched": 182,
+"parsed_matches": 704,
+"duplicated": 666,
+"new_records": 50,
 "disp_review": 15,
-"qualified": 15,
+"qualified": 17,
+"disp_duplicate": 12,
+"disp_low": 21,
+"disp_changed": 2,
+"failed": 3,
 "failed_not_found": 1,
-"failed_robots": 24,
-"failed_bot_wall": 16,
-"failed_timeout": 6,
-"disp_duplicate": 25,
-"deferred": 15,
+"failed_forbidden": 1,
+"failed_timeout": 1,
+"deferred": 185,
 "not_queued": 0,
-"money_matches": 129
+"money_matches": 130
 },
 "sources": {
 "classify": {
-"last_attempted": "2026-12-10T16:59:21+00:00",
-"last_success": "2026-12-10T16:59:21+00:00"
+"last_attempted": "2026-12-11T18:16:04+00:00",
+"last_success": "2026-12-11T18:16:04+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-10T19:15:53+00:00",
+"last_attempted": "2026-12-11T20:30:43+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-10T19:16:04+00:00",
-"last_success": "2026-12-10T19:16:04+00:00"
+"last_attempted": "2026-12-11T20:30:52+00:00",
+"last_success": "2026-12-11T20:30:52+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-10T19:16:07+00:00",
-"last_success": "2026-12-10T19:16:07+00:00"
+"last_attempted": "2026-12-11T20:30:55+00:00",
+"last_success": "2026-12-11T20:30:55+00:00"
 }
 },
 "blocked": [
@@ -2584,6 +2582,19 @@
 "url": "https://go.boarddocs.com/wi/gbapsd/Board.nsf/Public"
 },
 {
+"nces_id": "5507320",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.kusd.edu/board-education/",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-25",
+"district": "Kenosha School District",
+"state": "Wisconsin",
+"students": 18315,
+"platform": "site",
+"url": "https://www.kusd.edu/board-education/"
+},
+{
 "nces_id": "2803830",
 "code": "forbidden",
 "note": "HTTP 403 at https://www.rcsd.ms/about-rcsd/school-board-districts",
@@ -2647,22 +2658,9 @@
 "students": 17985,
 "platform": "site",
 "url": "https://www.davidson.k12.nc.us/staff/davidson-county-association-of-educational-office-professionals-dcaeop/minutes"
-},
-{
-"nces_id": "2931650",
-"code": "forbidden",
-"note": "HTTP 403 at https://www.wentzville.k12.mo.us/about/board-of-education",
-"attempts": 1,
-"last": "2026-12-03",
-"retry_after": "2026-12-17",
-"district": "WENTZVILLE R-IV",
-"state": "Missouri",
-"students": 17973,
-"platform": "site",
-"url": "https://www.wentzville.k12.mo.us/about/board-of-education"
 }
 ],
-"blocked_count": 1926,
+"blocked_count": 1927,
 "errors": [
 {
 "nces_id": "1302550",
@@ -2990,6 +2988,19 @@
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030338"
 },
 {
+"nces_id": "2007950",
+"code": "not_found",
+"note": "404 Client Error: Not Found for url: https://www.kckschools.org/board-of-education-meeting-notices",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-18",
+"district": "Kansas City",
+"state": "Kansas",
+"students": 21538,
+"platform": "site",
+"url": "https://www.kckschools.org/board-of-education-meeting-notices"
+},
+{
 "nces_id": "640150",
 "code": "bot_wall",
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030472",
@@ -3131,6 +3142,19 @@
 "students": 17683,
 "platform": "site",
 "url": "https://www.rssed.org/70048_1"
+},
+{
+"nces_id": "627240",
+"code": "timeout",
+"note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
+"attempts": 1,
+"last": "2026-12-11",
+"retry_after": "2026-12-12",
+"district": "Newport-Mesa Unified",
+"state": "California",
+"students": 17635,
+"platform": "site",
+"url": "https://www.nmusd.us/default.aspx"
 },
 {
 "nces_id": "616740",
@@ -5237,33 +5261,7 @@
 "students": 1674,
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2"
-},
-{
-"nces_id": "631170",
-"code": "bot_wall",
-"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030385 | fallback: Blocked",
-"attempts": 1,
-"last": "2026-11-28",
-"retry_after": "2026-12-12",
-"district": "Plumas Unified",
-"state": "California",
-"students": 1671,
-"platform": "simbli",
-"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030385"
-},
-{
-"nces_id": "614070",
-"code": "bot_wall",
-"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030740 | fallback: Blocked",
-"attempts": 1,
-"last": "2026-12-07",
-"retry_after": "2026-12-21",
-"district": "Fort Bragg Unified",
-"state": "California",
-"students": 1669,
-"platform": "simbli",
-"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030740"
 }
 ],
-"minutes": 136.5
+"minutes": 134.7
 }

@@ -1,19 +1,19 @@
 {
-"generated": "2026-12-10T19:16:14+00:00",
-"count": 3266,
+"generated": "2026-12-11T20:31:03+00:00",
+"count": 3251,
 "by_code": {
-"forbidden": 1461,
+"forbidden": 1462,
 "bot_wall": 215,
 "no_reader_civicclerk": 2,
 "robots": 465,
-"site_blocked": 249,
-"no_portal_found": 710,
-"no_reader_diligent": 41,
+"site_blocked": 243,
+"no_portal_found": 696,
+"no_reader_diligent": 43,
 "no_reader_eboard": 106,
+"not_found": 9,
+"timeout": 7,
 "no_reader_granicus": 1,
-"not_found": 8,
-"js_required": 2,
-"timeout": 6
+"js_required": 2
 },
 "districts": [
 {
@@ -134,7 +134,7 @@
 "platform": "civicclerk",
 "url": "https://duvalcosb.portal.civicclerk.com/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4700148",
@@ -506,7 +506,7 @@
 "platform": "diligent",
 "url": "https://stjohnsk12fl.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "802910",
@@ -1070,7 +1070,7 @@
 "platform": "blocked",
 "url": "http://www.ecsd-fl.schoolloop.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3600102",
@@ -1353,7 +1353,7 @@
 "platform": "diligent",
 "url": "https://okaloosaschools.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "100270",
@@ -2596,6 +2596,18 @@
 "last": "2026-12-01"
 },
 {
+"nces_id": "2007950",
+"district": "Kansas City",
+"state": "Kansas",
+"students": 21538,
+"code": "not_found",
+"note": "404 Client Error: Not Found for url: https://www.kckschools.org/board-of-education-meeting-notices",
+"platform": "site",
+"url": "https://www.kckschools.org/board-of-education-meeting-notices",
+"attempts": 1,
+"last": "2026-12-11"
+},
+{
 "nces_id": "5300480",
 "district": "Bethel School District",
 "state": "Washington",
@@ -3340,6 +3352,18 @@
 "last": "2026-12-01"
 },
 {
+"nces_id": "5507320",
+"district": "Kenosha School District",
+"state": "Wisconsin",
+"students": 18315,
+"code": "forbidden",
+"note": "HTTP 403 at https://www.kusd.edu/board-education/",
+"platform": "site",
+"url": "https://www.kusd.edu/board-education/",
+"attempts": 1,
+"last": "2026-12-11"
+},
+{
 "nces_id": "2803830",
 "district": "Rankin County School District",
 "state": "Mississippi",
@@ -3494,6 +3518,18 @@
 "url": "https://www.rssed.org/70048_1",
 "attempts": 2,
 "last": "2026-12-08"
+},
+{
+"nces_id": "627240",
+"district": "Newport-Mesa Unified",
+"state": "California",
+"students": 17635,
+"code": "timeout",
+"note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
+"platform": "site",
+"url": "https://www.nmusd.us/default.aspx",
+"attempts": 1,
+"last": "2026-12-11"
 },
 {
 "nces_id": "601620",
@@ -8227,7 +8263,7 @@
 "platform": "granicus",
 "url": "https://monroe-k12.granicus.com/ViewPublisher.php?view_id=1\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "622410",
@@ -13456,7 +13492,7 @@
 "platform": "none",
 "url": "http://www.levy.k12.fl.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3618240",
@@ -14224,7 +14260,7 @@
 "platform": "diligent",
 "url": "https://wakullaschooldistrict.community.diligentoneplatform.com/Portal/Welcome.aspx\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3410320",
@@ -15510,7 +15546,7 @@
 "platform": "none",
 "url": "http://www.gcps.k12.fl.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4702370",
@@ -20662,7 +20698,7 @@
 "platform": "diligent",
 "url": "https://wcsdschools.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3408850",
@@ -21999,18 +22035,6 @@
 "last": "2026-12-10"
 },
 {
-"nces_id": "1200900",
-"district": "HOLMES",
-"state": "Florida",
-"students": 3013,
-"code": "site_blocked",
-"note": "HTTP 403 at http://www.hdsb.org/",
-"platform": "blocked",
-"url": "http://www.hdsb.org/",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
 "nces_id": "100330",
 "district": "Bessemer City",
 "state": "Alabama",
@@ -23059,7 +23083,7 @@
 "platform": "none",
 "url": "http://gilchristfl.apptegy.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "901290",
@@ -25866,12 +25890,19 @@
 "district": "ODYSSEY CHARTER SCHOOLS",
 "state": "Florida",
 "students": 2379,
-"code": "no_portal_found",
-"note": "unreachable: ConnectTimeout",
-"platform": "none",
-"url": "http://www.odysseycharterschool.com",
+"code": "no_reader_diligent",
+"note": "",
+"platform": "diligent",
+"url": "https://odysseycharterschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=112<br><br>\n\nThe",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11",
+"history": [
+{
+"agenda_url": "http://www.odysseycharterschool.com",
+"platform": "none",
+"until": "2026-12-11"
+}
+]
 },
 {
 "nces_id": "2920810",
@@ -29405,7 +29436,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/ePolicy/policy.aspx?PC=IGCD&Sch=426&S=426&C=I&RevNo=1.01&T=A&Z=P&St=ADOPTED&PG=6&SN=true\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2712240",
@@ -29429,7 +29460,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031545\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2616320",
@@ -29453,7 +29484,7 @@
 "platform": "none",
 "url": "http://www.fieldlocalschools.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "607740",
@@ -29489,7 +29520,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3620640",
@@ -29513,7 +29544,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030543&ptid=amIgTZiB9plushNjl6WXhfiOQ==\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3609030",
@@ -29525,7 +29556,7 @@
 "platform": "diligent",
 "url": "https://depewschools.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5509960",
@@ -29537,7 +29568,7 @@
 "platform": "blocked",
 "url": "http://www.mosineeschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1200690",
@@ -29549,7 +29580,7 @@
 "platform": "none",
 "url": "http://www.gulf.k12.fl.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1301440",
@@ -29561,7 +29592,7 @@
 "platform": "none",
 "url": "http://www.commerce-city.k12.ga.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904780",
@@ -29585,7 +29616,7 @@
 "platform": "blocked",
 "url": "http://www.antigo.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "633240",
@@ -29657,7 +29688,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=294",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5100870",
@@ -29669,7 +29700,7 @@
 "platform": "diligent",
 "url": "https://clarke-k12-va.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904514",
@@ -29741,7 +29772,7 @@
 "platform": "none",
 "url": "http://rcs.rushville.k12.in.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3404380",
@@ -29765,7 +29796,7 @@
 "platform": "none",
 "url": "http://www.vvsschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "602136",
@@ -29789,7 +29820,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2101620",
@@ -29801,7 +29832,7 @@
 "platform": "none",
 "url": "http://www.edmonson.k12.ky.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1719530",
@@ -29813,19 +29844,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "3623280",
-"district": "PLATTSBURGH CITY SCHOOL DISTRICT",
-"state": "New York",
-"students": 1855,
-"code": "no_portal_found",
-"note": "unreachable: ReadTimeout",
-"platform": "none",
-"url": "http://www.plattscsd.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5000433",
@@ -29837,7 +29856,7 @@
 "platform": "none",
 "url": "http://www.fnwsu.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4220640",
@@ -29876,30 +29895,6 @@
 "last": "2026-12-10"
 },
 {
-"nces_id": "511700",
-"district": "POTTSVILLE SCHOOL DISTRICT",
-"state": "Arkansas",
-"students": 1838,
-"code": "no_portal_found",
-"note": "unreachable: ConnectionError",
-"platform": "none",
-"url": "http://pottsvilleschools.org",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "2500554",
-"district": "Essex North Shore Agricultural and Technical School District",
-"state": "Massachusetts",
-"students": 1830,
-"code": "site_blocked",
-"note": "HTTP 403 at http://essexnorthshore.org",
-"platform": "blocked",
-"url": "http://essexnorthshore.org",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
 "nces_id": "2511010",
 "district": "Southbridge",
 "state": "Massachusetts",
@@ -29933,7 +29928,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36031980",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3910011",
@@ -29945,7 +29940,7 @@
 "platform": "none",
 "url": "http://www.washingtonch.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3402430",
@@ -29957,7 +29952,7 @@
 "platform": "blocked",
 "url": "http://www.burlington-nj.net/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904844",
@@ -29981,7 +29976,7 @@
 "platform": "none",
 "url": "http://www.moffatsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "619320",
@@ -29993,7 +29988,7 @@
 "platform": "none",
 "url": "http://www.kvusd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3304140",
@@ -30005,7 +30000,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1719620",
@@ -30017,7 +30012,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4700450",
@@ -30113,7 +30108,7 @@
 "platform": "none",
 "url": "http://www.perucsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2200240",
@@ -30125,7 +30120,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4226070",
@@ -30137,7 +30132,7 @@
 "platform": "none",
 "url": "http://www.westernwayne.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4845630",
@@ -30149,7 +30144,7 @@
 "platform": "blocked",
 "url": "http://www.whitesboroisd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1724390",
@@ -30161,7 +30156,7 @@
 "platform": "none",
 "url": "http://www.manteno5.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1919890",
@@ -30173,7 +30168,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031410#new_tab",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2200210",
@@ -30185,7 +30180,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3602340",
@@ -30209,7 +30204,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4400720",
@@ -30221,7 +30216,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "802430",
@@ -30253,11 +30248,11 @@
 "state": "Kentucky",
 "students": 1787,
 "code": "no_portal_found",
-"note": "unreachable: ConnectTimeout",
+"note": "unreachable: HTTPError",
 "platform": "none",
 "url": "http://www.danville.k12.ky.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3703210",
@@ -30276,12 +30271,19 @@
 "district": "Paola",
 "state": "Kansas",
 "students": 1785,
-"code": "no_portal_found",
-"note": "unreachable: ConnectionError",
-"platform": "none",
-"url": "http://usd368.org",
+"code": "no_reader_diligent",
+"note": "",
+"platform": "diligent",
+"url": "https://usd368-org.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11",
+"history": [
+{
+"agenda_url": "http://usd368.org",
+"platform": "none",
+"until": "2026-12-11"
+}
+]
 },
 {
 "nces_id": "3700300",
@@ -30293,7 +30295,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36031086\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1718270",
@@ -30305,7 +30307,7 @@
 "platform": "none",
 "url": "http://www.hbg.saline.k12.il.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1925590",
@@ -30317,7 +30319,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031356\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1303090",
@@ -30329,7 +30331,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5513530",
@@ -30341,19 +30343,7 @@
 "platform": "blocked",
 "url": "http://www.seymour.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "1808280",
-"district": "Shenandoah School Corporation",
-"state": "Indiana",
-"students": 1771,
-"code": "site_blocked",
-"note": "HTTP 403 at http://www.shenandoah.k12.in.us",
-"platform": "blocked",
-"url": "http://www.shenandoah.k12.in.us",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3700840",
@@ -30365,31 +30355,7 @@
 "platform": "none",
 "url": "http://w.ecps.k12.nc.us",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "2803510",
-"district": "Pass Christian School District",
-"state": "Mississippi",
-"students": 1766,
-"code": "no_portal_found",
-"note": "unreachable: HTTPError",
-"platform": "none",
-"url": "http://pc.k12.ms.us",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "3609660",
-"district": "EAST HAMPTON UNION FREE SCHOOL DISTRICT",
-"state": "New York",
-"students": 1766,
-"code": "no_portal_found",
-"note": "unreachable: HTTPError",
-"platform": "none",
-"url": "http://www.ehufsd.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "402370",
@@ -30401,7 +30367,7 @@
 "platform": "none",
 "url": "http://www.cocsd.k12.az.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2004980",
@@ -30428,18 +30394,6 @@
 "last": "2026-12-07"
 },
 {
-"nces_id": "2311550",
-"district": "RSU 40/MSAD 40",
-"state": "Maine",
-"students": 1762,
-"code": "no_portal_found",
-"note": "unreachable: ConnectTimeout",
-"platform": "none",
-"url": "http://www.msad40.org",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
 "nces_id": "3409630",
 "district": "Manville School District",
 "state": "New Jersey",
@@ -30461,7 +30415,7 @@
 "platform": "none",
 "url": "http://www.sccs.santacruz.k12.ca.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1926370",
@@ -30473,7 +30427,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/ia/siouxcenter\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1801560",
@@ -30485,7 +30439,7 @@
 "platform": "blocked",
 "url": "http://www.centerville.k12.in.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "611220",
@@ -30497,7 +30451,7 @@
 "platform": "none",
 "url": "http://www.millercreeksd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4006060",
@@ -30521,7 +30475,7 @@
 "platform": "blocked",
 "url": "http://www.woodburysch.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4206590",
@@ -30569,19 +30523,26 @@
 "platform": "none",
 "url": "http://www.acsu.k12.vt.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "626100",
 "district": "Mountain Empire Unified",
 "state": "California",
 "students": 1743,
-"code": "site_blocked",
-"note": "HTTP 403 at http://meusd.org",
-"platform": "blocked",
-"url": "http://meusd.org",
+"code": "no_reader_eboard",
+"note": "",
+"platform": "eboard",
+"url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030832",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11",
+"history": [
+{
+"agenda_url": "http://meusd.org",
+"platform": "blocked",
+"until": "2026-12-11"
+}
+]
 },
 {
 "nces_id": "1302070",
@@ -30593,7 +30554,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3600013",
@@ -30605,7 +30566,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/meetings/TempFolder/Meetings/2025.26%20School%20Year%20Calendar%20Final_115832kcscidgjempqf4jakoz0upn4.pdf",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5515120",
@@ -30641,7 +30602,7 @@
 "platform": "blocked",
 "url": "http://az.ombudsman.com/about-ombudsman-arizona-charter/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904838",
@@ -30665,7 +30626,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2202010",
@@ -30677,7 +30638,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "602509",
@@ -30689,7 +30650,7 @@
 "platform": "blocked",
 "url": "http://www.hccts.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2804680",
@@ -30701,7 +30662,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031807&amp;revid=GY3wMOIjeZFVwNtdfmMOGg==&amp;st=Bullying&amp;mt=Exact",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2908760",
@@ -30713,7 +30674,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/SB_ePolicy/SB_PolicyOverview.aspx?S=285&Sch=285\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "904380",
@@ -30749,7 +30710,7 @@
 "platform": "none",
 "url": "http://iqca.k12start.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "636030",
@@ -30785,7 +30746,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031870\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4018700",
@@ -30809,7 +30770,7 @@
 "platform": "none",
 "url": "http://www.loganelmschools.com/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3412510",
@@ -30833,19 +30794,7 @@
 "platform": "none",
 "url": "http://www.rdusd.org",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "4207540",
-"district": "Deer Lakes SD",
-"state": "Pennsylvania",
-"students": 1713,
-"code": "no_portal_found",
-"note": "unreachable: ReadTimeout",
-"platform": "none",
-"url": "http://www.deerlakes.net",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1700005",
@@ -30857,7 +30806,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4701530",
@@ -30881,7 +30830,7 @@
 "platform": "none",
 "url": "http://www.rcusd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3400087",
@@ -30893,7 +30842,7 @@
 "platform": "blocked",
 "url": "http://www.pcsst.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1804620",
@@ -30905,7 +30854,7 @@
 "platform": "none",
 "url": "http://www.rfcsc.k12.in.us/riverforest/site/default.asp",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5513020",
@@ -30917,7 +30866,7 @@
 "platform": "blocked",
 "url": "http://www.ripon.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4801425",
@@ -30941,7 +30890,7 @@
 "platform": "blocked",
 "url": "http://www.mvrcs.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "602432",
@@ -30953,7 +30902,7 @@
 "platform": "blocked",
 "url": "http://www.fortuneschool.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3413110",
@@ -31001,7 +30950,7 @@
 "platform": "eboard",
 "url": "https://eboard.eboardsolutions.com/Index.aspx?S=2113",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3301950",
@@ -31013,7 +30962,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "632010",
@@ -31025,7 +30974,7 @@
 "platform": "none",
 "url": "http://www.tcde.tehama.k12.ca.us/redbluffjuhsd.html",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2906120",
@@ -31037,7 +30986,7 @@
 "platform": "none",
 "url": "http://www.bisonpride.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "400827",
@@ -31061,19 +31010,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36030782",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "631180",
-"district": "Plumas Lake Elementary",
-"state": "California",
-"students": 1686,
-"code": "no_reader_eboard",
-"note": "via board page",
-"platform": "eboard",
-"url": "https://simbli.eboardsolutions.com/index.aspx?S=36030384",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1810450",
@@ -31097,7 +31034,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36031914\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5507620",
@@ -31121,7 +31058,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031382#new_tab",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "627030",
@@ -31145,7 +31082,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2610080",
@@ -31169,7 +31106,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4224030",
@@ -31193,7 +31130,7 @@
 "platform": "none",
 "url": "http://www.easthamptonct.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904769",
@@ -31205,7 +31142,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032088&#038;ptid=qo79RxbUbdO3GjATNVIJ7Q==",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2802490",
@@ -31229,7 +31166,7 @@
 "platform": "blocked",
 "url": "http://www.ofpanthers.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2314775",
@@ -31241,7 +31178,7 @@
 "platform": "none",
 "url": "http://www.rsu16.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2100690",
@@ -31277,19 +31214,7 @@
 "platform": "blocked",
 "url": "http://perhamschools.org/",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "3416980",
-"district": "Warren Township School District",
-"state": "New Jersey",
-"students": 1671,
-"code": "no_portal_found",
-"note": "unreachable: ConnectTimeout",
-"platform": "none",
-"url": "http://www.warrentboe.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5501080",
@@ -31349,7 +31274,7 @@
 "platform": "none",
 "url": "http://slrsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "602390",
@@ -31361,7 +31286,7 @@
 "platform": "none",
 "url": "http://sjacademy.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "601963",
@@ -31409,7 +31334,7 @@
 "platform": "none",
 "url": "http://www.littletonps.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904443",
@@ -31421,7 +31346,7 @@
 "platform": "none",
 "url": "http://www.napoleon.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1706270",
@@ -31457,7 +31382,7 @@
 "platform": "diligent",
 "url": "https://dist159.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1303240",
@@ -31469,7 +31394,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1721750",
@@ -31481,7 +31406,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1708340",
@@ -31529,7 +31454,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4704260",
@@ -31541,7 +31466,7 @@
 "platform": "blocked",
 "url": "http://www.tornadotouch.net",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3612720",
@@ -31553,7 +31478,7 @@
 "platform": "diligent",
 "url": "https://greenburghcsd.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "405460",
@@ -31565,7 +31490,7 @@
 "platform": "blocked",
 "url": "http://www.nadaburgsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2801170",
@@ -31589,7 +31514,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/News/DetailNews.aspx?S=36031051&NTID=1&NID=317\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3304230",
@@ -31601,7 +31526,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1904830",
@@ -31613,7 +31538,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031979\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4400810",
@@ -31625,7 +31550,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904888",
@@ -31661,7 +31586,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5601030",
@@ -31673,7 +31598,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/wy/carbon1\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2507890",
@@ -31733,7 +31658,7 @@
 "platform": "blocked",
 "url": "http://www.ecsdnet.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "603030",
@@ -31769,7 +31694,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030829&revid=ZhzriviSplusplusbiplustu2UarrKQ==&ptid=amIgTZiB9plushNjl6WXhfiOQ==&secid=9slshUHzTHxaaYMVf6zKpJz3Q==&PG=6&IRP=0\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "601810",
@@ -31781,7 +31706,7 @@
 "platform": "none",
 "url": "http://www.caliva.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1903930",
@@ -31817,7 +31742,7 @@
 "platform": "diligent",
 "url": "https://phoenixcsd.community.diligentoneplatform.com/portal/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904599",
@@ -31829,7 +31754,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032082\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2511020",
@@ -31841,7 +31766,7 @@
 "platform": "diligent",
 "url": "https://sersd.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5602990",
@@ -31865,7 +31790,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2200450",
@@ -31877,7 +31802,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "401600",
@@ -31889,7 +31814,7 @@
 "platform": "none",
 "url": "http://www.campverdeschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1300990",
@@ -31901,7 +31826,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5501800",
@@ -31913,7 +31838,7 @@
 "platform": "blocked",
 "url": "http://www.browndeerschools.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5507050",
@@ -31949,7 +31874,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5400960",
@@ -31961,7 +31886,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3304890",
@@ -31973,7 +31898,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4005520",
@@ -31985,7 +31910,7 @@
 "platform": "none",
 "url": "http://www.bbisdapp.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3613950",
@@ -32009,7 +31934,7 @@
 "platform": "none",
 "url": "http://www.eastlycoming.net",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4818940",
@@ -32021,7 +31946,7 @@
 "platform": "none",
 "url": "http://www.fairfieldisd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1800480",
@@ -32045,7 +31970,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "103420",
@@ -32057,7 +31982,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=2006&amp;ptid=jiVjHpxB9kAtgzKzg3GmpQ==&amp;secid=WdslshVrKs4pluscfHplushNGLhCeQw==",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3624240",
@@ -32081,7 +32006,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1703480",
@@ -32129,7 +32054,7 @@
 "platform": "blocked",
 "url": "http://www.thesugarcreek.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904966",
@@ -32141,7 +32066,7 @@
 "platform": "none",
 "url": "http://www.burg.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "633510",
@@ -32165,7 +32090,7 @@
 "platform": "none",
 "url": "http://www.ml.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5508160",
@@ -32177,7 +32102,7 @@
 "platform": "blocked",
 "url": "http://www.littlechute.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5102370",
@@ -32189,7 +32114,7 @@
 "platform": "none",
 "url": "http://www2.madisonschools.k12.va.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3611160",
@@ -32201,7 +32126,7 @@
 "platform": "blocked",
 "url": "http://www.fpbsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4817040",
@@ -32225,7 +32150,7 @@
 "platform": "blocked",
 "url": "http://www.ewsdonline.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "602700",
@@ -32237,7 +32162,7 @@
 "platform": "diligent",
 "url": "https://andersonunionhighschooldistrict.community.diligentoneplatform.com/Portal/Policy.aspx\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4106930",
@@ -32261,7 +32186,7 @@
 "platform": "blocked",
 "url": "http://lockwoodschool.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1803030",
@@ -32286,18 +32211,6 @@
 "url": "https://winfield.community.diligentoneplatform.com/Portal/",
 "attempts": 1,
 "last": "2026-11-20"
-},
-{
-"nces_id": "2607140",
-"district": "Buchanan Community Schools",
-"state": "Michigan",
-"students": 1577,
-"code": "no_portal_found",
-"note": "unreachable: SSLError",
-"platform": "none",
-"url": "http://www.buchananschools.com",
-"attempts": 0,
-"last": "2026-11-10"
 },
 {
 "nces_id": "5103980",
@@ -32333,7 +32246,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5510740",
@@ -32345,7 +32258,7 @@
 "platform": "blocked",
 "url": "http://www.nfdlschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4700270",
@@ -32357,7 +32270,7 @@
 "platform": "none",
 "url": "http://www.bledsoe.k12.tn.us/home.html",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3600009",
@@ -32381,7 +32294,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032174",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4224300",
@@ -32405,7 +32318,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5303660",
@@ -32417,7 +32330,7 @@
 "platform": "none",
 "url": "http://www.hoquiam.k12.wa.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5602870",
@@ -32429,7 +32342,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032009\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3614400",
@@ -32465,7 +32378,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1929310",
@@ -32489,7 +32402,7 @@
 "platform": "blocked",
 "url": "http://www.mca.k12.pa.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4801417",
@@ -32501,7 +32414,7 @@
 "platform": "none",
 "url": "http://www.mycompassacademy.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3406330",
@@ -32513,7 +32426,7 @@
 "platform": "blocked",
 "url": "http://www.gogarnets.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1918840",
@@ -32525,7 +32438,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/ia/mocfv",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2201770",
@@ -32537,7 +32450,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1601140",
@@ -32549,7 +32462,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1601050",
@@ -32561,7 +32474,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1717730",
@@ -32573,7 +32486,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1800960",
@@ -32609,7 +32522,7 @@
 "platform": "diligent",
 "url": "https://kayenta-k12.community.diligentoneplatform.com/Portal/Default.aspx\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4400360",
@@ -32621,7 +32534,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1304830",
@@ -32633,7 +32546,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2926480",
@@ -32645,7 +32558,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/SB_ePolicy/SB_PolicyOverview.aspx?S=403&Sch=403\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2921600",
@@ -32657,7 +32570,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=269&Sch=269",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "601578",
@@ -32669,7 +32582,7 @@
 "platform": "diligent",
 "url": "https://mueller-charter.community.diligentoneplatform.com/Portal/Default.aspx",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5504920",
@@ -32681,7 +32594,7 @@
 "platform": "blocked",
 "url": "http://www.freedomschools.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "601616",
@@ -32693,7 +32606,7 @@
 "platform": "none",
 "url": "http://www.caliva.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1715480",
@@ -32729,7 +32642,7 @@
 "platform": "none",
 "url": "http://www.leslie.k12.ky.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "642560",
@@ -32765,7 +32678,7 @@
 "platform": "diligent",
 "url": "https://eagleridge-academy.community.diligentoneplatform.com/Portal/\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4220250",
@@ -32780,18 +32693,6 @@
 "last": "2026-12-01"
 },
 {
-"nces_id": "1705310",
-"district": "Beardstown CUSD 15",
-"state": "Illinois",
-"students": 1531,
-"code": "no_portal_found",
-"note": "unreachable: ConnectionError",
-"platform": "none",
-"url": "http://beardstown.com",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
 "nces_id": "1730810",
 "district": "Park Forest SD 163",
 "state": "Illinois",
@@ -32801,7 +32702,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2920010",
@@ -32825,7 +32726,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "637290",
@@ -32837,7 +32738,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030483",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2723400",
@@ -32861,7 +32762,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3802530",
@@ -32873,7 +32774,7 @@
 "platform": "blocked",
 "url": "http://www.belcourt.k12.nd.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4200079",
@@ -32885,7 +32786,7 @@
 "platform": "blocked",
 "url": "http://www.mbacs.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2012420",
@@ -32897,7 +32798,7 @@
 "platform": "diligent",
 "url": "https://usd214.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "626400",
@@ -32921,7 +32822,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "639180",
@@ -32945,7 +32846,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3603720",
@@ -32981,7 +32882,7 @@
 "platform": "blocked",
 "url": "http://www.central.k12.ca.us/district",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1737680",
@@ -33005,7 +32906,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=2053",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4207980",
@@ -33030,18 +32931,6 @@
 "url": "https://acaedu.community.diligentoneplatform.com/portal/",
 "attempts": 1,
 "last": "2026-12-06"
-},
-{
-"nces_id": "3502070",
-"district": "POJOAQUE",
-"state": "New Mexico",
-"students": 1506,
-"code": "no_portal_found",
-"note": "unreachable: SSLError",
-"platform": "none",
-"url": "http://pvs.k12.nm.us/",
-"attempts": 0,
-"last": "2026-11-10"
 },
 {
 "nces_id": "3007110",
@@ -33077,7 +32966,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36031523",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2600239",
@@ -33089,7 +32978,7 @@
 "platform": "blocked",
 "url": "http://www.detroitsla.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4200051",
@@ -33113,7 +33002,7 @@
 "platform": "blocked",
 "url": "http://www.woodstown.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4203840",
@@ -33125,7 +33014,7 @@
 "platform": "none",
 "url": "http://bloomsburgasd.schoolwires.com/site/default.aspx?PageID=1",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3600014",
@@ -33149,7 +33038,7 @@
 "platform": "blocked",
 "url": "http://groesbeckisdtx.sites.thrillshare.com/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904684",
@@ -33173,7 +33062,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "513680",
@@ -33185,7 +33074,7 @@
 "platform": "blocked",
 "url": "http://waldronschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3407860",
@@ -33209,7 +33098,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3175660",
@@ -33221,7 +33110,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1926580",
@@ -33233,7 +33122,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031818\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4816770",
@@ -33281,7 +33170,7 @@
 "platform": "none",
 "url": "http://www.beaver.k12.ut.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5309300",
@@ -33317,7 +33206,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=2048",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3600010",
@@ -33341,7 +33230,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2804080",
@@ -33377,7 +33266,7 @@
 "platform": "none",
 "url": "http://www.quitmanschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2509270",
@@ -33413,7 +33302,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032304&ptid=QslshOlqRLAImFKrBKUD7c1jQ==\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904476",
@@ -33437,7 +33326,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904802",
@@ -33461,19 +33350,7 @@
 "platform": "none",
 "url": "http://www.whitney.isd.org",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "624750",
-"district": "Middletown Unified",
-"state": "California",
-"students": 1453,
-"code": "site_blocked",
-"note": "HTTP 403 at http://www.middletownusd.org",
-"platform": "blocked",
-"url": "http://www.middletownusd.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2927090",
@@ -33485,7 +33362,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/mo/salemr80\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2102460",
@@ -33545,7 +33422,7 @@
 "platform": "blocked",
 "url": "http://www.valhallaschools.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2624720",
@@ -33557,7 +33434,7 @@
 "platform": "none",
 "url": "http://mtmorrisschools.schoolfusion.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1727340",
@@ -33569,7 +33446,7 @@
 "platform": "none",
 "url": "http://www.mtv80.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3174580",
@@ -33581,7 +33458,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2700358",
@@ -33605,7 +33482,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2741910",
@@ -33641,7 +33518,7 @@
 "platform": "blocked",
 "url": "http://www.cantonschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3625290",
@@ -33665,7 +33542,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4835570",
@@ -33701,7 +33578,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032081\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4222790",
@@ -33713,7 +33590,7 @@
 "platform": "none",
 "url": "http://www.Steelvalleysd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3401050",
@@ -33737,7 +33614,7 @@
 "platform": "diligent",
 "url": "https://myeagles.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2102130",
@@ -33761,7 +33638,7 @@
 "platform": "blocked",
 "url": "http://www.osceola.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1911340",
@@ -33773,7 +33650,7 @@
 "platform": "diligent",
 "url": "https://fairfieldsfuture.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=164\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1600240",
@@ -33785,7 +33662,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1741820",
@@ -33797,7 +33674,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5004590",
@@ -33821,7 +33698,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3701680",
@@ -33869,7 +33746,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=338\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2632220",
@@ -33893,7 +33770,7 @@
 "platform": "blocked",
 "url": "http://www.pccsd.net/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3302990",
@@ -33905,7 +33782,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2503780",
@@ -33929,7 +33806,7 @@
 "platform": "blocked",
 "url": "http://www.lamarschools.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3413770",
@@ -33977,7 +33854,7 @@
 "platform": "blocked",
 "url": "http://www.maustonschools.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1602030",
@@ -33989,7 +33866,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904716",
@@ -34013,7 +33890,7 @@
 "platform": "none",
 "url": "http://www.edisonlocal.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1906660",
@@ -34025,7 +33902,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030935&#038;revid=DR4ZJFE5oslsh2PYpMu9KPLFw==&#038;ptid=rN1rk9wifRtPN8VSRCplusNnw==&#038;secid=zkpHkjbbqN3SUnx4kIAV0A==&#038;PG=6&#038;IRP=0&#038;isPndg=false#new_tab",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5100480",
@@ -34037,7 +33914,7 @@
 "platform": "blocked",
 "url": "http://www.brunswickcps.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "620670",
@@ -34049,7 +33926,7 @@
 "platform": "blocked",
 "url": "http://www.lakeportusd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2100930",
@@ -34097,7 +33974,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3622290",
@@ -34121,7 +33998,7 @@
 "platform": "blocked",
 "url": "http://www.svsu.org/education/district/district.php?sectionid=1",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4213710",
@@ -34181,7 +34058,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "100870",
@@ -34193,7 +34070,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=2054",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3904795",
@@ -34217,7 +34094,7 @@
 "platform": "blocked",
 "url": "http://www.npsd.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4636990",
@@ -34265,19 +34142,7 @@
 "platform": "none",
 "url": "http://www.cusd201.org",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "5310170",
-"district": "Zillah School District",
-"state": "Washington",
-"students": 1330,
-"code": "no_portal_found",
-"note": "unreachable: HTTPError",
-"platform": "none",
-"url": "http://zillahschools.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3502460",
@@ -34289,7 +34154,7 @@
 "platform": "diligent",
 "url": "https://socorroconsolidatedschools.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "100480",
@@ -34301,7 +34166,7 @@
 "platform": "none",
 "url": "http://108 Hardaway Avenue West",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3411910",
@@ -34337,7 +34202,7 @@
 "platform": "none",
 "url": "http://www.ourncsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1736750",
@@ -34361,7 +34226,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031282\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2700123",
@@ -34385,7 +34250,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3102910",
@@ -34397,7 +34262,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5000439",
@@ -34409,7 +34274,7 @@
 "platform": "none",
 "url": "http://www.wcsuonline.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5305460",
@@ -34421,7 +34286,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4218900",
@@ -34469,19 +34334,26 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36030294",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3013560",
 "district": "Havre Elem",
 "state": "Montana",
 "students": 1299,
-"code": "no_portal_found",
-"note": "unreachable: HTTPError",
-"platform": "none",
+"code": "site_blocked",
+"note": "HTTP 403 at http://www.blueponyk12.com/havrek12",
+"platform": "blocked",
 "url": "http://www.blueponyk12.com/havrek12",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11",
+"history": [
+{
+"agenda_url": "http://www.blueponyk12.com/havrek12",
+"platform": "none",
+"until": "2026-12-11"
+}
+]
 },
 {
 "nces_id": "4800237",
@@ -34505,7 +34377,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=491",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1803210",
@@ -34517,7 +34389,7 @@
 "platform": "none",
 "url": "http://www.ses.k12.in.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1930990",
@@ -34529,7 +34401,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031489\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1732370",
@@ -34565,7 +34437,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1708430",
@@ -34577,7 +34449,7 @@
 "platform": "none",
 "url": "http://www.cusd1.com",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "903540",
@@ -34601,7 +34473,7 @@
 "platform": "none",
 "url": "http://www.litchfieldpanthers.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5306840",
@@ -34613,7 +34485,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4502670",
@@ -34637,7 +34509,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4218810",
@@ -34757,7 +34629,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=323",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1305760",
@@ -34769,7 +34641,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1742630",
@@ -34781,7 +34653,7 @@
 "platform": "none",
 "url": "http://www.wilmington.will.k12.il.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2900004",
@@ -34793,7 +34665,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/SB_ePolicy/SB_PolicyOverview.aspx?S=327&Sch=327\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5300950",
@@ -34805,7 +34677,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3905053",
@@ -34817,7 +34689,7 @@
 "platform": "none",
 "url": "http://www.chippewa.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1715780",
@@ -34865,7 +34737,7 @@
 "platform": "blocked",
 "url": "http://wcs.k12.oh.us/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5500300",
@@ -34877,7 +34749,7 @@
 "platform": "blocked",
 "url": "http://www.amerysd.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3703420",
@@ -34913,7 +34785,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031869&revid=Rsn5b8qXcpyzslshDFSnjslshsaw==&ptid=ruE8yj8gaZHBkLjNHWmKZw==&secid=hcFYsWnwRZqDTuFslshMltuRw==&PG=6&IRP=0&isPndg=false\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4027640",
@@ -34937,7 +34809,7 @@
 "platform": "none",
 "url": "http://www.lcsbonline.org/",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1736090",
@@ -34949,7 +34821,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2610750",
@@ -34973,7 +34845,7 @@
 "platform": "blocked",
 "url": "http://www.kiel.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "903330",
@@ -34997,7 +34869,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36031824",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2201320",
@@ -35009,7 +34881,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "617190",
@@ -35031,9 +34903,16 @@
 "code": "no_reader_eboard",
 "note": "via board page",
 "platform": "eboard",
-"url": "https://simbli.eboardsolutions.com/wy/sheridan1\\\\\\",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36031924&amp;MID=8327\\\\\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11",
+"history": [
+{
+"agenda_url": "https://simbli.eboardsolutions.com/wy/sheridan1\\\\\\",
+"platform": "eboard",
+"until": "2026-12-11"
+}
+]
 },
 {
 "nces_id": "3406690",
@@ -35057,7 +34936,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=170009",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "605240",
@@ -35093,7 +34972,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?s=150010\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1200570",
@@ -35129,7 +35008,7 @@
 "platform": "none",
 "url": "http:///www.choctawsd.ms",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3411010",
@@ -35153,7 +35032,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031354",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3103360",
@@ -35165,7 +35044,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3175630",
@@ -35177,7 +35056,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1926070",
@@ -35201,19 +35080,7 @@
 "platform": "diligent",
 "url": "https://skanschools-org.community.diligentoneplatform.com/Portal/",
 "attempts": 0,
-"last": "2026-11-10"
-},
-{
-"nces_id": "2000349",
-"district": "Central Plains",
-"state": "Kansas",
-"students": 1225,
-"code": "site_blocked",
-"note": "HTTP 403 at http://www.usd112.org",
-"platform": "blocked",
-"url": "http://www.usd112.org",
-"attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3819020",
@@ -35237,7 +35104,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031290\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2614230",
@@ -35273,7 +35140,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031727\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4103390",
@@ -35336,18 +35203,6 @@
 "last": "2026-11-20"
 },
 {
-"nces_id": "3502800",
-"district": "ZUNI",
-"state": "New Mexico",
-"students": 1209,
-"code": "site_blocked",
-"note": "HTTP 403 at http://www.zpsd.org/",
-"platform": "blocked",
-"url": "http://www.zpsd.org/",
-"attempts": 0,
-"last": "2026-11-10"
-},
-{
 "nces_id": "5308190",
 "district": "South Whidbey School District",
 "state": "Washington",
@@ -35381,7 +35236,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032027",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "1600480",
@@ -35393,7 +35248,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5510380",
@@ -35405,7 +35260,7 @@
 "platform": "blocked",
 "url": "http://www.nekoosasd.net",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "4400960",
@@ -35417,7 +35272,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2500067",
@@ -35441,7 +35296,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "3605040",
@@ -35453,7 +35308,7 @@
 "platform": "none",
 "url": "http://www.adirondackcsd.org",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5401440",
@@ -35465,7 +35320,7 @@
 "platform": "none",
 "url": "",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "2921540",
@@ -35477,7 +35332,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=207&revid=87DO78ZB6vOGdZBJ1F93dg==&ptid=amIgTZiB9plushNjl6WXhfiOQ==&secid=zxfvZYmcKkpluslhKHzD4ftFA==&isPndg=&PG=6\\",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "5512240",
@@ -35489,7 +35344,7 @@
 "platform": "blocked",
 "url": "http://www.prescott.k12.wi.us",
 "attempts": 0,
-"last": "2026-11-10"
+"last": "2026-12-11"
 },
 {
 "nces_id": "802400",

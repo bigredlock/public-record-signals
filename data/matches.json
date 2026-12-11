@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-10T19:16:09+00:00",
+"generated": "2026-12-11T20:30:57+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -579,6 +579,31 @@
 "reason": "specific term"
 },
 {
+"id": "4a6d53b83da47557",
+"district": "GARLAND ISD",
+"state": "Texas",
+"nces_id": "4820340",
+"students": 51021,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1084?meeting=781994",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": ":40 AM Information Item - Receive Board of Trustees Contract Renewal Report for December 2026 12/8/2026 at 11:40 AM IV.F. Receive Intruder Detection Audit Report — Mark Quinn Attachments: ( 1 ) Information Item - Receive Intruder Detection Audit Report 12/8/2026 at 11:42 AM V. Discussion Items V.A. Trustees' Report Attachments: ( 2 ) Trustees' Report 12/8/2",
+"found": "2026-12-11",
+"page_hash": "6cf7d3118202",
+"seq": 6769,
+"group_key": "42a467e0249cee08",
+"text_hash": "6cf7d3118202",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "award-asst_non_15jcops21gg03509uhpx_015",
 "district": "San Francisco Unified",
 "state": "California",
@@ -779,6 +804,33 @@
 "seq": 4802,
 "group_key": "603816542d5b15f3",
 "text_hash": "6b93b6c8eef7",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "cdf6b6096c29fa98",
+"district": "SAN ANTONIO ISD",
+"state": "Texas",
+"nces_id": "4838730",
+"students": 44047,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1982?meeting=757851",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": "9 TAC 249.14. (TGC 551.071 and TGC 551.074) 5.A.5. Consultation with legal counsel on matters related to campus staff and student security and safety. (551.071(2)) 5.A.6. Consultation with legal counsel and discussion regarding potential student safety issues and also regarding Intruder Detection Audits that are confidential pursuant to Texas Education Code Section 37.1084(d), 37.108(b), 37.108(c) and Texas Govern",
+"found": "2026-12-11",
+"page_hash": "8d6ba0cc6e65",
+"seq": 6776,
+"group_key": "4517f78add62f858",
+"text_hash": "8d6ba0cc6e65",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -1056,6 +1108,31 @@
 "reason": "specific term"
 },
 {
+"id": "02dfe1ff954791b9",
+"district": "MESQUITE ISD",
+"state": "Texas",
+"nces_id": "4830390",
+"students": 37930,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1314?meeting=780436",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "rnal Audit Charter and the MISD Audit Committee Charter Presenter: Board of Trustees V.C.2. *Report - Discussion of District-wide Intruder Detection Audit Report Findings Presenter: Taylor Morris V.D. ADJOURNMENT Web Viewer << Back to the Public Page for Mesquite ISD",
+"found": "2026-12-11",
+"page_hash": "7bf328e430ca",
+"seq": 6785,
+"group_key": "a969849331bb9d6c",
+"text_hash": "7bf328e430ca",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6784"
+},
+{
 "id": "dd68a3aac2d36340",
 "district": "RICHARDSON ISD",
 "state": "Texas",
@@ -1104,6 +1181,34 @@
 "text_hash": "396f154e3d74",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 6468"
+},
+{
+"id": "4954909d8f83d1db",
+"district": "RICHARDSON ISD",
+"state": "Texas",
+"nces_id": "4837020",
+"students": 36971,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/705?meeting=780154",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-10",
+"matched": [
+"door hardware",
+"lock",
+"locks",
+"security"
+],
+"strong": true,
+"snippet": ". Texas AirSystems LLC - per BuyBoard 757-24 (Facility Maintenance Equipment and Service) through November 30, 2027 Intermountain Lock & Security Supply dba IML Security Supply per 1GPA (Locks, Door Hardware, Related Parts and Services) through November 25, 2027 Other: TCG - Restatement of 403(b) and Executive 403(b) plans as required",
+"found": "2026-12-11",
+"page_hash": "42a5726103a2",
+"seq": 6786,
+"group_key": "44f024687c1df0be",
+"text_hash": "42a5726103a2",
+"disposition": "review",
+"reason": "specific term"
 },
 {
 "id": "0569e1ddcf882ec9",
@@ -1181,6 +1286,31 @@
 "reason": "new specific term on page first seen at seq 6452"
 },
 {
+"id": "532e8973732143bc",
+"district": "BROWNSVILLE ISD",
+"state": "Texas",
+"nces_id": "4811680",
+"students": 36140,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2175?meeting=779541",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "rownsville Independent School District. XII.C.2. Board Attorney: XII.C.2.a. Legal Update with Board Counsel. XII.D. DISTRICT WIDE INTRUDER DETECTION AUDIT REPORT XII.D.1. Discussion of the findings of the Intruder Detection Audit report. XII.E. INTERNAL AUDITOR CONSULTATION XII.E.1. Internal Auditor Consultation. XII.F. BOARD MEMBER REQUEST(",
+"found": "2026-12-11",
+"page_hash": "41512c74b98e",
+"seq": 6788,
+"group_key": "72216ec536178055",
+"text_hash": "41512c74b98e",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "c899b3f965ff99b0",
 "district": "MANSFIELD ISD",
 "state": "Texas",
@@ -1252,6 +1382,31 @@
 "text_hash": "ec0d2c6d1592",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 4809"
+},
+{
+"id": "b28e9d4510d904f3",
+"district": "MANSFIELD ISD",
+"state": "Texas",
+"nces_id": "4828920",
+"students": 35354,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1116?meeting=780978",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "tage Report December 2026 12/4/2026 at 4:36 PM 2. Attendance Percentage Report December 2026 (1) 12/4/2026 at 4:37 PM 14.7. State Intruder Detection Audits Attachments: ( 2 ) 1. Abstract-State Intruder Detection Audits December 2026 12/4/2026 at 4:37 PM 2. State Intruder Detection Report December 2026 12/4/2026 at 4:37 PM 14.8. Approved Student Trips Attachments: ( 2 ) 1. Abstract-Approved Student",
+"found": "2026-12-11",
+"page_hash": "d48ea7f618b6",
+"seq": 6791,
+"group_key": "f78cb874b27320a7",
+"text_hash": "d48ea7f618b6",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6789"
 },
 {
 "id": "award-asst_non_15pjdp23gk04186stop_015",
@@ -1480,6 +1635,31 @@
 "reason": "specific term"
 },
 {
+"id": "324f9f33a2f5dddf",
+"district": "DENTON ISD",
+"state": "Texas",
+"nces_id": "4816740",
+"students": 33329,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/949?meeting=763159",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "orities_Board_12.8.26_V3 12/8/2026 at 8:29 AM 2027_Legislative_Priorities_One-Pager 12/8/2026 at 8:29 AM 6.B. REPORT ITEMS 6.B.1. Intruder Detection Audit Report Attachments: ( 1 ) Intruder Detecton Audit Update 120826 11/30/2026 at 12:57 PM 6.B.2. Sec. 644 Head Start Annual Compliance Report Attachments: ( 2 ) 26-12-",
+"found": "2026-12-11",
+"page_hash": "8c89bd4f8165",
+"seq": 6795,
+"group_key": "5bd7d3d2446ff4db",
+"text_hash": "8c89bd4f8165",
+"disposition": "changed",
+"reason": "page text changed since seq 6457"
+},
+{
 "id": "525e511a84c9d87b",
 "district": "SPRING BRANCH ISD",
 "state": "Texas",
@@ -1554,6 +1734,33 @@
 "seq": 4829,
 "group_key": "8603b3acceba27e2",
 "text_hash": "c3f03a855754",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "08418880365f3351",
+"district": "IRVING ISD",
+"state": "Texas",
+"nces_id": "4824420",
+"students": 30767,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/828?meeting=780031",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": ", Discipline, or Dismissal of a Public Officer or Employee; or to Hear a Complaint or Charge Against an Officer or Employee. V.D. Safety and Security — Discussion of District - Wide Intruder Detection Audit Report Findings — District Vulnerability Assessment VI. RECONVENE from Closed Meeting for Action Relative to Item",
+"found": "2026-12-11",
+"page_hash": "cf6b6218a9fa",
+"seq": 6797,
+"group_key": "7db0110df7282378",
+"text_hash": "cf6b6218a9fa",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -1788,6 +1995,31 @@
 "seq": 561,
 "group_key": "d7239a1c0d6753f4",
 "text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "ebcff7cb4fbe3065",
+"district": "GOOSE CREEK CISD",
+"state": "Texas",
+"nces_id": "4821150",
+"students": 24032,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1195?meeting=776879",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "fication, and Related Personnel Matters (Tex. Gov't Code §551.074) Presenter: Dr. Matt Bolinger 8.C.4. Discussion of Districtwide Intruder Detection Audit Report Findings (Tex. Gov't Code §551.076) Presenter: Stewart Russell 8.C.5. Deliberate the Purchase, Exchange, L",
+"found": "2026-12-11",
+"page_hash": "a640b682344f",
+"seq": 6801,
+"group_key": "09bed3ce5dcd56e9",
+"text_hash": "a640b682344f",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -2159,6 +2391,32 @@
 "reason": "new specific term on page first seen at seq 651"
 },
 {
+"id": "12673ecb54aea646",
+"district": "NEW CANEY ISD",
+"state": "Texas",
+"nces_id": "4832400",
+"students": 19420,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2256?meeting=781078",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder",
+"security"
+],
+"strong": true,
+"snippet": "Lease or Value of Real Property [Government Code 551.072] Attorney Consultation [Government Code 551.071] Deliberation Regarding Security Devices or Security Audits [Government Code 551.076] Discussion of Districtwide Intruder Detection Audit Report Findings Consideration of Personnel Report Professional, Paraprofessional and Auxiliary: Resignations, rea",
+"found": "2026-12-11",
+"page_hash": "c5e205fff1cd",
+"seq": 6808,
+"group_key": "1039fdec557b232a",
+"text_hash": "c5e205fff1cd",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "61ed7b7d722d8d30",
 "district": "Washington Elementary School District (4260)",
 "state": "Arizona",
@@ -2232,6 +2490,58 @@
 "seq": 704,
 "group_key": "973207b67440e52c",
 "text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "916d89442fe47f5c",
+"district": "FORNEY ISD",
+"state": "Texas",
+"nces_id": "4819560",
+"students": 18565,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/637?meeting=780927",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "gue Baseball Jennie Finch Empowerment Award 5A5) Navy All-American Bowl 6 RECESS 7 REPORTS 7A Master Planning Report 7B Notice of Intruder Detection Audit Findings 8 PUBLIC FORUM 9 CONSENT AGENDA 9A Approve Minutes of November 19, 2026 Special Called Board Meetings 9B",
+"found": "2026-12-11",
+"page_hash": "f5f360387f50",
+"seq": 6810,
+"group_key": "cdf9de6503820ea4",
+"text_hash": "f5f360387f50",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "24ef11f2743a1ec7",
+"district": "FORNEY ISD",
+"state": "Texas",
+"nces_id": "4819560",
+"students": 18565,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/637?meeting=780924",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": "Which Personally Identifiable Information About a Student Will be Revealed, Pursuant to Tex. Gov't Code §551.082 and §551.0821 3F Safety and Security Intruder Detection Audit Findings, Pursuant to Tex. Gov't Code §551.076 and §551.089 4 ADJOURNMENT Web Viewer << Back to the Public Page f",
+"found": "2026-12-11",
+"page_hash": "1d2a4ee4ea6d",
+"seq": 6812,
+"group_key": "d7fce8f39b0bb360",
+"text_hash": "1d2a4ee4ea6d",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -11985,6 +12295,33 @@
 "reason": "specific term"
 },
 {
+"id": "grant-o-smart-2026-172840",
+"district": "",
+"state": "",
+"nces_id": "",
+"students": 0,
+"source_type": "grant_window",
+"platform": "grants.gov",
+"url": "https://www.grants.gov/search-results-detail/364370",
+"page": null,
+"title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+"date": "12/10/2026",
+"close_date": "12/14/2026",
+"agency": "SMART",
+"status": "posted",
+"matched": [
+"safe schools"
+],
+"strong": true,
+"snippet": " O-SMART-2026-172840: SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation (opens 12/10/2026, closes 12/14/2026)",
+"found": "2026-12-11",
+"seq": 6815,
+"group_key": "63617630c6dc3815",
+"text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "40bc9ddd01211331",
 "district": "Philadelphia City SD",
 "state": "Pennsylvania",
@@ -12007,6 +12344,31 @@
 "text_hash": "",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 17"
+},
+{
+"id": "41f224b643e85c74",
+"district": "CYPRESS-FAIRBANKS ISD",
+"state": "Texas",
+"nces_id": "4816110",
+"students": 117927,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/668?meeting=778274",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "em. Links: REGISTER TO SPEAK Address the Board - Agenda Comments 7.D.1. Commercial Real Estate Broker Services 7.D.2. CFISD Time Clock Quote 7.E. The Board will consider approving an Interlocal Agreement between Horsepen Bayou Municipal Utility District and Cypres",
+"found": "2026-12-11",
+"page_hash": "7ee21a6b67b7",
+"seq": 6766,
+"group_key": "21d3338a7b8f0a30",
+"text_hash": "7ee21a6b67b7",
+"disposition": "review",
+"reason": "specific term"
 },
 {
 "id": "00dc0e9cfafbe0f1",
@@ -14926,6 +15288,31 @@
 "reason": "specific term"
 },
 {
+"id": "816c436bb847135c",
+"district": "LEWISVILLE ISD",
+"state": "Texas",
+"nces_id": "4827300",
+"students": 47876,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1194?meeting=778068",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "2023 Bond Year 4 Projects and Architect Selections 12/3/2026 at 4:03 PM J.1.d.4. Consider Approval of 2023 Bond Second-Sale Cyber Security Upgrades (Ransomware Protection Solution) – Cooperative Contract(s) (SB07) Attachments: ( 1 ) 2023 Bond Second-Sale Cyber Security-Ransomware_Cooperative_SB07 12/3/2026 at 4:02 PM J.1.d.5. Consider Approval of 2023 Bond Second-Sale RFQ #10-2026 Data Center Net",
+"found": "2026-12-11",
+"page_hash": "d161a388bc62",
+"seq": 6773,
+"group_key": "aeb399cd89aa7e5a",
+"text_hash": "d161a388bc62",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6772"
+},
+{
 "id": "776581675eef3bbd",
 "district": "UNITED ISD",
 "state": "Texas",
@@ -14974,6 +15361,31 @@
 "text_hash": "5699092a13d1",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 4805"
+},
+{
+"id": "8348d19f4af65afc",
+"district": "UNITED ISD",
+"state": "Texas",
+"nces_id": "4843650",
+"students": 40742,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2029?meeting=782431",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "provided by the Board of Trustees of the United Independent School District, for the offer for sale of Lot Number TWO-A (2A), in Block Number ONE (1), LAS BLANCAS SUBDIVISION, UNIT 2, and surrounding 16.87 acre tract in the Las Blancas Subdivision VII.C. TGC 551.0",
+"found": "2026-12-11",
+"page_hash": "9ca52fc5c611",
+"seq": 6778,
+"group_key": "41fc4bf46f1fc8d1",
+"text_hash": "9ca52fc5c611",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6777"
 },
 {
 "id": "2459dbb37a66120b",
@@ -15205,6 +15617,31 @@
 "text_hash": "",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 360"
+},
+{
+"id": "1652d2dada44129e",
+"district": "EDINBURG CISD",
+"state": "Texas",
+"nces_id": "4818180",
+"students": 33343,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1044?meeting=778012",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "S Attachments: ( 1 ) Approval for Chiller Plant Controls IT Complex 11/20/2026 at 4:33 PM 6.E.3. APPROVAL TO RENEW PALO ALTO CYBERSECURITY ENDPOINT PROTECTION FOR SERVERS AND DESIGNATED DEVICES INCLUDING DATA ANALYTICS, MANAGED THREAT HUNTING AND NOTIFICATIONS COST: $61,681.12 SOURCE: LOCAL MAINTENANCE FUNDS Attachments: ( 1 ) BOARDBOOK PREMIER- PALO ALTO CORTEX 11/20/2026 at 3:52 PM 6.E.4. APPROVAL TO RENEW CISCO CYBERSECURITY PROTECTION FOR WIRELESS NETWORK ACCESS, WEBSITE/DNS LAYER INSPECTION, AND REMOTE ACCESS SERVICES COST: $142,784.54 SOURCE: LOCAL MAINTENANCE FUNDS Attachments: ( 1 ) BOARDBOOK PREMIER CISCO SECURITY EA 11/20/2026 at 3:30 PM 7. ACTION AGENDA 7.A. APPROVAL OF RESOLUTION 2027-06 DECLARING SURPLUS AND AUTHORIZING THE SALE OF THE S",
+"found": "2026-12-11",
+"page_hash": "71a36e49d26f",
+"seq": 6794,
+"group_key": "4a6fd0b701240e0f",
+"text_hash": "71a36e49d26f",
+"disposition": "changed",
+"reason": "page text changed since seq 6459"
 },
 {
 "id": "7a0e2e95b060430b",
@@ -32100,6 +32537,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "f5f84015726b3ff1",
+"district": "GARLAND ISD",
+"state": "Texas",
+"nces_id": "4820340",
+"students": 51021,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1084?meeting=782204",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "plaint or charge against an officer or employee. VI.C. Pursuant to Texas Government Code Section 551.076. Deliberations Regarding Security Devices or Security Audits. VII. Adjournment Web Viewer << Back to the Public Page for Garland Independent School District",
+"found": "2026-12-11",
+"page_hash": "42558965a206",
+"seq": 6771,
+"group_key": "2de15d7d24104134",
+"text_hash": "42558965a206",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "098b9f60686ff83b",
 "district": "Seattle School District No. 1",
 "state": "Washington",
@@ -32314,6 +32776,31 @@
 "seq": 267,
 "group_key": "bd9737507b0d2004",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "cfa0748e8b966880",
+"district": "LEWISVILLE ISD",
+"state": "Texas",
+"nces_id": "4827300",
+"students": 47876,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1194?meeting=778068",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "erate a matter regarding a public school student (personally identifiable information) (TGC 551.0821) B.5. Deliberation regarding security devices, security audits or implementation of security personnel (TGC 551.089) C. RECONVENE INTO OPEN SESSION D. PLEDGE OF ALLEGIANCE AND TEXAS PLEDGE E. RECOGNITIONS / STUDENT SPOTLIG",
+"found": "2026-12-11",
+"page_hash": "d161a388bc62",
+"seq": 6772,
+"group_key": "aeb399cd89aa7e5a",
+"text_hash": "d161a388bc62",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -32708,6 +33195,56 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "586c3ab2833e2dbc",
+"district": "UNITED ISD",
+"state": "Texas",
+"nces_id": "4843650",
+"students": 40742,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2029?meeting=782431",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "e ruled out of order by the presiding Board officer and may be escorted from the Board meeting room by District peace officers or security staff. Any concerns or complaints regarding individual District employees, students, or parents must be resolved via the appropri",
+"found": "2026-12-11",
+"page_hash": "9ca52fc5c611",
+"seq": 6777,
+"group_key": "41fc4bf46f1fc8d1",
+"text_hash": "9ca52fc5c611",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "130d3863db7c12a8",
+"district": "UNITED ISD",
+"state": "Texas",
+"nces_id": "4843650",
+"students": 40742,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2029?meeting=780721",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-09",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "e ruled out of order by the presiding Board officer and may be escorted from the Board meeting room by District peace officers or security staff. Any concerns or complaints regarding individual District employees, students, or parents must be resolved via the appropri",
+"found": "2026-12-11",
+"page_hash": "9aca05eb3d8e",
+"seq": 6779,
+"group_key": "ac1bd5bdeba49360",
+"text_hash": "9aca05eb3d8e",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "32ae51b296291bc6",
 "district": "Capistrano Unified",
 "state": "California",
@@ -32778,6 +33315,32 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (security)"
+},
+{
+"id": "a212a9624539f005",
+"district": "CLEAR CREEK ISD",
+"state": "Texas",
+"nces_id": "4814280",
+"students": 39684,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1940?meeting=781404",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "ents: ( 1 ) AI_Capital Funding Request_12-14-26 12/8/2026 at 10:46 AM 9.D. Consider Approval of Award of Contract 2027.510 School Safety, Security and Visitor Management Software Attachments: ( 1 ) AI_2027.510 School Safety Security and Visitor Management _12-14-26 12/4/2026 at 1:25 PM 10. Closed Session pursuant to Texas Government Code § 551.074: 10.A. Delib",
+"found": "2026-12-11",
+"page_hash": "9bffed25bf5f",
+"seq": 6780,
+"group_key": "c3013eeed6efffc2",
+"text_hash": "9bffed25bf5f",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "195b8082d644bb5b",
@@ -33468,6 +34031,31 @@
 "reason": "generic words only (secure)"
 },
 {
+"id": "f307264ec93dfe42",
+"district": "ALIEF ISD",
+"state": "Texas",
+"nces_id": "4807830",
+"students": 38610,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/770?meeting=775783",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"secure"
+],
+"strong": false,
+"snippet": "oard member.) 9.1. Construction Summary Report (Charles Woods, Deputy Superintendent of Business Services) Board Goal #2 Safe and Secure Alief: Alief ISD will maintain a safe and orderly environment. Attachments: ( 2 ) Coversheet - November Board Construction Report",
+"found": "2026-12-11",
+"page_hash": "ca808dcc5c93",
+"seq": 6781,
+"group_key": "848e5a0ce4e3d84c",
+"text_hash": "ca808dcc5c93",
+"disposition": "low",
+"reason": "generic words only (secure)"
+},
+{
 "id": "dc1d55480031a6ba",
 "district": "Anoka-Hennepin School District",
 "state": "Minnesota",
@@ -33660,6 +34248,32 @@
 "text_hash": "c12839d06bd0",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "6034be4ea0700e8c",
+"district": "MESQUITE ISD",
+"state": "Texas",
+"nces_id": "4830390",
+"students": 37930,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1314?meeting=780436",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": ". REPORTS OF THE SUPERINTENDENT V.A. PERSONNEL V.A.1. *Action - Approve Administrative Term Contract Director - Grants Director - Safety and Security Director - Technical Services AP - Poteet HS AP - Gentry Elementary Presenter: Dr. Angel Rivera/Dr. Andrea Hensley V.A.2. *Report",
+"found": "2026-12-11",
+"page_hash": "7bf328e430ca",
+"seq": 6784,
+"group_key": "a969849331bb9d6c",
+"text_hash": "7bf328e430ca",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "3e78b1dec783e205",
@@ -33986,6 +34600,56 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "1cea61d06b992856",
+"district": "MANSFIELD ISD",
+"state": "Texas",
+"nces_id": "4828920",
+"students": 35354,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1116?meeting=780978",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "employee, 551.071, Consultation with the Board's attorney; 551.072, real property; and 551.076 to conduct deliberations regarding security devices or security audits. 8. Reconvene 8.1. Reconvene to Public 9. Instructional Focus 9.1. 2026-2027 District Improvement Plan – Dr. Marcus Branno",
+"found": "2026-12-11",
+"page_hash": "d48ea7f618b6",
+"seq": 6789,
+"group_key": "f78cb874b27320a7",
+"text_hash": "d48ea7f618b6",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "a4d62644d6939e77",
+"district": "MANSFIELD ISD",
+"state": "Texas",
+"nces_id": "4828920",
+"students": 35354,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1116?meeting=778712",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "employee, 551.071, Consultation with the Board's attorney; 551.072, real property; and 551.076 to conduct deliberations regarding security devices or security audits. 5.2. Pursuant to Texas Government Code Section 551.074 to deliberate the appointment, employment, evaluation, reassignmen",
+"found": "2026-12-11",
+"page_hash": "d5c0fe1eee38",
+"seq": 6792,
+"group_key": "7e5f2d33093c1ee2",
+"text_hash": "d5c0fe1eee38",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "02b128d41c40509e",
 "district": "TULSA",
 "state": "Oklahoma",
@@ -34306,6 +34970,31 @@
 "seq": 6459,
 "group_key": "4a6fd0b701240e0f",
 "text_hash": "241eae4286cd",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "c03bd38a6c9139c7",
+"district": "EDINBURG CISD",
+"state": "Texas",
+"nces_id": "4818180",
+"students": 33343,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1044?meeting=780806",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "ate 6.D. Section 551.071--Consultation with Attorney & Section 551.074--Personnel Matters 6.E. Section 551.076 - Deliberations on Security Devices or Security Audits 7. OPEN SESSION: ACTION ON ITEMS DISCUSSED IN CLOSED SESSION 7.A. Section 551.071 - Consultation with Attorney 7.A.1. Upda",
+"found": "2026-12-11",
+"page_hash": "e1a951950723",
+"seq": 6793,
+"group_key": "1edae2874bad28d1",
+"text_hash": "e1a951950723",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -35472,6 +36161,31 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "00075e1a9db3b6fc",
+"district": "PHARR-SAN JUAN-ALAMO ISD",
+"state": "Texas",
+"nces_id": "4834860",
+"students": 29613,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2163?meeting=777394",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": ".6. Approve the Interlocal Agreement between Pharr-San Juan-Alamo ISD, the University of Texas-Rio Grande Valley for the Regional Security Operations Center (RSOC) Services/no cost VI. END OF CONSENT AGENDA ITEMS VII. Finance VII.A. Public Hearing on the Financial Int",
+"found": "2026-12-11",
+"page_hash": "230004bc43bf",
+"seq": 6798,
+"group_key": "59c9d39ee5b505fa",
+"text_hash": "230004bc43bf",
+"disposition": "low",
+"reason": "generic words only (security)"
 },
 {
 "id": "03ccf90830c0a4b3",
@@ -37057,6 +37771,31 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "5daafd843396317c",
+"district": "Charles County Public Schools",
+"state": "Maryland",
+"nces_id": "2400270",
+"students": 28162,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.ccboe.com/article/3651712",
+"page": null,
+"title": "Five students were recognized at the Dec. 8 board meeting",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "rance. “During his time at Higdon, Luke has been actively involved in many school activities, including VEX Robotics, MESA, band, safety patrol and the fourth-grade math team,” Jennifer Posey, Higdon principal, said. Tarleton said one of his favorite memories is com",
+"found": "2026-12-11",
+"page_hash": "5c6133cdf95a",
+"seq": 6799,
+"group_key": "575278f2092756f5",
+"text_hash": "5c6133cdf95a",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "b1fcea4701b96b92",
 "district": "Lodi Unified",
 "state": "California",
@@ -37679,6 +38418,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "43b14f7c1c66814b",
+"district": "HALLSVILLE ISD",
+"state": "Texas",
+"nces_id": "4822170",
+"students": 24602,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1976?meeting=778926",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "g real property, 551.073 – deliberation regarding prospective gift, 551.074 – personnel matters, 551.076 – deliberation regarding security devices or security audits, 551.082 – school children; school employees; disciplinary matter or complaint, 551.0821 – school board: personally identifiable information about public school student, 551.087 – deliberation regarding economic development negotiations, 551.089 – deliberation regarding security devices or security audits 10. PERSONNEL RECOMMENDATIONS 11. SUPERINTENDENT'S REPORT 11.a. December 21, 2026 - January 1, 2027 - Holiday Break 11.b.",
+"found": "2026-12-11",
+"page_hash": "96eb103f4fc6",
+"seq": 6800,
+"group_key": "30d210095e149e1c",
+"text_hash": "96eb103f4fc6",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "42d61eeab44c7e3c",
 "district": "HAYS CISD",
 "state": "Texas",
@@ -38267,6 +39031,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "6f305714a2a5f2c8",
+"district": "EAGLE MT-SAGINAW ISD",
+"state": "Texas",
+"nces_id": "4817700",
+"students": 23982,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1017?meeting=776767",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "g. III.D. Section 551.076: For the purpose of deliberations regarding the deployment, or specific occasions of implementation, of security personnel or devices, or security audits. III.E. Section 551.082: Deliberate in a case involving the discipline of a public-school child or a complaint or charge a",
+"found": "2026-12-11",
+"page_hash": "dfae693a1f14",
+"seq": 6803,
+"group_key": "c3ea91a3d2446e97",
+"text_hash": "dfae693a1f14",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "489e10ff529b6364",
 "district": "Ascension Parish",
 "state": "Louisiana",
@@ -38754,6 +39543,32 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "3e18e873af4cff60",
+"district": "MCKINNEY ISD",
+"state": "Texas",
+"nces_id": "4829850",
+"students": 23296,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2118?meeting=780201",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Performance in the Macy's Thanksgiving Day Parade Public Comment on Agenda and Non-Agenda Items Closed Meeting Personnel (SP 3.1) Safety & Security (SP 1.2) TEA Finalization Update — McKinney ISD District Vulnerability Audit (SP 6.2) Reconvene from Closed Meeting Presentations",
+"found": "2026-12-11",
+"page_hash": "150017885ba1",
+"seq": 6804,
+"group_key": "c54e7a145240b31c",
+"text_hash": "150017885ba1",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "7dfe7b85fb4aa1f6",
 "district": "HURST-EULESS-BEDFORD ISD",
 "state": "Texas",
@@ -39171,6 +39986,31 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
+},
+{
+"id": "325cf76397d5e53f",
+"district": "Blue Valley",
+"state": "Kansas",
+"nces_id": "2012000",
+"students": 22252,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/3307?meeting=777243",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "ed by Kaci Brutto, Chief Communications Officer Description: Distinguished Service Award Recipient: Jodie Johnston is the digital safety and cyber awareness coordinator for the District. Excellence in Education Recipient: Angie Melton is a special education teacher",
+"found": "2026-12-11",
+"page_hash": "b92e7a723046",
+"seq": 6805,
+"group_key": "7b1cfb8a4bad24d6",
+"text_hash": "b92e7a723046",
+"disposition": "low",
+"reason": "generic words only (safety)"
 },
 {
 "id": "120a2bda5cb4a469",
@@ -39613,6 +40453,31 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "6cee447562decc65",
+"district": "CUSD 300",
+"state": "Illinois",
+"nces_id": "1708550",
+"students": 20705,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1453?meeting=779143",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "nd Equipment (Extension) 7.8. Time & Materials Contract (Extension) 7.9. Technology Software Purchase Contract 7.10. Health, Life Safety & Resolution Variance of Parkview Elementary School 7.11. Levy & Resolutions 8. Operations Committee Items for Discussion 8.1. CF",
+"found": "2026-12-11",
+"page_hash": "20deedff4c4d",
+"seq": 6806,
+"group_key": "e459b53ca4b7be4e",
+"text_hash": "20deedff4c4d",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "10b99fd3d7add3b2",
 "district": "Everett School District",
 "state": "Washington",
@@ -39681,6 +40546,31 @@
 "seq": 638,
 "group_key": "e68102eb66fe9fa3",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "85f566e075b45d7a",
+"district": "LAREDO ISD",
+"state": "Texas",
+"nces_id": "4826790",
+"students": 20271,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2520?meeting=743645",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": ".074 (a)(1). Speaker(s): Mr. Guillermo Pro, Superintendent of Schools 12. Discussion and possible action as to update on District safety matters, including discussion with legal counsel. Possible closed session pursuant to Texas Government Code Sections 551.074, 551",
+"found": "2026-12-11",
+"page_hash": "0165790265e4",
+"seq": 6807,
+"group_key": "e161b2d4d8375ce1",
+"text_hash": "0165790265e4",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -40025,6 +40915,31 @@
 "seq": 4877,
 "group_key": "da9525fb21fdc368",
 "text_hash": "c5e63ed65e5e",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "706969d8ab032f1c",
+"district": "ROCKWALL ISD",
+"state": "Texas",
+"nces_id": "4837650",
+"students": 19235,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2276?meeting=778525",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "ion or a settlement offer, or when the attorney will have an ethical duty of confidentiality (Texas Government Code 551.071) 5.D. Security Devices or Security Audits To deliberate the development, or specific occasions for implementation of security personnel devices or a security audit (Texas Government Code 551.076) 6. SUPERINTENDENT 6.A. Information Superintendent Update Attachments: ( 1 ) Superintendent",
+"found": "2026-12-11",
+"page_hash": "aeb170078de9",
+"seq": 6809,
+"group_key": "0e61acc2dec14f21",
+"text_hash": "aeb170078de9",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -41351,6 +42266,32 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "d7d1b1e9f844a0b3",
+"district": "BRYAN ISD",
+"state": "Texas",
+"nces_id": "4811790",
+"students": 16044,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2246?meeting=774920",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-07",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Curriculum and Instruction, Jolyn Bricker Attachments: ( 1 ) IMRA 2026 K-5 ELAR & SLAR 9.E. Discuss and consider approval of the Security Fence Replacement Project Presenter: Deputy Superintendent, Dr. Brian Merrell Attachments: ( 1 ) Safety Grant Slides 9.F. Discuss and consider approval of the Obscuring Window Film Placement Project Presenter: Deputy Superintendent,",
+"found": "2026-12-11",
+"page_hash": "a68e57b78fc5",
+"seq": 6813,
+"group_key": "caba9eea3cfc19cf",
+"text_hash": "a68e57b78fc5",
+"disposition": "low",
+"reason": "page text changed since seq 6495"
+},
+{
 "id": "d93a290143fdf029",
 "district": "Catawba County Schools",
 "state": "North Carolina",
@@ -41763,6 +42704,31 @@
 "seq": 4878,
 "group_key": "12c0470d5ff404fe",
 "text_hash": "b25fff1cec80",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "b6e79dee9f150b88",
+"district": "MAGNOLIA ISD",
+"state": "Texas",
+"nces_id": "4828740",
+"students": 14916,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/793?meeting=778743",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "at 1:45 PM November Financials 12/8/2026 at 10:10 AM November check register 12/8/2026 at 10:10 AM 8.C. Review Findings in School Safety Report Attachments: ( 1 ) Review Findings in School Safety Report 11/30/2026 at 1:46 PM 8.D. Approve Out of District Transfer Students Attachments: ( 1 ) Approval of Out of District Transf",
+"found": "2026-12-11",
+"page_hash": "605456ffa0ab",
+"seq": 6814,
+"group_key": "0706c3ab1de08f15",
+"text_hash": "605456ffa0ab",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
