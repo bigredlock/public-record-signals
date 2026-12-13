@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-12T19:14:09+00:00",
+"generated": "2026-12-13T18:18:54+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -26600,6 +26600,31 @@
 "seq": 4220,
 "group_key": "e54a84d8e4280bc3",
 "text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "2c5c7c85aeb6825c",
+"district": "Manhattan SD 114",
+"state": "Illinois",
+"nces_id": "1724270",
+"students": 2011,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/3363?meeting=776676",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-09",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "offered and meets the stated criteria: Materials for Daily 5-$500 to WC Kindergarten teacher Angie Turner Materials for Literacy Block-$500 to WC 1st Grade teacher Hailey Bartlaga Novel Sets-$1100 to MIS 4th Grade teacher Heather Paskauskas Attachments: ( 3 ) copi",
+"found": "2026-12-13",
+"page_hash": "8b22b9dc94f7",
+"seq": 6869,
+"group_key": "7915d59d812e7733",
+"text_hash": "8b22b9dc94f7",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -93497,6 +93522,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "f8f107ae30e1a58f",
+"district": "Manhattan SD 114",
+"state": "Illinois",
+"nces_id": "1724270",
+"students": 2011,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/3363?meeting=778869",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-02",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "PRESS Policy Issue 123 includes 24 updated policies or exhibits. The proposed revisions address changes in Illinois law, student safety, employee requirements, district operations, and general policy improvements. 6. New and Old Business 7. Adjournment Web Viewer <",
+"found": "2026-12-13",
+"page_hash": "1d7e0b6d25b0",
+"seq": 6870,
+"group_key": "6b48c8378fb2b5a5",
+"text_hash": "1d7e0b6d25b0",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "420d503a6c552254",
 "district": "HILLDALE",
 "state": "Oklahoma",
@@ -93589,6 +93639,31 @@
 "seq": 4228,
 "group_key": "cf077afec9fd225b",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "caee40e310d944c0",
+"district": "East Grand Forks Public Schools",
+"state": "Minnesota",
+"nces_id": "2711130",
+"students": 2005,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1524?meeting=780576",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "es for Title I Programs Policy 613 - Graduation Requirements Policy 624 - Online Instructions Policy 709 - Student Transportation Safety Policy Policy 721 - Procurement Policy Policy 722 -Public Date and Data Subject Requests Policy 806 - Crisis Management Policy At",
+"found": "2026-12-13",
+"page_hash": "871278f2f8ca",
+"seq": 6871,
+"group_key": "6e02f63956448d4f",
+"text_hash": "871278f2f8ca",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
