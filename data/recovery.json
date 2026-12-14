@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-13T18:18:59+00:00",
+"generated": "2026-12-14T19:45:42+00:00",
 "count": 3291,
 "by_code": {
 "forbidden": 1509,
@@ -3528,8 +3528,8 @@
 "note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
 "platform": "site",
 "url": "https://www.nmusd.us/default.aspx",
-"attempts": 2,
-"last": "2026-12-12"
+"attempts": 3,
+"last": "2026-12-14"
 },
 {
 "nces_id": "601620",

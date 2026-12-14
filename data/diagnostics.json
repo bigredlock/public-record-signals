@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-13T18:18:40+00:00",
+"generated": "2026-12-14T19:44:55+00:00",
 "by_code": {
 "forbidden": 1509,
 "robots": 466,
@@ -3159,9 +3159,9 @@
 "nces_id": "627240",
 "code": "timeout",
 "note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
-"attempts": 2,
-"last": "2026-12-12",
-"retry_after": "2026-12-13",
+"attempts": 3,
+"last": "2026-12-14",
+"retry_after": "2026-12-15",
 "district": "Newport-Mesa Unified",
 "state": "California",
 "students": 17635,
