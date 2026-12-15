@@ -1,4 +1,10 @@
 {
+ "100660": {
+  "added": "2026-12-15",
+  "district": "Chilton County",
+  "source": "weekly repair 2026-12-15: web search, district domain (HubSpot chilton.k12.al.us is old)",
+  "web": "https://www.chiltonboe.com"
+ },
  "1200030": {
   "added": "2026-11-24",
   "district": "ALACHUA",
@@ -83,11 +89,29 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.cobbk12.org"
  },
+ "1301350": {
+  "added": "2026-12-15",
+  "district": "Coffee County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.coffee.k12.ga.us"
+ },
+ "1301380": {
+  "added": "2026-12-15",
+  "district": "Colquitt County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.colquitt.k12.ga.us"
+ },
  "1301410": {
   "added": "2026-11-24",
   "district": "Columbia County",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.ccboe.net"
+ },
+ "1301620": {
+  "added": "2026-12-15",
+  "district": "Dalton Public Schools",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.daltonpublicschools.com"
  },
  "1301740": {
   "added": "2026-11-19",
@@ -143,6 +167,12 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.gcpsk12.org"
  },
+ "1302580": {
+  "added": "2026-12-15",
+  "district": "Habersham County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.habershamschools.com"
+ },
  "1302820": {
   "added": "2026-11-19",
   "district": "Henry County",
@@ -173,17 +203,35 @@
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://www.lowndes.k12.ga.us"
  },
+ "1303510": {
+  "added": "2026-12-15",
+  "district": "Marietta City",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.marietta-city.org"
+ },
  "1303870": {
   "added": "2026-11-19",
   "district": "Muscogee County",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.muscogee.k12.ga.us"
  },
+ "1303960": {
+  "added": "2026-12-15",
+  "district": "Oconee County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.oconeeschools.org"
+ },
  "1304020": {
   "added": "2026-11-19",
   "district": "Paulding County",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.paulding.k12.ga.us"
+ },
+ "1304200": {
+  "added": "2026-12-15",
+  "district": "Polk County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.polk.k12.ga.us"
  },
  "1304380": {
   "added": "2026-11-24",
@@ -196,6 +244,18 @@
   "district": "Rockdale County",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.rockdaleschools.org"
+ },
+ "1304980": {
+  "added": "2026-12-15",
+  "district": "Tift County",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.tiftschools.com"
+ },
+ "1305310": {
+  "added": "2026-12-15",
+  "district": "Valdosta City",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.gocats.org"
  },
  "1305390": {
   "added": "2026-12-01",
@@ -244,6 +304,12 @@
   "district": "NAMPA SCHOOL DISTRICT",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.nsd131.org"
+ },
+ "1602490": {
+  "added": "2026-12-15",
+  "district": "ONEIDA COUNTY DISTRICT",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.oneidaschooldistrict.org"
  },
  "1602640": {
   "added": "2026-12-01",
@@ -353,6 +419,18 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.opsb.net"
  },
+ "2201410": {
+  "added": "2026-12-15",
+  "district": "St. Bernard Parish",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.sbpsb.org"
+ },
+ "2201440": {
+  "added": "2026-12-15",
+  "district": "St. Charles Parish",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.wearescpps.org"
+ },
  "2201560": {
   "added": "2026-12-08",
   "district": "St. Landry Parish",
@@ -374,14 +452,32 @@
  "2201740": {
   "added": "2026-12-01",
   "district": "Terrebonne Parish",
-  "source": "weekly repair 2026-12-01: web search, district domain",
-  "web": "https://www.tpsd.org"
+  "source": "weekly repair 2026-12-15: bare domain seen in search; www.tpsd.org failed (SSLError)",
+  "web": "https://tpsd.org"
+ },
+ "2201800": {
+  "added": "2026-12-15",
+  "district": "Vermilion Parish",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://vpsb.net"
+ },
+ "2201830": {
+  "added": "2026-12-15",
+  "district": "Vernon Parish",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://vpsb.us"
  },
  "2628560": {
   "added": "2026-11-24",
   "district": "Plymouth-Canton Community Schools",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.pccsk12.com"
+ },
+ "2630030": {
+  "added": "2026-12-15",
+  "district": "Rockford Public Schools",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.rockfordschools.org"
  },
  "2634260": {
   "added": "2026-12-01",
@@ -461,11 +557,29 @@
   "source": "weekly repair 2026-12-08: web search, district domain (NCES new. subdomain dead)",
   "web": "https://www.hobbsschools.net"
  },
+ "3602460": {
+  "added": "2026-12-15",
+  "district": "ALBANY CITY SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-15: web search, district domain, matches HubSpot",
+  "web": "https://www.albanyschools.org"
+ },
+ "3609840": {
+  "added": "2026-12-15",
+  "district": "EAST MEADOW UNION FREE SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-15: web search, district domain (HubSpot eastmeadow.k12.ny.us is old)",
+  "web": "https://emufsd.us"
+ },
  "3629370": {
   "added": "2026-12-08",
   "district": "UTICA CITY SCHOOL DISTRICT",
   "source": "weekly repair 2026-12-08: web search, https (NCES http URL SSL error)",
   "web": "https://www.uticaschools.org"
+ },
+ "3630360": {
+  "added": "2026-12-15",
+  "district": "WEBSTER CENTRAL SCHOOL DISTRICT",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.websterschools.org"
  },
  "3703270": {
   "added": "2026-12-01",
@@ -494,8 +608,8 @@
  "408800": {
   "added": "2026-12-08",
   "district": "Tucson Unified District (4403)",
-  "source": "weekly repair 2026-12-08: web search + HubSpot domain tusd1.org; replaces failed govboard.tusd1.org",
-  "web": "https://www.tusd1.org"
+  "source": "weekly repair 2026-12-15: bare domain seen in search; www.tusd1.org failed (HTTPError)",
+  "web": "https://tusd1.org"
  },
  "4216410": {
   "added": "2026-12-08",
@@ -509,11 +623,23 @@
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://cpsed.net"
  },
+ "4400840": {
+  "added": "2026-12-15",
+  "district": "Pawtucket",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.psdri.net"
+ },
  "4400900": {
   "added": "2026-11-24",
   "district": "Providence",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.providenceschools.org"
+ },
+ "4401110": {
+  "added": "2026-12-15",
+  "district": "Warwick",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://warwickschools.org"
  },
  "4502010": {
   "added": "2026-11-24",
@@ -575,6 +701,12 @@
   "district": "Bellevue School District",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://bsd405.org"
+ },
+ "5300810": {
+  "added": "2026-12-15",
+  "district": "Camas School District",
+  "source": "weekly repair 2026-12-15: web search, district domain",
+  "web": "https://www.camas.wednet.edu"
  },
  "5301080": {
   "added": "2026-12-01",
@@ -678,6 +810,12 @@
   "source": "weekly repair 2026-12-08: web search, district domain (NCES ausd.k12.ca.us dead)",
   "web": "https://www.ausd.net"
  },
+ "621600": {
+  "added": "2026-12-15",
+  "district": "Liberty Union High",
+  "source": "weekly repair 2026-12-15: web search, district domain (HubSpot libertyuhsd.k12.ca.us is old)",
+  "web": "https://www.luhsd.net"
+ },
  "623340": {
   "added": "2026-11-24",
   "district": "Madera Unified",
@@ -695,6 +833,12 @@
   "district": "Santa Ana Unified",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.sausd.us"
+ },
+ "638670": {
+  "added": "2026-12-15",
+  "district": "Sylvan Union Elementary",
+  "source": "weekly repair 2026-12-15: web search, district domain, matches HubSpot",
+  "web": "https://www.sylvan.k12.ca.us"
  },
  "641280": {
   "added": "2026-12-01",
