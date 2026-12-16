@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T00:10:17+00:00",
+"generated": "2026-12-16T15:48:40+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -7315,6 +7315,34 @@
 "seq": 5673,
 "group_key": "bf612204b1e0dc59",
 "text_hash": "2b165bd0158b",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "40d66c33c80ee330",
+"district": "VERNON ISD",
+"state": "Texas",
+"nces_id": "4844110",
+"students": 1729,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1442?meeting=778879",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder",
+"safety",
+"security",
+"sro"
+],
+"strong": true,
+"snippet": "inst a public officer or employee. 10.A. Personnel 10.A.1. Discuss the deployment of specific occasions for, or implementation of security personnel or devices, or security audit 551.076 Safety and Security Intruder Detection Audit Findings TxSSC Intrusion Detection Assessment Vernon ISD Emergency Operation Plan Vernon ISD Threat Annex Vernon ISD Weekly Door Sweeps Vernon ISD SRO Program 10.A.2. Pursuant to Texas Government Code Section 551.074 a governmental body is not required to conduct an open meeting",
+"found": "2026-12-16",
+"page_hash": "4040e63058b8",
+"seq": 6963,
+"group_key": "24318c04de49fa96",
+"text_hash": "4040e63058b8",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -23256,6 +23284,31 @@
 "seq": 5222,
 "group_key": "8fac1d7210774490",
 "text_hash": "bfcf3c275fa2",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "0abbbb06207e350e",
+"district": "Rescue Union Elementary",
+"state": "California",
+"nces_id": "632310",
+"students": 3549,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://d16k74nzx9emoe.cloudfront.net/3a2c77fb-2577-45ba-abec-9559661ca178/Board%20Meeting%20Agenda%2012.15.26.pdf",
+"page": 4,
+"title": "December 15, 2026",
+"date": "2026-12-15",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "any item of business that does not appear on the formal agenda. Each speaker will have two (2) minutes to address the Board. The clock on the screen counts down the time. Under the Ralph M. Brown Act, the Board of Trustees is not allowed to comment on items that a",
+"found": "2026-12-16",
+"page_hash": "7e8204c89f87",
+"seq": 6973,
+"group_key": "c24da4a80177a65f",
+"text_hash": "7e8204c89f87",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -40640,6 +40693,32 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "24977b5d1e2dc736",
+"district": "LA JOYA ISD",
+"state": "Texas",
+"nces_id": "4826130",
+"students": 22942,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.lajoyaisd.com/school-board-home",
+"page": null,
+"title": "School Board Home",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "eting Agendas (2020-2025) Board Meeting Agendas (before 2020) Board Agenda Package Board Approved Minutes School Board Committees Safety & Security Committee Meeting Agendas & Packages School Board Policy Online School Board Policy Online Board Operating Procedures Board Opera",
+"found": "2026-12-16",
+"page_hash": "91952f703c21",
+"seq": 6968,
+"group_key": "7995ad9407dbdc07",
+"text_hash": "91952f703c21",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "2ccebbd96e149c3a",
 "district": "GreeleySchool District No. 6 in the county of Weld and Sta",
 "state": "Colorado",
@@ -53628,6 +53707,32 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "d9386339a189ce5a",
+"district": "Rockford Public Schools",
+"state": "Michigan",
+"nces_id": "2630030",
+"students": 7509,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.rockfordschools.org/our-district/rockford-community-bond-perception-and-engagement-survey/",
+"page": null,
+"title": "Rockford Community Bond Perception and Engagement Survey",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "rities Most respondents supported some aspects of the proposal, but felt that it should have prioritized on essential repairs and safety needs (41.9%) Similarly, respondents placed the highest importance on Upgrading safety and security measures (79.4% answered “Quite important” or “Extremely important”) Updating or replacing aging infrastructure (71.6% answered “",
+"found": "2026-12-16",
+"page_hash": "2806dd59de11",
+"seq": 6955,
+"group_key": "5c49de820c375263",
+"text_hash": "2806dd59de11",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "0ee164dd92094894",
 "district": "MSD Southwest Allen County Schls",
 "state": "Indiana",
@@ -57457,6 +57562,31 @@
 "seq": 5900,
 "group_key": "875fb9a5457b3998",
 "text_hash": "3e3b8919a24c",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "69392f91a01ffc0a",
+"district": "CEDAR HILL ISD",
+"state": "Texas",
+"nces_id": "4813230",
+"students": 6253,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1600?meeting=758819",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "tem IV.D. Section 551.076: For the purpose of deliberations regarding the deployment, or specific occasions of implementation, of security personnel or devices, or security audits. Agenda Item Type: Action Item IV.E. Section 551.0821: To discuss specific personal identifying information about a studen",
+"found": "2026-12-16",
+"page_hash": "4a5fdc60408c",
+"seq": 6957,
+"group_key": "b65e967150e1d52b",
+"text_hash": "4a5fdc60408c",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -74986,6 +75116,31 @@
 "text_hash": "73a6eca5c235",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "a83f4b81963275cb",
+"district": "Rescue Union Elementary",
+"state": "California",
+"nces_id": "632310",
+"students": 3549,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://d16k74nzx9emoe.cloudfront.net/3a2c77fb-2577-45ba-abec-9559661ca178/Board%20Meeting%20Agenda%2012.15.26.pdf",
+"page": 3,
+"title": "December 15, 2026",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "more than 30 minutes per single topic. CLOSED SESSION: The Board will adjourn to closed session to discuss matters of personnel, security negotiations, student discipline, litigation, or other matters as authorized by Government Code Sections 3549.1, 54956.9, 54956.8",
+"found": "2026-12-16",
+"page_hash": "b35abd79d34f",
+"seq": 6972,
+"group_key": "5731330660792d4a",
+"text_hash": "b35abd79d34f",
+"disposition": "low",
+"reason": "generic words only (security)"
 },
 {
 "id": "6eaedf1e310a65eb",
@@ -97511,6 +97666,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "3c5433283b1cc866",
+"district": "LA GRANGE ISD",
+"state": "Texas",
+"nces_id": "4826100",
+"students": 1870,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/766?meeting=773407",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Presenter: Mrs. Stacy Eilers III.B.1. January Teacher Workday Presenter: Mrs. Stacy Eilers III.C. Director of Operations & School Safety Report Presenter: Mrs. Sharon Muzny III.C.1. Maintenance/Facility Projects Update Presenter: Mrs. Sharon Muzny III.C.2. Transportation Update Presenter: Mrs. Sharon Muzny III.C.3. School Safety Update Presenter: Mrs. Sharon Muzny IV. DISCUSSION ITEMS IV.A. Public Hearing on Financial Integrity Rating Review Presenter: Mrs",
+"found": "2026-12-16",
+"page_hash": "0c4430407b1b",
+"seq": 6958,
+"group_key": "7c3074bae4b33f0e",
+"text_hash": "0c4430407b1b",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "26f68cd629ab4465",
 "district": "Grove City Area SD",
 "state": "Pennsylvania",
@@ -99079,6 +99259,32 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "c0b8c9bb4292f748",
+"district": "ORANGEFIELD ISD",
+"state": "Texas",
+"nces_id": "4833780",
+"students": 1781,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2091?meeting=780602",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"secure"
+],
+"strong": false,
+"snippet": "lum & Instruction 7.B.1. ECDS Submission 7.B.2. SETX Curriculum Council Meeting 7.B.3. OHS End of Course Assessments-Retests 7.C. Safety Presenter: Brian Ousley, Director of Support Services & Corey Sheppard, Director of Primary Curriculum & Instruction 7.C.1. Secure Drill 7.C.2. Fire Drill 7.C.3. Off-Site Evacuation Memorandum of Understanding (MOU) 7.C.4. Upcoming Events 7.D. Child Nutrition",
+"found": "2026-12-16",
+"page_hash": "492f4bb71fa7",
+"seq": 6959,
+"group_key": "3e5fae6feb139863",
+"text_hash": "492f4bb71fa7",
+"disposition": "low",
+"reason": "generic words only (safety, secure)"
+},
+{
 "id": "d148a612495b3211",
 "district": "Altoona School District",
 "state": "Wisconsin",
@@ -100007,6 +100213,56 @@
 "text_hash": "5461c87a67b6",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
+},
+{
+"id": "b4044c555a55b172",
+"district": "Winneconne Community School District",
+"state": "Wisconsin",
+"nces_id": "5516830",
+"students": 1740,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.winneconne.k12.wi.us/district/school_board/agenda",
+"page": null,
+"title": "Agenda",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Agenda Committees District Policies Meeting Minutes Members 2027 Board Election Loading... Documents Loading Add Display Settings Security Activity Multi Select Subscribe Move selected to... 400 N 9th Avenue, Winneconne, WI 54986 | Phone (920) 582-5802 | Fax (920) 582",
+"found": "2026-12-16",
+"page_hash": "839b1dec78f8",
+"seq": 6961,
+"group_key": "1ebb1c59ed103ca3",
+"text_hash": "839b1dec78f8",
+"disposition": "low",
+"reason": "page text changed since seq 4491"
+},
+{
+"id": "98de133478820284",
+"district": "Winneconne Community School District",
+"state": "Wisconsin",
+"nces_id": "5516830",
+"students": 1740,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.winneconne.k12.wi.us/district/school_board/meeting_minutes",
+"page": null,
+"title": "Meeting Minutes",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Agenda Committees District Policies Meeting Minutes Members 2027 Board Election Loading... Documents Loading Add Display Settings Security Activity Multi Select Subscribe Move selected to... 400 N 9th Avenue, Winneconne, WI 54986 | Phone (920) 582-5802 | Fax (920) 582",
+"found": "2026-12-16",
+"page_hash": "e929fbcd3f0f",
+"seq": 6962,
+"group_key": "0042cb5f3fe91772",
+"text_hash": "e929fbcd3f0f",
+"disposition": "low",
+"reason": "page text changed since seq 4494"
 },
 {
 "id": "b89256a6ec411dbb",
@@ -102458,6 +102714,56 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "46f60cd7d62e30da",
+"district": "Clarenceville School District",
+"state": "Michigan",
+"nces_id": "2609840",
+"students": 1632,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://clarenceville-cdn.fxbrt.com/downloads/_news_/agenda_dec.pdf",
+"page": 6,
+"title": "Dec 10, Agenda & Minutes",
+"date": "",
+"matched": [
+"securing"
+],
+"strong": false,
+"snippet": "ext board meeting with a financial report for the Board of Education. Superintendent Carruth gave a shout out to Dr. Constant for securing the funds for the second round of the 27h grant. Superintendent Carruth reported that 3 of the 4 buildings all have received upda",
+"found": "2026-12-16",
+"page_hash": "b0daf7f1fb50",
+"seq": 6964,
+"group_key": "90e9268882a75460",
+"text_hash": "b0daf7f1fb50",
+"disposition": "low",
+"reason": "generic words only (securing)"
+},
+{
+"id": "5ad89e6e75e17f49",
+"district": "Clarenceville School District",
+"state": "Michigan",
+"nces_id": "2609840",
+"students": 1632,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://clarenceville-cdn.fxbrt.com/downloads/_news_/agenda_dec.pdf",
+"page": 7,
+"title": "Dec 10, Agenda & Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "rning surveys to an opt-in model per federal guidelines and establishing new regulations for e-bikes on school property to ensure safety while allowing transportation access, amongst other changes. Superintendent Carruth gave the Board of Education an opportunity to",
+"found": "2026-12-16",
+"page_hash": "a5904c2ba0f3",
+"seq": 6965,
+"group_key": "2cab67f4bf667904",
+"text_hash": "a5904c2ba0f3",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "e62a01ccbb75cb1b",
 "district": "Somerset Hills Regional School District",
 "state": "New Jersey",
@@ -102783,6 +103089,31 @@
 "seq": 6358,
 "group_key": "4382c41c3e9e615a",
 "text_hash": "ae2e819dc9f3",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "d73cbd8f2068e561",
+"district": "Garfield District",
+"state": "Utah",
+"nces_id": "4900300",
+"students": 1628,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/3241?meeting=780042",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "ssion would reveal its value Strategy related to the sale of real property, under certain conditions Discussing the deployment of security personnel, devices, or systems Investigating allegations of criminal misconduct A closed session requires a public vote, and the",
+"found": "2026-12-16",
+"page_hash": "0075731dca53",
+"seq": 6966,
+"group_key": "141c7bb17c0eb837",
+"text_hash": "0075731dca53",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -103243,6 +103574,32 @@
 "seq": 6562,
 "group_key": "ed14e4aec377910d",
 "text_hash": "7415cdbc19fc",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "e8e1fc6e74716687",
+"district": "MOUNT VERNON ISD",
+"state": "Texas",
+"nces_id": "4831770",
+"students": 1608,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/1766?meeting=775731",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-08",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Public Meeting Minutes: December 8, 2026 at 12:00 PM - Safety & Security Meeting - BoardBook Premier Download View Options: Show Everything Hide Everything December 8, 2026 at 12:00 PM - Safety & Security Meeting Minutes Minutes 1. Welcome - Call to Order 2. Closed Session 2.A. Pursuant to Texas Gov’t Code § 551.089, Deliberate security assessments or deployments relating to information resources technology; certain network security information; or the deployment, or specific occasions for implementation, of security personnel, critical infrastructure, or security devices. 3. Reconvene to open session - consider any action items 4. Adjourn Web Viewer << Back to the Public Page for Mt. Vernon",
+"found": "2026-12-16",
+"page_hash": "5fabacf35875",
+"seq": 6967,
+"group_key": "63ff3163b2bfdfc2",
+"text_hash": "5fabacf35875",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
 },
@@ -104692,6 +105049,32 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "e480ef63af1af477",
+"district": "JOURDANTON ISD",
+"state": "Texas",
+"nces_id": "4824960",
+"students": 1554,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1836?meeting=772929",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "ealth Services Monthly Report VI.E. CCMR Report VI.F. Compliance VI.G. Maintenance/Custodial Report VI.H. Technology Report VI.I. Safety and Security Report VI.J. Special Programs VI.K. Teaching and Learning VI.L. Transportation Report VI.M. Resignation(s)/Retirement VII. Closed",
+"found": "2026-12-16",
+"page_hash": "2b24ee5414d6",
+"seq": 6969,
+"group_key": "eb2c33e2ee83d4c8",
+"text_hash": "2b24ee5414d6",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "eb6818a91cc88df5",
 "district": "Hopatcong Borough School District",
 "state": "New Jersey",
@@ -104740,6 +105123,31 @@
 "text_hash": "127825180281",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "75cc58ccf61476c3",
+"district": "Hopatcong Borough School District",
+"state": "New Jersey",
+"nces_id": "3407440",
+"students": 1553,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.hopatcongschools.org/files/board/agenda/2026-12-14.pdf",
+"page": 11,
+"title": "PDF",
+"date": "2026-12-14",
+"matched": [
+"securing"
+],
+"strong": false,
+"snippet": "all applicable State requirements and the effective date of such withdrawal; and WHEREAS, the Board recognizes the importance of securing comprehensive, cost-effective, and competitive health insurance coverage for eligible district employees and their eligible depen",
+"found": "2026-12-16",
+"page_hash": "90d866ed6fc1",
+"seq": 6970,
+"group_key": "edebef70e00e755c",
+"text_hash": "90d866ed6fc1",
+"disposition": "low",
+"reason": "generic words only (securing)"
 },
 {
 "id": "1a7a4992f7b0c22d",
@@ -104792,6 +105200,31 @@
 "text_hash": "e61363635b97",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
+},
+{
+"id": "263990350680d19e",
+"district": "COMMERCE ISD",
+"state": "Texas",
+"nces_id": "4814820",
+"students": 1542,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1127?meeting=778652",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"school resource officer"
+],
+"strong": false,
+"snippet": "val for a Budget Amendment to add the Insurance Claim money to M&O in the amount of $16,686.61 XII. Consider Approval of the CISD School Resource Officer Memorandum of Understanding XIII. Consider Approval of Participation in the Region 10 Multi-Region Purchasing Cooperative for Foo",
+"found": "2026-12-16",
+"page_hash": "9e33523329f4",
+"seq": 6971,
+"group_key": "21234bb73c578ade",
+"text_hash": "9e33523329f4",
+"disposition": "low",
+"reason": "generic words only (school resource officer)"
 },
 {
 "id": "cf3fd2647f880c5d",
