@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T15:48:40+00:00",
+"generated": "2026-12-17T10:47:11+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -7681,6 +7681,56 @@
 "reason": "new specific term on page first seen at seq 6437"
 },
 {
+"id": "e13795b50b70a8a2",
+"district": "WESTWOOD ISD",
+"state": "Texas",
+"nces_id": "4843290",
+"students": 1387,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2047?meeting=781948",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "visions to the 2026–2027 Compensation Plan Regarding Bus Driver Pay 13. Future Agenda Items and Requests 14. Closed Session 14.A. Intruder Detection Audit 14.B. Personnel 14.C. Acknowledge Professional Contracts 15. Board to vote on items discussed in closed session 1",
+"found": "2026-12-17",
+"page_hash": "f032679455cc",
+"seq": 6981,
+"group_key": "94c488cbf8b994b5",
+"text_hash": "f032679455cc",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6980"
+},
+{
+"id": "3455e2345c05e7ac",
+"district": "WESTWOOD ISD",
+"state": "Texas",
+"nces_id": "4843290",
+"students": 1387,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/2047?meeting=781948",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-14",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "visions to the 2026–2027 Compensation Plan Regarding Bus Driver Pay 13. Future Agenda Items and Requests 14. Closed Session 14.A. Intruder Detection Audit 14.B. Personnel 14.C. Acknowledge Professional Contracts 15. Board to vote on items discussed in closed session 1",
+"found": "2026-12-17",
+"page_hash": "04051f62cf5b",
+"seq": 6983,
+"group_key": "e909d1488453a9f9",
+"text_hash": "04051f62cf5b",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 6982"
+},
+{
 "id": "e230c6b0d16e6a9f",
 "district": "HOLLISTER R-V",
 "state": "Missouri",
@@ -7704,6 +7754,31 @@
 "seq": 5024,
 "group_key": "0751a08efe728c29",
 "text_hash": "4e6a3fea452c",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "ed27286a9698ea54",
+"district": "PALMER ISD",
+"state": "Texas",
+"nces_id": "4834110",
+"students": 1352,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/683?meeting=780797",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"access control"
+],
+"strong": true,
+"snippet": "ration and Approval of quote from CMC Solutions for turnkey installation to upgrade Paxton Access Door Control Units with Verkada Access Control Solutions at a cost of $330,494.50. (Action) Consent Agenda (Action) Financial, Budget Reports and Amendments Minutes from Novemb",
+"found": "2026-12-17",
+"page_hash": "722ec1882b7c",
+"seq": 6987,
+"group_key": "d062452e0f271712",
+"text_hash": "722ec1882b7c",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -43512,6 +43587,31 @@
 "reason": "generic words only (sro)"
 },
 {
+"id": "1e9d67982fe813e4",
+"district": "Ohio Virtual Academy",
+"state": "Ohio",
+"nces_id": "3900180",
+"students": 15339,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://ohva.k12.com/wp-content/uploads/sites/14/2026/12/board-meeting-minutes-cotober-13-2026.pdf",
+"page": null,
+"title": "Minutes [PDF]",
+"date": "",
+"matched": [
+"sro"
+],
+"strong": false,
+"snippet": "����iN�IjL5Ť�s\u0005�N� \"��@�3Ƙ���z�b'i�����Cq��Q+>_3����:xT��G ��]NG ���K��cw��pT�и򓓳�\u001a�/ x4 p�*�Hr\u0007���zs�� ����>-!�rx�ͫ\u0012��T�� ��p�h&\u0018SRo� �?�K\u0004�rK�Z���K\u0003�������L�A\u0015Q��\u0012��.2 D{�ᨁ3�Y��\u0006G�a����9^���0�'��]�G\u0016\u000f��<��d�>֚���b�%1aJ��yp��D�� �d6h �� E� V\u0015�d�\u0013�M�)���7�Nr \u000e_ �",
+"found": "2026-12-17",
+"page_hash": "c31edf1fdca2",
+"seq": 6975,
+"group_key": "623a9be8f840ba97",
+"text_hash": "c31edf1fdca2",
+"disposition": "low",
+"reason": "generic words only (sro)"
+},
+{
 "id": "fa78e902465baa02",
 "district": "Iowa City Comm School District",
 "state": "Iowa",
@@ -48933,6 +49033,31 @@
 "seq": 5840,
 "group_key": "088f28f0763593a7",
 "text_hash": "651467201ae3",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "799afdab8ea7a953",
+"district": "PRINCETON ISD",
+"state": "Texas",
+"nces_id": "4835850",
+"students": 9956,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1770?meeting=782401",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "026 12/9/2026 at 1:56 PM 6.B. Enrollment Update Attachments: ( 1 ) Enrollment Presentation - 12.08.2026 12/9/2026 at 1:57 PM 6.C. Security Update 6.D. Drug Testing 6.E. Joint City Council Meeting 7. Consent Agenda 7.A. Approve the Minutes of Previous Meeting 7.B. Fina",
+"found": "2026-12-17",
+"page_hash": "88ae32bc3d39",
+"seq": 6974,
+"group_key": "0f49dd454ef6b939",
+"text_hash": "88ae32bc3d39",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -108393,6 +108518,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "6b1a944136a29d7e",
+"district": "Penn Cambria SD",
+"state": "Pennsylvania",
+"nces_id": "4213770",
+"students": 1449,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.pcam.org/wp-content/uploads/2026/12/4-Board-Minutes-November-17-2026.pdf",
+"page": 4,
+"title": "Board Minutes November 17, 2026 (pdf)",
+"date": "2026-11-17",
+"matched": [
+"locking"
+],
+"strong": false,
+"snippet": "to the General Construction bid: A. The addition of one (1), 3’ x 7’ metal exterior door and hardware, including hinges, handle, locking, and panic release bar to the North face of the building. B. The addition of windows to be installed in each of the four (4) gara",
+"found": "2026-12-17",
+"page_hash": "a92ac3787d54",
+"seq": 6977,
+"group_key": "a9415b7fd2430c46",
+"text_hash": "a92ac3787d54",
+"disposition": "low",
+"reason": "generic words only (locking)"
+},
+{
 "id": "713b8509e3c2f429",
 "district": "Pleasant Ridge Union Elementary",
 "state": "California",
@@ -108745,6 +108895,110 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "6a620ce166646e0c",
+"district": "CLYDE CISD",
+"state": "Texas",
+"nces_id": "4814450",
+"students": 1392,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/661?meeting=765066",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "tion 551.072, Deliberation Regarding Real Property 9.5. Pursuant to Texas Government Code Section 551.076, Deliberation of School Safety and Security Measures and Security Personnel 10. OPEN SESSION: Act Upon Items as Discussed in Closed Session (as needed) 10.1. Consideration and Possible Action to Approve Professional Employment 10.2. Consideration and Possible Action to Approve Updates to the Clyde CISD Safety and Security Program, as Discussed in Closed Session 11. BOARD REQUESTS 12. ADJOURNMENT Web Viewer << Back to the Public Page for Clyde CISD",
+"found": "2026-12-17",
+"page_hash": "09ad316419a2",
+"seq": 6978,
+"group_key": "858617248d65b144",
+"text_hash": "09ad316419a2",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "79b63cd4a67ee04d",
+"district": "CLYDE CISD",
+"state": "Texas",
+"nces_id": "4814450",
+"students": 1392,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/661?meeting=765066",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "tion 551.072, Deliberation Regarding Real Property 9.5. Pursuant to Texas Government Code Section 551.076, Deliberation of School Safety and Security Measures and Security Personnel 10. OPEN SESSION: Act Upon Items as Discussed in Closed Session (as needed) Discussion: The Board returned to Open Session at 8:54 PM. 10.1. Consideration and Possible Action to Approve Professional Employment Discussion: No action taken. 10.2. Consideration and Possible Action to Approve Updates to the Clyde CISD Safety and Security Program, as Discussed in Closed Session Discussion: No action taken. 11. BOARD REQUESTS Discussion: There were no Board Requests",
+"found": "2026-12-17",
+"page_hash": "115e7ea5260d",
+"seq": 6979,
+"group_key": "402d572b155fa3dd",
+"text_hash": "115e7ea5260d",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "8a3c6ddbf3183ade",
+"district": "WESTWOOD ISD",
+"state": "Texas",
+"nces_id": "4843290",
+"students": 1387,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2047?meeting=781948",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "27 Budget Comparison, and District Payroll Update. 10.B. District Accountability Update Presenter: Tiffany Carwell 10.C. District Safety and Security Update Presenter: Nathan Allen 10.D. TVCC CTE Dual Credit Partnership Presenter: Reagan Swafford Attachments: ( 1 ) TVCC CTE Dual",
+"found": "2026-12-17",
+"page_hash": "f032679455cc",
+"seq": 6980,
+"group_key": "94c488cbf8b994b5",
+"text_hash": "f032679455cc",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "fe4fd63b56408eca",
+"district": "WESTWOOD ISD",
+"state": "Texas",
+"nces_id": "4843290",
+"students": 1387,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/2047?meeting=781948",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "27 Budget Comparison, and District Payroll Update. 10.B. District Accountability Update Presenter: Tiffany Carwell 10.C. District Safety and Security Update Presenter: Nathan Allen 10.D. TVCC CTE Dual Credit Partnership Presenter: Reagan Swafford 11. Board to Consider Approval o",
+"found": "2026-12-17",
+"page_hash": "04051f62cf5b",
+"seq": 6982,
+"group_key": "e909d1488453a9f9",
+"text_hash": "04051f62cf5b",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "2736dc4c02e3b054",
 "district": "COMANCHE ISD",
 "state": "Texas",
@@ -108767,6 +109021,32 @@
 "seq": 5016,
 "group_key": "fde0eb74d65eb375",
 "text_hash": "eb3730a84b57",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "38d5d4810de95453",
+"district": "COMANCHE ISD",
+"state": "Texas",
+"nces_id": "4814760",
+"students": 1378,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/664?meeting=773210",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "ATOR'S REPORTS 5.1. Finance Reports 5.2. Special Programs Report 5.3. Technology Report 5.4. School Operations Report 5.5. School Safety & Security Report 5.6. Food Services Report 5.7. Student Services Report 5.8. Athletics Report 5.9. CES Report 5.10. HRJJH Report 5.11. CHS",
+"found": "2026-12-17",
+"page_hash": "bb2ec36b8a48",
+"seq": 6984,
+"group_key": "7dd763c22bb59aa5",
+"text_hash": "bb2ec36b8a48",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
 },
@@ -108821,6 +109101,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "4f04866963cefeb7",
+"district": "BRECKENRIDGE ISD",
+"state": "Texas",
+"nces_id": "4811220",
+"students": 1374,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1647?meeting=780594",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "ave of absence. Agenda Item Type: Information Item 10.D. Pursuant to Texas Government Code 551.076, deliberate regarding district security systems and security personnel. Agenda Item Type: Information Item 10.E. Pursuant to Section 5501.071 of the Texas Government Code, consultation with",
+"found": "2026-12-17",
+"page_hash": "bc72e33d9310",
+"seq": 6985,
+"group_key": "d943acbe5a25cb3b",
+"text_hash": "bc72e33d9310",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "431b954b448f75af",
 "district": "MONTEVIDEO PUBLIC SCHOOL DISTRICT",
 "state": "Minnesota",
@@ -108869,6 +109174,31 @@
 "text_hash": "69edb5420942",
 "disposition": "low",
 "reason": "generic words only (school resource officer)"
+},
+{
+"id": "e6f7b698ab265f4b",
+"district": "Public Schools of Calumet Laurium & Keweenaw",
+"state": "Michigan",
+"nces_id": "2607690",
+"students": 1369,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.clkschools.org/minutes/minutes_378.pdf",
+"page": null,
+"title": "Meeting Minutes",
+"date": "",
+"matched": [
+"sro"
+],
+"strong": false,
+"snippet": "�9g�\u000e�kc�g�[�v��@C�\u0006��Η�,��]~Em`��9�\u0003�J��H���|ѻpF��i\b���i.�|Nm�|׋�ۨ ��RRy�?*�*��Ry抪I ��P5'5�p�!�<�� ��\u0015�6�Ge�JP (�>���\u0003km�mW��Q�sRO�Mn>�*J��j�\\-�6����/=��a�!�܊��s%�1T��G\u0015L��99҆�J-g�N�����?�C���59�Y��Za�z\u0017*�< +�p�Aꮹ\u0012V�5��kw�\u000e4\u0014nP �|)�2���W�\u0006F��K�U�����#1T������",
+"found": "2026-12-17",
+"page_hash": "c65b52bdb0c6",
+"seq": 6986,
+"group_key": "8023db60dafa5761",
+"text_hash": "c65b52bdb0c6",
+"disposition": "low",
+"reason": "generic words only (sro)"
 },
 {
 "id": "80225fce27ba0368",
@@ -109328,6 +109658,57 @@
 "text_hash": "2e4db52a6a2c",
 "disposition": "low",
 "reason": "generic words only (security)"
+},
+{
+"id": "f8340ae426847670",
+"district": "NATALIA ISD",
+"state": "Texas",
+"nces_id": "4832130",
+"students": 1315,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/688?meeting=780529",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "rnment Code §551.076, deliberation regarding the 2026 DVA-District Vulnerability Assessment, including findings, recommendations, security vulnerabilities, and potential measures to enhance the safety. 6.E. Pursuant to Texas Government Code Section §551.071 and §551.129 possible consultation with attorney regarding legal issues",
+"found": "2026-12-17",
+"page_hash": "76704cee35ae",
+"seq": 6988,
+"group_key": "dbe63aff05b6baee",
+"text_hash": "76704cee35ae",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "f011c245877c51a4",
+"district": "Keeneyville SD 20",
+"state": "Illinois",
+"nces_id": "1720880",
+"students": 1301,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1389?meeting=781568",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-08",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Order II. Roll Call III. Approval of Agenda IV. Public Participation V. Approval of Minutes from November 4, 2026 VI. Health-Life-Safety Survey Update VII. Approval of SSCIP Renewal Contract VIII. Approval of Supplemental Tax Levy IX. Approval of School Maintenance",
+"found": "2026-12-17",
+"page_hash": "296c7e10d7ab",
+"seq": 6989,
+"group_key": "31efc51409ec14f7",
+"text_hash": "296c7e10d7ab",
+"disposition": "low",
+"reason": "generic words only (safety)"
 },
 {
 "id": "2c2c743a7c745753",
