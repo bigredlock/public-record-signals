@@ -1,64 +1,60 @@
 {
-"generated": "2026-12-17T10:47:12+00:00",
-"run_id": "20261217T082654Z",
+"generated": "2026-12-18T10:35:30+00:00",
+"run_id": "20261218T081512Z",
 "status": "partial",
-"last_agenda_run": "2026-12-17",
-"districts_read": 201,
-"new_matches": 16,
-"feed_size": 4674,
-"walked_total": 5854,
-"checked_last_7_days": 2092,
-"failed_total": 2328,
+"last_agenda_run": "2026-12-18",
+"districts_read": 85,
+"new_matches": 2,
+"feed_size": 4676,
+"walked_total": 5855,
+"checked_last_7_days": 1492,
+"failed_total": 2333,
 "deferred": 13,
 "ledger": {
-"records": 6989,
+"records": 6991,
 "review": 1224,
 "changed": 12,
-"low": 3438,
+"low": 3440,
 "duplicate": 2315,
-"groups": 4411,
-"next_seq": 6990
+"groups": 4413,
+"next_seq": 6992
 },
 "counts": {
 "classified": 0,
-"discovered": 446,
-"queued": 446,
-"failed": 232,
-"failed_forbidden": 212,
-"fetched": 201,
-"fallback_reads": 27,
-"parsed_matches": 274,
-"duplicated": 259,
-"failed_timeout": 6,
-"failed_bot_wall": 4,
-"new_records": 16,
-"disp_low": 12,
-"disp_duplicate": 1,
+"discovered": 179,
+"queued": 179,
+"failed": 81,
 "failed_not_found": 1,
+"fetched": 85,
+"failed_forbidden": 21,
+"failed_robots": 53,
+"fallback_reads": 25,
+"parsed_matches": 254,
+"duplicated": 252,
+"failed_timeout": 5,
 "failed_server_error": 1,
-"disp_review": 3,
-"qualified": 3,
-"failed_robots": 8,
+"new_records": 2,
+"disp_low": 2,
 "deferred": 13,
 "not_queued": 0,
-"money_matches": 124
+"money_matches": 123
 },
 "sources": {
 "classify": {
-"last_attempted": "2026-12-17T08:26:54+00:00",
-"last_success": "2026-12-17T08:26:54+00:00"
+"last_attempted": "2026-12-18T08:15:12+00:00",
+"last_success": "2026-12-18T08:15:12+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-17T10:46:55+00:00",
+"last_attempted": "2026-12-18T10:35:12+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-17T10:47:06+00:00",
-"last_success": "2026-12-17T10:47:06+00:00"
+"last_attempted": "2026-12-18T10:35:19+00:00",
+"last_success": "2026-12-18T10:35:19+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-17T10:47:09+00:00",
-"last_success": "2026-12-17T10:47:09+00:00"
+"last_attempted": "2026-12-18T10:35:22+00:00",
+"last_success": "2026-12-18T10:35:22+00:00"
 }
 },
 "blocked": [
@@ -560,9 +556,9 @@
 "nces_id": "2200840",
 "code": "forbidden",
 "note": "HTTP 403 at https://go.boarddocs.com/la/jppss/Board.nsf/Public | fallback: Blocked",
-"attempts": 2,
-"last": "2026-12-04",
-"retry_after": "2026-12-18",
+"attempts": 3,
+"last": "2026-12-18",
+"retry_after": "2027-01-01",
 "district": "Jefferson Parish",
 "state": "Louisiana",
 "students": 46790,
@@ -612,9 +608,9 @@
 "nces_id": "1201260",
 "code": "forbidden",
 "note": "HTTP 403 at https://www.marionschools.net/school_board/agendas_minutes",
-"attempts": 2,
-"last": "2026-12-04",
-"retry_after": "2026-12-18",
+"attempts": 3,
+"last": "2026-12-18",
+"retry_after": "2027-01-01",
 "district": "MARION",
 "state": "Florida",
 "students": 46352,
@@ -2663,7 +2659,7 @@
 "url": "https://www.wentzville.k12.mo.us/about/board-of-education"
 }
 ],
-"blocked_count": 2083,
+"blocked_count": 2089,
 "errors": [
 {
 "nces_id": "1302550",
@@ -2994,9 +2990,9 @@
 "nces_id": "2007950",
 "code": "not_found",
 "note": "404 Client Error: Not Found for url: https://www.kckschools.org/board-of-education-meeting-notices",
-"attempts": 1,
-"last": "2026-12-11",
-"retry_after": "2026-12-18",
+"attempts": 2,
+"last": "2026-12-18",
+"retry_after": "2026-12-25",
 "district": "Kansas City",
 "state": "Kansas",
 "students": 21538,
@@ -3145,19 +3141,6 @@
 "students": 17683,
 "platform": "site",
 "url": "https://www.rssed.org/70048_1"
-},
-{
-"nces_id": "627240",
-"code": "timeout",
-"note": "HTTPSConnectionPool(host='www.nmusd.us', port=443): Max retries exceeded with url: /default.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
-"attempts": 5,
-"last": "2026-12-17",
-"retry_after": "2026-12-18",
-"district": "Newport-Mesa Unified",
-"state": "California",
-"students": 17635,
-"platform": "site",
-"url": "https://www.nmusd.us/default.aspx"
 },
 {
 "nces_id": "616740",
@@ -5190,10 +5173,10 @@
 {
 "nces_id": "3618210",
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x6ffbeb290a40>, ",
-"attempts": 4,
-"last": "2026-12-17",
-"retry_after": "2026-12-18",
+"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x7f74a4241250>, ",
+"attempts": 5,
+"last": "2026-12-18",
+"retry_after": "2026-12-19",
 "district": "MALVERNE UNION FREE SCHOOL DISTRICT",
 "state": "New York",
 "students": 1906,
@@ -5264,6 +5247,19 @@
 "students": 1808,
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031089"
+},
+{
+"nces_id": "1930630",
+"code": "bot_wall",
+"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031435 | fallback: Blocked",
+"attempts": 1,
+"last": "2026-12-15",
+"retry_after": "2026-12-29",
+"district": "Webster City Comm School District",
+"state": "Iowa",
+"students": 1796,
+"platform": "simbli",
+"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031435"
 }
 ],
 "minutes": 140.0

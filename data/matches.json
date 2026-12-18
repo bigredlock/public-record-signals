@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-17T10:47:11+00:00",
+"generated": "2026-12-18T10:35:28+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -107288,6 +107288,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "d795f972d31b4ada",
+"district": "BOWIE ISD",
+"state": "Texas",
+"nces_id": "4810990",
+"students": 1503,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.bowieisd.net/page/school-safety-meeting-agendas",
+"page": null,
+"title": "School Safety Meeting Agendas",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "School Safety Meeting Agendas | Bowie ISD Skip to content",
+"found": "2026-12-18",
+"page_hash": "a564d4539db1",
+"seq": 6990,
+"group_key": "99449b8be6a0f4ac",
+"text_hash": "a564d4539db1",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "5d67d03b74707e2f",
 "district": "DONIPHAN R-I",
 "state": "Missouri",
@@ -111171,6 +111196,32 @@
 "text_hash": "c12870ce18c4",
 "disposition": "low",
 "reason": "generic words only (safety, security, sro)"
+},
+{
+"id": "5b232fc9565e089b",
+"district": "Weld County School District No. Re-7",
+"state": "Colorado",
+"nces_id": "804950",
+"students": 1195,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.pvre7.org/apps/pages/index.jsp?uREC_ID=4435414&type=d",
+"page": null,
+"title": "2024 Bond/MLO",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "quality staff, and (2) an $89.5 million bond to build a new middle school, address district-wide capital expenditures related to safety and security, and extend the useful life of facility systems. We are excited for the work we are about to undertake, and we are incredibly gra",
+"found": "2026-12-18",
+"page_hash": "3c5cf76bea99",
+"seq": 6991,
+"group_key": "29a03f88d0cbf046",
+"text_hash": "3c5cf76bea99",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "b56588664efaaf21",
