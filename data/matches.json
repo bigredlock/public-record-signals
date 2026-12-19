@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T10:35:28+00:00",
+"generated": "2026-12-19T10:14:19+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -835,6 +835,33 @@
 "reason": "specific term"
 },
 {
+"id": "8fcd9737b23d6b2b",
+"district": "SAN ANTONIO ISD",
+"state": "Texas",
+"nces_id": "4838730",
+"students": 44047,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1982?meeting=783779",
+"page": null,
+"title": "Agenda",
+"date": "2027-01-11",
+"matched": [
+"intruder",
+"safety",
+"security"
+],
+"strong": true,
+"snippet": "9 TAC 249.14. (TGC 551.071 and TGC 551.074) 4.A.5. Consultation with legal counsel on matters related to campus staff and student security and safety. (551.071(2)) 4.A.6. Consultation with legal counsel and discussion regarding potential student safety issues and also regarding Intruder Detection Audits that are confidential pursuant to Texas Education Code Section 37.1084(d), 37.108(b), 37.108(c) and Texas Govern",
+"found": "2026-12-19",
+"page_hash": "c5c0a1ea2bb4",
+"seq": 6994,
+"group_key": "0e1b5cfd87e5ca86",
+"text_hash": "c5c0a1ea2bb4",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "ef1635e412ac809b",
 "district": "KILLEEN ISD",
 "state": "Texas",
@@ -906,6 +933,31 @@
 "text_hash": "",
 "disposition": "review",
 "reason": "new specific term on page first seen at seq 278"
+},
+{
+"id": "842c8ef5caf7a614",
+"district": "LEANDER ISD",
+"state": "Texas",
+"nces_id": "4827030",
+"students": 42608,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/795?meeting=775761",
+"page": null,
+"title": "Agenda",
+"date": "2027-01-07",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "ble information regarding one or more students will be disclosed 10.D. Texas Government Code 551.089: discussion of district-wide intruder detection audit report findings 11. ADJOURNMENT Web Viewer << Back to the Public Page for Leander ISD",
+"found": "2026-12-19",
+"page_hash": "385cb0b1a2f0",
+"seq": 6995,
+"group_key": "cfd2ed80f42e193c",
+"text_hash": "385cb0b1a2f0",
+"disposition": "review",
+"reason": "specific term"
 },
 {
 "id": "award-asst_non_s184s260012_091",
@@ -1919,6 +1971,32 @@
 "reason": "new specific term on page first seen at seq 6481"
 },
 {
+"id": "2af5c36b546dcf58",
+"district": "GRAND PRAIRIE ISD",
+"state": "Texas",
+"nces_id": "4821420",
+"students": 26129,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/948?meeting=779686",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"intruder",
+"security"
+],
+"strong": true,
+"snippet": "act negotiations in accordance with the Texas Government Code §§ 551.071, 551.082, 551.0821, 551.087. 2.E. Deliberation Regarding Security Devices or Security Audits (§§ 551.076; .089). The deployment, or specific occasions for implementation, of security personnel or devices; or a security audit. 2.E.1. Intruder Detection Audit 3. RECONVENE IN OPEN SESSION 4. INVOCATION 5. PLEDGE TO THE AMERICAN FLAG AND TEXAS FLAG 6. RECOGNITION OF SPECIA",
+"found": "2026-12-19",
+"page_hash": "971cd5456e17",
+"seq": 7000,
+"group_key": "26dbcac6c4f4b799",
+"text_hash": "971cd5456e17",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "5a486b8f6c064209",
 "district": "PFLUGERVILLE ISD",
 "state": "Texas",
@@ -2125,6 +2203,31 @@
 "seq": 4868,
 "group_key": "d8b311d19577752e",
 "text_hash": "8c37206ab679",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "1ca86a9be960d899",
+"district": "JUDSON ISD",
+"state": "Texas",
+"nces_id": "4824990",
+"students": 23539,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1434?meeting=780180",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"intruder"
+],
+"strong": true,
+"snippet": "ENS TO BE HEARD 3.A. Public Comment 4. SUPERINTENDENT REPORT Attachments: ( 1 ) Superintendent Report 12/10/2026 at 11:29 AM 4.A. Intruder Detection Audit 4.B. Superintendent's Report on Proposed Cost Reductions Attachments: ( 2 ) Judson ISD Financial Planning Data Sh",
+"found": "2026-12-19",
+"page_hash": "ee20ae080e45",
+"seq": 7001,
+"group_key": "7c4467b2da2d8c56",
+"text_hash": "ee20ae080e45",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -12768,6 +12871,60 @@
 "reason": "specific term"
 },
 {
+"id": "grant-dhs-27-gpd-164-00-99",
+"district": "",
+"state": "",
+"nces_id": "",
+"students": 0,
+"source_type": "grant_window",
+"platform": "grants.gov",
+"url": "https://www.grants.gov/search-results-detail/364431",
+"page": null,
+"title": "2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program",
+"date": "12/18/2026",
+"close_date": "02/01/2027",
+"agency": "Department of Homeland Security - FEMA",
+"status": "posted",
+"matched": [
+"school security"
+],
+"strong": true,
+"snippet": " DHS-27-GPD-164-00-99: 2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program (opens 12/18/2026, closes 02/01/2027)",
+"found": "2026-12-19",
+"seq": 7007,
+"group_key": "a8e86a6bf235427d",
+"text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "grant-o-bja-2026-172844",
+"district": "",
+"state": "",
+"nces_id": "",
+"students": 0,
+"source_type": "grant_window",
+"platform": "grants.gov",
+"url": "https://www.grants.gov/search-results-detail/364458",
+"page": null,
+"title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program",
+"date": "12/18/2026",
+"close_date": "02/08/2027",
+"agency": "Bureau of Justice Assistance",
+"status": "posted",
+"matched": [
+"safe schools"
+],
+"strong": true,
+"snippet": " O-BJA-2026-172844: BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program (opens 12/18/2026, closes 02/08/2027)",
+"found": "2026-12-19",
+"seq": 7008,
+"group_key": "25e86f5b8921d892",
+"text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "40bc9ddd01211331",
 "district": "Philadelphia City SD",
 "state": "Pennsylvania",
@@ -12815,6 +12972,31 @@
 "text_hash": "7ee21a6b67b7",
 "disposition": "review",
 "reason": "specific term"
+},
+{
+"id": "1e6e78b56ed4c358",
+"district": "CYPRESS-FAIRBANKS ISD",
+"state": "Texas",
+"nces_id": "4816110",
+"students": 117927,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/668?meeting=778274",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "135R-RFP Commerical Real Estate Broker Services VLK Harvest Exclusive Real Estate Advisory & Listing Agreement 7.D.2. CFISD Time Clock Quote Attachments: ( 1 ) CFISD Time Clock Quote 7.E. The Board will consider approving an Interlocal Agreement between Horsepen Bayou Municipal Utility District and Cypres",
+"found": "2026-12-19",
+"page_hash": "379a2994be6b",
+"seq": 6992,
+"group_key": "21d3338a7b8f0a30",
+"text_hash": "379a2994be6b",
+"disposition": "changed",
+"reason": "page text changed since seq 6766"
 },
 {
 "id": "00dc0e9cfafbe0f1",
@@ -16833,6 +17015,31 @@
 "text_hash": "",
 "disposition": "review",
 "reason": "specific term"
+},
+{
+"id": "baf05f1dca390a48",
+"district": "CUSD 300",
+"state": "Illinois",
+"nces_id": "1708550",
+"students": 20705,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1453?meeting=779579",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "r letter - Accupaving 11/30/2026 at 1:22 PM 2026 12 Time & Materials - Bay Overhead Door Extension Offer Letter - United Door and Lock 11/30/2026 at 1:21 PM 2026 12 Time & Materials - Concrete Extension Offer Letter - JDK 11/30/2026 at 1:21 PM 2026 12 Time & Mater",
+"found": "2026-12-19",
+"page_hash": "720b55410db9",
+"seq": 7004,
+"group_key": "c92895e97621d295",
+"text_hash": "720b55410db9",
+"disposition": "review",
+"reason": "new specific term on page first seen at seq 7003"
 },
 {
 "id": "40de088e3a8d2018",
@@ -35226,6 +35433,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "7b495d6dfc63d467",
+"district": "Irvine Unified",
+"state": "California",
+"nces_id": "684500",
+"students": 38028,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://iusd.org/sites/default/files/documents/082526%20Meeting%20Minutes.pdf",
+"page": 8,
+"title": "Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Award Contracts for RFP No. 26/27-05NS, Culinary Support Services i. Receive Proposal/Award Contract for RFP No. 26/27-04NS, Food Safety and Sanitation Services 15. CONSENT CALENDAR - Education Services a. Field Trips and Excursions b. Participation in Outdoor Educa",
+"found": "2026-12-19",
+"page_hash": "e4aaca74f2a5",
+"seq": 6996,
+"group_key": "44e495b4cf489be6",
+"text_hash": "e4aaca74f2a5",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "31381b5bc1700714",
 "district": "Salem-Keizer SD 24J",
 "state": "Oregon",
@@ -36730,6 +36962,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "eb89f8f8358bec62",
+"district": "KELLER ISD",
+"state": "Texas",
+"nces_id": "4825260",
+"students": 32042,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2320?meeting=764190",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "intment, Employment, Evaluation, Reassignment, Duties, Discipline, Dismissal, Complaint), Section 551.076 (Deliberation Regarding Security Devices - Deployment, Implementation of Security Personnel or Devices), Section 551.082 (School Children: School District Employees; Disciplinary Matter or Complaint), and Sectio",
+"found": "2026-12-19",
+"page_hash": "188932dda151",
+"seq": 6997,
+"group_key": "06b2f93a6ef8e70c",
+"text_hash": "188932dda151",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "05e0c4e0e379ed4b",
 "district": "LEON",
 "state": "Florida",
@@ -37012,6 +37269,31 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "ce5f17ae60db3fc7",
+"district": "St. Vrain Valley School District No. Re1J",
+"state": "Colorado",
+"nces_id": "805370",
+"students": 31607,
+"source_type": "bond",
+"platform": "site",
+"url": "https://www.svvsd.org/2024-bond/elementary29/",
+"page": null,
+"title": "Colliers Hill Elementary in Erie",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "e available. Before-care hours: 7:00-8:35 a.m. After-care hours 3:10-6:00 p.m. How will student drop-off, pick-up, and pedestrian safety be managed? Our campus has been designed with safety and traffic flow in mind. The on-campus drive line and parking lot will accommodate more than 200 vehicles, with a right-turn-only parking lot entrance to help reduce congestion. Dedicated walking and biking pathways, including an eight-foot-wide main pathway, will support safe arrival and dismissal. We continue to work with the Town of Erie on additional pedestrian safety measures. Preschool When and how do I apply for preschool? Preschool applications for the 2027–2028 school year will open on Dece",
+"found": "2026-12-19",
+"page_hash": "804f4b22e17f",
+"seq": 6998,
+"group_key": "9559ccc0af8c5ff1",
+"text_hash": "804f4b22e17f",
+"disposition": "low",
+"reason": "page text changed since seq 412"
+},
+{
 "id": "385557f891919a03",
 "district": "Gilbert Unified District (4239)",
 "state": "Arizona",
@@ -37233,6 +37515,31 @@
 "seq": 6798,
 "group_key": "59c9d39ee5b505fa",
 "text_hash": "230004bc43bf",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "0d39ffaaa2acdd8e",
+"district": "PHARR-SAN JUAN-ALAMO ISD",
+"state": "Texas",
+"nces_id": "4834860",
+"students": 29613,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2163?meeting=783127",
+"page": null,
+"title": "Agenda",
+"date": "2027-01-04",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": ".6. Approve the Interlocal Agreement between Pharr-San Juan-Alamo ISD, the University of Texas-Rio Grande Valley for the Regional Security Operations Center (RSOC) Services/no cost VI. END OF CONSENT AGENDA ITEMS VII. Finance VII.A. Public Hearing on the Financial Int",
+"found": "2026-12-19",
+"page_hash": "3173a8a00f10",
+"seq": 6999,
+"group_key": "b7f546be4cd4cac5",
+"text_hash": "3173a8a00f10",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -41551,6 +41858,32 @@
 "text_hash": "20deedff4c4d",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "42723d5536ebbff8",
+"district": "CUSD 300",
+"state": "Illinois",
+"nces_id": "1708550",
+"students": 20705,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1453?meeting=779579",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "public body, including meetings held for the purpose of discussing whether a particular parcel should be acquired 2(c)(5); and 5. Security procedures, school building safety and security, and the use of personnel to respond to an actual, a threatened or a reasonably potential danger to the safety of employees, students, staff, the public or public property 2(c)(8). 2.2. Motion to suspend closed session 3. Reconvene in Open",
+"found": "2026-12-19",
+"page_hash": "720b55410db9",
+"seq": 7003,
+"group_key": "c92895e97621d295",
+"text_hash": "720b55410db9",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "10b99fd3d7add3b2",
@@ -100889,6 +101222,31 @@
 "seq": 5283,
 "group_key": "8fb4a3080bff950b",
 "text_hash": "efe97ea20384",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "acd3dbc791d75265",
+"district": "Armada Area Schools",
+"state": "Michigan",
+"nces_id": "2603240",
+"students": 1716,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://armada-cdn.fxbrt.com/downloads/central_office/261117_reg_minutes.pdf",
+"page": 2,
+"title": "November 17, 2026 - Regular Meeting",
+"date": "2026-11-17",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "PASSED: 7 – 0 26-105 President S. Wylin adjourned the meeting at 7:32 P.M. SUPERINTENDENT’S REPORT AND CURRICULUM UPDATE: • Cyber Safety Presentations took place on October 27th-28th for all 7th-9th graders. • NHS (34 students) & NJHS (28 students) inductions were o",
+"found": "2026-12-19",
+"page_hash": "9981f483f94a",
+"seq": 7006,
+"group_key": "0e2e2fab9cf16418",
+"text_hash": "9981f483f94a",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },

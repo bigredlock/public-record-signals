@@ -1,19 +1,19 @@
 {
-"generated": "2026-12-18T10:35:31+00:00",
-"count": 3405,
+"generated": "2026-12-19T10:14:26+00:00",
+"count": 3406,
 "by_code": {
-"forbidden": 1648,
+"forbidden": 1650,
 "bot_wall": 224,
 "no_reader_civicclerk": 2,
-"robots": 441,
+"robots": 440,
 "site_blocked": 253,
 "no_portal_found": 663,
 "no_reader_diligent": 45,
+"timeout": 5,
 "no_reader_eboard": 108,
 "not_found": 12,
 "no_reader_granicus": 1,
 "js_required": 2,
-"timeout": 5,
 "server_error": 1
 },
 "districts": [
@@ -310,12 +310,12 @@
 "district": "Milwaukee School District",
 "state": "Wisconsin",
 "students": 65599,
-"code": "robots",
-"note": "robots.txt disallows https://www.milwaukeepublicschools.org/fs/pages/872",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.milwaukeepublicschools.org/about/board",
 "platform": "site",
 "url": "https://www.milwaukeepublicschools.org/about/board",
-"attempts": 1,
-"last": "2026-11-19"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "5103840",
@@ -690,6 +690,18 @@
 "last": "2026-12-15"
 },
 {
+"nces_id": "4834320",
+"district": "PASADENA ISD",
+"state": "Texas",
+"students": 46491,
+"code": "timeout",
+"note": "HTTPSConnectionPool(host='www1.pasadenaisd.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www1.pasadenaisd.org', port=443): Failed to resolve '",
+"platform": "site",
+"url": "https://www1.pasadenaisd.org/",
+"attempts": 1,
+"last": "2026-12-19"
+},
+{
 "nces_id": "1201260",
 "district": "MARION",
 "state": "Florida",
@@ -826,12 +838,12 @@
 "district": "Cherokee County",
 "state": "Georgia",
 "students": 42031,
-"code": "robots",
-"note": "robots.txt disallows https://www.cherokeek12.net/fs/pages/7152",
+"code": "forbidden",
+"note": "HTTP 403 at https://www.cherokeek12.net/board-of-education",
 "platform": "site",
 "url": "https://www.cherokeek12.net/board-of-education",
-"attempts": 1,
-"last": "2026-11-19"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3600123",
@@ -1665,8 +1677,8 @@
 "note": "district site: HTTP 403 at https://www.rcboe.org/about-us12/board-of-education/board",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=4137&amp;revid=plusN9z4sxop9qO5pBQQe7kNg==&amp;ptid=amIgTZiB9plushNjl6WXhfiOQ==&amp;secid=p6v70fD4K8ukRv6vtplusTtSg==&amp;PG=6&amp;IRP=0",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "5308700",
@@ -1677,8 +1689,8 @@
 "note": "HTTP 403 at https://www.tacomaschools.org/about/school-board",
 "platform": "site",
 "url": "https://www.tacomaschools.org/about/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "4503390",
@@ -1804,8 +1816,8 @@
 "note": "HTTP 403 at https://www.cpsb.org/our-district/board/boardmeetingagendas",
 "platform": "site",
 "url": "https://www.cpsb.org/our-district/board/boardmeetingagendas",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3703450",
@@ -1816,8 +1828,8 @@
 "note": "HTTP 403 at https://www.onslow.k12.nc.us/our-district/board-of-education/board-of-education",
 "platform": "site",
 "url": "https://www.onslow.k12.nc.us/our-district/board-of-education/board-of-education",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "1302610",
@@ -1864,8 +1876,8 @@
 "note": "HTTP 403 at https://www.npsk12.com/our-division/school-board",
 "platform": "site",
 "url": "https://www.npsk12.com/our-division/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "2011640",
@@ -1972,8 +1984,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/sc/ddtw/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/sc/ddtw/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "5102640",
@@ -2056,8 +2068,8 @@
 "note": "HTTP 403 at https://www.pfisd.net/about-us/pfisd-board-of-trustees",
 "platform": "site",
 "url": "https://www.pfisd.net/about-us/pfisd-board-of-trustees",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "623610",
@@ -2212,8 +2224,8 @@
 "note": "HTTP 403 at https://www.ascensionschools.org",
 "platform": "site",
 "url": "https://www.ascensionschools.org",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "1200810",
@@ -2339,8 +2351,8 @@
 "note": "HTTP 403 at https://www.puyallupsd.org/about-us/departments/capital-projects/community-participation/ferrucci-and-glacier-view-boundary-review-scut/brcfeedback",
 "platform": "site",
 "url": "https://www.puyallupsd.org/about-us/departments/capital-projects/community-participation/ferrucci-and-glacier-view-boundary-review-scut/brcfeedback",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "804410",
@@ -2363,8 +2375,8 @@
 "note": "HTTP 403 at https://www.tomballisd.net/about-tisd/leadership/board-of-trustees",
 "platform": "site",
 "url": "https://www.tomballisd.net/about-tisd/leadership/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "616920",
@@ -2646,8 +2658,8 @@
 "note": "district site: HTTP 403 at https://www.bcsdk12.net/",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/AboutUs/AboutUs.aspx?S=4013&amp;TID=1",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3904490",
@@ -2754,8 +2766,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/edmonds/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/edmonds/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "100390",
@@ -2874,8 +2886,8 @@
 "note": "HTTP 403 at https://www.bsd405.org/about-us/school-board/public-comments",
 "platform": "site",
 "url": "https://www.bsd405.org/about-us/school-board/public-comments",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "4400900",
@@ -2886,8 +2898,8 @@
 "note": "HTTP 403 at https://www.providenceschools.org/about-us/school-board",
 "platform": "site",
 "url": "https://www.providenceschools.org/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3702010",
@@ -2970,8 +2982,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4067 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4067",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "2926850",
@@ -3162,8 +3174,8 @@
 "note": "HTTP 403 at https://www.tangischools.org/district/news/details/~board/district-announcements/post/school-board-meetings",
 "platform": "site",
 "url": "https://www.tangischools.org/district/news/details/~board/district-announcements/post/school-board-meetings",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "4900870",
@@ -3186,8 +3198,8 @@
 "note": "HTTP 403 at https://www.psd1.org/about/school-board",
 "platform": "site",
 "url": "https://www.psd1.org/about/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "634880",
@@ -3378,8 +3390,8 @@
 "note": "HTTP 403 at https://www.auburn.wednet.edu/our-district/school-board",
 "platform": "site",
 "url": "https://www.auburn.wednet.edu/our-district/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "641190",
@@ -3546,8 +3558,8 @@
 "note": "HTTP 403 at https://www.opsb.net/about-us/school-board",
 "platform": "site",
 "url": "https://www.opsb.net/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "2802190",
@@ -3978,8 +3990,8 @@
 "note": "HTTP 403 at https://www.pccsk12.com/about/board",
 "platform": "site",
 "url": "https://www.pccsk12.com/about/board",
-"attempts": 1,
-"last": "2026-12-05"
+"attempts": 2,
+"last": "2026-12-19"
 },
 {
 "nces_id": "1727710",
@@ -28858,8 +28870,8 @@
 "note": "HTTP 403 at https://www.lvschools.us/district/board-of-ed",
 "platform": "site",
 "url": "https://www.lvschools.us/district/board-of-ed",
-"attempts": 2,
-"last": "2026-12-05"
+"attempts": 3,
+"last": "2026-12-19"
 },
 {
 "nces_id": "1705910",
@@ -30014,11 +30026,11 @@
 "state": "New York",
 "students": 1906,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x7f74a4241250>, ",
+"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x7fe39c04e450>, ",
 "platform": "site",
 "url": "http://www.malverne.k12.ny.us/",
-"attempts": 5,
-"last": "2026-12-18"
+"attempts": 6,
+"last": "2026-12-19"
 },
 {
 "nces_id": "102640",
@@ -30134,11 +30146,11 @@
 "state": "California",
 "students": 1894,
 "code": "forbidden",
-"note": "district site: HTTP 403 at https://www.robla.k12.ca.us/apps/events/2026/11/12/35820881/?REC_ID=35820881&id=0",
+"note": "district site: HTTP 403 at https://www.robla.k12.ca.us/apps/events/2026/12/17/35820892/?REC_ID=35820892&id=0",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/index.aspx?S=36030208",
-"attempts": 2,
-"last": "2026-12-05"
+"attempts": 3,
+"last": "2026-12-19"
 },
 {
 "nces_id": "691020",
@@ -32155,8 +32167,8 @@
 "note": "district site: bot protection page at https://www.pittsgrove.net/board_of_education/b_o_e_agenda",
 "platform": "eboard",
 "url": "http://simbli.eboardsolutions.com/Meetings/MeetingListing.aspx?S=60861",
-"attempts": 2,
-"last": "2026-12-05"
+"attempts": 3,
+"last": "2026-12-19"
 },
 {
 "nces_id": "620730",
@@ -32452,11 +32464,11 @@
 "state": "Kentucky",
 "students": 1675,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.green.kyschools.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.green.kyschools.us', port=80) at 0x7f746bf257c0>, ",
+"note": "HTTPConnectionPool(host='www.green.kyschools.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.green.kyschools.us', port=80) at 0x7fe39b6e0c20>, ",
 "platform": "site",
 "url": "http://www.green.kyschools.us/",
-"attempts": 4,
-"last": "2026-12-18"
+"attempts": 5,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3904769",
@@ -32479,8 +32491,8 @@
 "note": "HTTPSConnectionPool(host='www.lawcosd.org', port=443): Max retries exceeded with url: /77401_2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail",
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2",
-"attempts": 13,
-"last": "2026-12-18"
+"attempts": 14,
+"last": "2026-12-19"
 },
 {
 "nces_id": "5510950",
@@ -33787,8 +33799,8 @@
 "note": "522 Server Error: <none> for url: https://www.linkmoaa.com/",
 "platform": "site",
 "url": "https://pleasantvilleschools.com/",
-"attempts": 3,
-"last": "2026-12-18"
+"attempts": 4,
+"last": "2026-12-19"
 },
 {
 "nces_id": "3610050",
@@ -34171,8 +34183,8 @@
 "note": "district site: bot protection page at https://www.vscsd.org/school-board",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031132",
-"attempts": 2,
-"last": "2026-12-05"
+"attempts": 3,
+"last": "2026-12-19"
 },
 {
 "nces_id": "4215990",
@@ -35440,11 +35452,11 @@
 "state": "New York",
 "students": 1437,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7f749030fc50>, 'C",
+"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7fe399328890>, 'C",
 "platform": "site",
 "url": "http://www.ryeneck.k12.ny.us/",
-"attempts": 10,
-"last": "2026-12-18"
+"attempts": 11,
+"last": "2026-12-19"
 },
 {
 "nces_id": "1704050",
@@ -40667,12 +40679,12 @@
 "district": "Piute District",
 "state": "Utah",
 "students": 453,
-"code": "timeout",
-"note": "HTTPSConnectionPool(host='www.piutek12.org', port=443): Max retries exceeded with url: /board-of-education.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.piutek12.org', port=443) at 0x",
+"code": "robots",
+"note": "robots.txt disallows https://www.piutek12.org/images/Positions_Tracker_-_Google_Sheets.pdf",
 "platform": "site",
 "url": "https://www.piutek12.org/board-of-education.html",
-"attempts": 2,
-"last": "2026-12-18"
+"attempts": 3,
+"last": "2026-12-19"
 },
 {
 "nces_id": "4899136",
