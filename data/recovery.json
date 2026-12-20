@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-19T10:14:26+00:00",
-"count": 3406,
+"generated": "2026-12-20T10:30:15+00:00",
+"count": 3404,
 "by_code": {
 "forbidden": 1650,
-"bot_wall": 224,
+"bot_wall": 222,
 "no_reader_civicclerk": 2,
 "robots": 440,
 "site_blocked": 253,
@@ -38,8 +38,8 @@
 "note": "HTTP 403 at https://www.browardschools.com/directory/school-board-leadership-staff-directory",
 "platform": "site",
 "url": "https://www.browardschools.com/directory/school-board-leadership-staff-directory",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1201440",
@@ -230,8 +230,8 @@
 "note": "district site: robots.txt disallows https://files.smartsites.parentsquare.com/5825/board_meeting_schedule_2027.pdf",
 "platform": "diligent",
 "url": "https://osceola-schools.community.diligentoneplatform.com/home/policies/policydoc/3ad18ae6-f4fe-48d3-858d-44c11e78274c",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3500060",
@@ -698,8 +698,8 @@
 "note": "HTTPSConnectionPool(host='www1.pasadenaisd.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www1.pasadenaisd.org', port=443): Failed to resolve '",
 "platform": "site",
 "url": "https://www1.pasadenaisd.org/",
-"attempts": 1,
-"last": "2026-12-19"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1201260",
@@ -961,7 +961,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031062\\",
 "attempts": 0,
-"last": "2026-11-19",
+"last": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
@@ -1340,7 +1340,7 @@
 "platform": "diligent",
 "url": "https://caddoschools-org.community.diligentoneplatform.com/Portal/\\",
 "attempts": 0,
-"last": "2026-11-19",
+"last": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
@@ -1479,7 +1479,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=4089",
 "attempts": 0,
-"last": "2026-11-19",
+"last": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
@@ -4280,8 +4280,8 @@
 "note": "HTTP 403 at https://www.aasd.k12.wi.us/district/leadership/board-of-education/board-calendar",
 "platform": "site",
 "url": "https://www.aasd.k12.wi.us/district/leadership/board-of-education/board-calendar",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4030600",
@@ -5519,8 +5519,8 @@
 "note": "HTTP 403 at https://www.vesd.net/board-of-trustees",
 "platform": "site",
 "url": "https://www.vesd.net/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2634260",
@@ -5550,8 +5550,8 @@
 "note": "HTTP 403 at https://www.kalamazoopublicschools.com/board",
 "platform": "site",
 "url": "https://www.kalamazoopublicschools.com/board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "608370",
@@ -5617,8 +5617,8 @@
 "note": "HTTP 403 at https://www.cravenk12.org/about/board-of-education",
 "platform": "site",
 "url": "https://www.cravenk12.org/about/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4500900",
@@ -5672,8 +5672,8 @@
 "note": "HTTP 403 at https://www.wcasd.net/school-board",
 "platform": "site",
 "url": "https://www.wcasd.net/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2104530",
@@ -5696,8 +5696,8 @@
 "note": "HTTP 403 at https://www.isd194.org/district/school-board",
 "platform": "site",
 "url": "https://www.isd194.org/district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1305700",
@@ -5727,8 +5727,8 @@
 "note": "HTTP 403 at https://www.hsd2.org/our-district/leadership/board-of-education",
 "platform": "site",
 "url": "https://www.hsd2.org/our-district/leadership/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2923550",
@@ -5739,8 +5739,8 @@
 "note": "HTTP 403 at https://www.parkhill.k12.mo.us/about/board-meetings",
 "platform": "site",
 "url": "https://www.parkhill.k12.mo.us/about/board-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2722950",
@@ -5775,8 +5775,8 @@
 "note": "HTTP 403 at https://www.k12northstar.org/school-board",
 "platform": "site",
 "url": "https://www.k12northstar.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "630210",
@@ -5787,8 +5787,8 @@
 "note": "HTTP 403 at https://www.puhsd.org/board-of-education",
 "platform": "site",
 "url": "https://www.puhsd.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3600096",
@@ -5811,8 +5811,8 @@
 "note": "HTTP 403 at https://www.lps53.org/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.lps53.org/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2635160",
@@ -5823,8 +5823,8 @@
 "note": "HTTP 403 at https://www.wlcsd.org/about-us/board-of-education",
 "platform": "site",
 "url": "https://www.wlcsd.org/about-us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4703480",
@@ -5895,8 +5895,8 @@
 "note": "HTTP 403 at https://www.tempeunion.org/about-tuhsd/governing-board/governing-board-meetings",
 "platform": "site",
 "url": "https://www.tempeunion.org/about-tuhsd/governing-board/governing-board-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4503630",
@@ -5967,8 +5967,8 @@
 "note": "HTTP 403 at https://www.paramountusd.com/board/board-of-education",
 "platform": "site",
 "url": "https://www.paramountusd.com/board/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2508610",
@@ -5979,8 +5979,8 @@
 "note": "HTTP 403 at https://www.newton.k12.ma.us/",
 "platform": "site",
 "url": "https://www.newton.k12.ma.us/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "636972",
@@ -6015,8 +6015,8 @@
 "note": "HTTP 403 at https://www.ecisd.net/board",
 "platform": "site",
 "url": "https://www.ecisd.net/board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "903090",
@@ -6058,8 +6058,8 @@
 "note": "HTTP 403 at https://www.fargo.k12.nd.us/school-board/overview",
 "platform": "site",
 "url": "https://www.fargo.k12.nd.us/school-board/overview",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4112240",
@@ -6070,8 +6070,8 @@
 "note": "HTTP 403 at https://www.ttsdschools.org/about-us/school-board",
 "platform": "site",
 "url": "https://www.ttsdschools.org/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1812720",
@@ -6118,8 +6118,8 @@
 "note": "HTTP 403 at https://www.bellinghamschools.org/school-board",
 "platform": "site",
 "url": "https://www.bellinghamschools.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2711670",
@@ -6130,8 +6130,8 @@
 "note": "HTTP 403 at https://www.minnetonkaschools.org/district/leadership/board",
 "platform": "site",
 "url": "https://www.minnetonkaschools.org/district/leadership/board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1730420",
@@ -6142,8 +6142,8 @@
 "note": "HTTP 403 at https://www.ccsd15.net/our-district/boe",
 "platform": "site",
 "url": "https://www.ccsd15.net/our-district/boe",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "400680",
@@ -6166,8 +6166,8 @@
 "note": "HTTP 403 at https://www.rcstn.net/board-of-education/board-members",
 "platform": "site",
 "url": "https://www.rcstn.net/board-of-education/board-members",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "614730",
@@ -6202,8 +6202,8 @@
 "note": "HTTP 403 at https://www.yumaunion.org/district1/district/governing-board/board-meeting-recaps",
 "platform": "site",
 "url": "https://www.yumaunion.org/district1/district/governing-board/board-meeting-recaps",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3600079",
@@ -6226,8 +6226,8 @@
 "note": "HTTP 403 at https://www.wisd.org/board-of-trustees",
 "platform": "site",
 "url": "https://www.wisd.org/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5400930",
@@ -6262,8 +6262,8 @@
 "note": "HTTP 403 at https://www.kcsdschools.net/leadership/board-of-trustees",
 "platform": "site",
 "url": "https://www.kcsdschools.net/leadership/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2103720",
@@ -6274,8 +6274,8 @@
 "note": "HTTP 403 at https://www.madison.kyschools.us/departments/board-of-education/overview",
 "platform": "site",
 "url": "https://www.madison.kyschools.us/departments/board-of-education/overview",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "624600",
@@ -6310,8 +6310,8 @@
 "note": "HTTP 403 at https://www.fallriverschools.org/",
 "platform": "site",
 "url": "https://www.fallriverschools.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "624660",
@@ -6382,8 +6382,8 @@
 "note": "HTTP 403 at https://www.rjuhsd.us/school-board",
 "platform": "site",
 "url": "https://www.rjuhsd.us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1300630",
@@ -6425,8 +6425,8 @@
 "note": "HTTP 403 at https://www.ercsd.org/board-of-education-26",
 "platform": "site",
 "url": "https://www.ercsd.org/board-of-education-26",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3403000",
@@ -6449,8 +6449,8 @@
 "note": "HTTP 403 at https://www.mylusd.org/governance/board-of-education",
 "platform": "site",
 "url": "https://www.mylusd.org/governance/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3904513",
@@ -6497,8 +6497,8 @@
 "note": "HTTP 403 at https://www.rdale.org/discover/school-board-policies",
 "platform": "site",
 "url": "https://www.rdale.org/discover/school-board-policies",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3500990",
@@ -6662,8 +6662,8 @@
 "note": "HTTP 403 at https://www.mead354.org/about-us/board-of-directors/board-meeting-agendas-minutes-and-briefs",
 "platform": "site",
 "url": "https://www.mead354.org/about-us/board-of-directors/board-meeting-agendas-minutes-and-briefs",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1930480",
@@ -6789,8 +6789,8 @@
 "note": "HTTP 403 at https://www.sjsd.k12.mo.us/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.sjsd.k12.mo.us/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4206960",
@@ -6825,8 +6825,8 @@
 "note": "HTTP 403 at https://www.district70.org/district-information/directory-of-staff",
 "platform": "site",
 "url": "https://www.district70.org/district-information/directory-of-staff",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4828290",
@@ -6885,8 +6885,8 @@
 "note": "HTTP 403 at https://www.hcboe.net/school-board",
 "platform": "site",
 "url": "https://www.hcboe.net/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2912300",
@@ -6933,8 +6933,8 @@
 "note": "HTTP 403 at https://bcvs.bradleyschools.org/",
 "platform": "site",
 "url": "https://bcvs.bradleyschools.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3413140",
@@ -7005,8 +7005,8 @@
 "note": "HTTP 403 at https://www.lkstevens.wednet.edu/our-district/board-of-directors/board-meeting-calendar",
 "platform": "site",
 "url": "https://www.lkstevens.wednet.edu/our-district/board-of-directors/board-meeting-calendar",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "400450",
@@ -7029,8 +7029,8 @@
 "note": "HTTP 403 at https://www.ocsdsc.org/school-board/members",
 "platform": "site",
 "url": "https://www.ocsdsc.org/school-board/members",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4814430",
@@ -7041,8 +7041,8 @@
 "note": "HTTP 403 at https://www.clintweb.net/board-of-trustees",
 "platform": "site",
 "url": "https://www.clintweb.net/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "626910",
@@ -7077,8 +7077,8 @@
 "note": "HTTP 403 at https://www.tempeschools.org/",
 "platform": "site",
 "url": "https://www.tempeschools.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "902670",
@@ -7089,8 +7089,8 @@
 "note": "HTTP 403 at https://www.csdnb.org/board-of-education",
 "platform": "site",
 "url": "https://www.csdnb.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2920670",
@@ -7113,8 +7113,8 @@
 "note": "district site: robots.txt disallows https://files.smartsites.parentsquare.com/7487/2026_school_board_calendar.pdf",
 "platform": "diligent",
 "url": "https://sumter.community.diligentoneplatform.com/Portal/Default.aspx",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3405610",
@@ -7180,8 +7180,8 @@
 "note": "HTTP 403 at https://www.manorisd.net/about-us/board-of-trustees",
 "platform": "site",
 "url": "https://www.manorisd.net/about-us/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1300232",
@@ -7386,8 +7386,8 @@
 "note": "HTTP 403 at https://www.owassops.org/board-of-education",
 "platform": "site",
 "url": "https://www.owassops.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1300780",
@@ -7597,8 +7597,8 @@
 "note": "HTTP 403 at https://www.mccsd.net/board-of-education",
 "platform": "site",
 "url": "https://www.mccsd.net/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3103810",
@@ -7870,8 +7870,8 @@
 "note": "HTTP 403 at https://www.alamedaunified.org/board/board-of-education",
 "platform": "site",
 "url": "https://www.alamedaunified.org/board/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2714220",
@@ -7906,8 +7906,8 @@
 "note": "HTTP 403 at https://www.sheboygan.k12.wi.us/about/board-of-education",
 "platform": "site",
 "url": "https://www.sheboygan.k12.wi.us/about/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2708190",
@@ -8021,8 +8021,8 @@
 "note": "HTTP 403 at https://www.whps.org/boe/agendas-and-minutes",
 "platform": "site",
 "url": "https://www.whps.org/boe/agendas-and-minutes",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2504980",
@@ -8069,8 +8069,8 @@
 "note": "HTTP 403 at https://www.oshkosh.k12.wi.us/board/board-meeting-information",
 "platform": "site",
 "url": "https://www.oshkosh.k12.wi.us/board/board-meeting-information",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3600097",
@@ -8261,8 +8261,8 @@
 "note": "HTTP 403 at https://www.wlwv.k12.or.us/departments/operations/district-safety-committee/meeting-minutesagendas-2025-2026-school-year",
 "platform": "site",
 "url": "https://www.wlwv.k12.or.us/departments/operations/district-safety-committee/meeting-minutesagendas-2025-2026-school-year",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "616050",
@@ -8388,8 +8388,8 @@
 "note": "HTTP 403 at https://www.plsas.org/about-us/school-board",
 "platform": "site",
 "url": "https://www.plsas.org/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4901110",
@@ -8541,8 +8541,8 @@
 "note": "HTTP 403 at https://www.losal.org/board-of-education",
 "platform": "site",
 "url": "https://www.losal.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "101380",
@@ -9140,8 +9140,8 @@
 "note": "HTTP 403 at https://www.deercreekschools.org/about-us/board-of-education",
 "platform": "site",
 "url": "https://www.deercreekschools.org/about-us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "404290",
@@ -9574,8 +9574,8 @@
 "note": "HTTP 403 at https://www.gfschools.org/school-boards",
 "platform": "site",
 "url": "https://www.gfschools.org/school-boards",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4219500",
@@ -9886,8 +9886,8 @@
 "note": "HTTP 403 at https://www.eanesisd.net/board/meetings",
 "platform": "site",
 "url": "https://www.eanesisd.net/board/meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2918690",
@@ -9989,8 +9989,8 @@
 "note": "HTTP 403 at https://www.district100.com/boardofeducation",
 "platform": "site",
 "url": "https://www.district100.com/boardofeducation",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2104800",
@@ -10543,8 +10543,8 @@
 "note": "HTTP 403 at https://www.hopkinsschools.org/about/school-board",
 "platform": "site",
 "url": "https://www.hopkinsschools.org/about/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3628560",
@@ -10567,8 +10567,8 @@
 "note": "HTTP 403 at https://www.woboe.org/board-of-education/meet-the-board/message-from-the-board",
 "platform": "site",
 "url": "https://www.woboe.org/board-of-education/meet-the-board/message-from-the-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5400720",
@@ -10591,8 +10591,8 @@
 "note": "HTTP 403 at https://www.mapleton.us/about-us/board-of-education",
 "platform": "site",
 "url": "https://www.mapleton.us/about-us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "103450",
@@ -10795,8 +10795,8 @@
 "note": "HTTP 403 at https://www.nfschools.net/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.nfschools.net/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5514490",
@@ -10879,8 +10879,8 @@
 "note": "HTTP 403 at https://www.c-isd.com/school-board",
 "platform": "site",
 "url": "https://www.c-isd.com/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4501560",
@@ -11030,8 +11030,8 @@
 "note": "HTTP 403 at https://www.nixapublicschools.net/our-district/school-board",
 "platform": "site",
 "url": "https://www.nixapublicschools.net/our-district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2635310",
@@ -11222,8 +11222,8 @@
 "note": "HTTP 403 at https://www.ovsd.org/boardoftrustees",
 "platform": "site",
 "url": "https://www.ovsd.org/boardoftrustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1000170",
@@ -11546,8 +11546,8 @@
 "note": "HTTP 403 at https://www.methuen.k12.ma.us/~board/updates-from-the-office-of-the-superintendent/post/methuen-minutes",
 "platform": "site",
 "url": "https://www.methuen.k12.ma.us/~board/updates-from-the-office-of-the-superintendent/post/methuen-minutes",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2711820",
@@ -11558,8 +11558,8 @@
 "note": "HTTP 403 at https://www.farmington.k12.mn.us/welcome/school-board",
 "platform": "site",
 "url": "https://www.farmington.k12.mn.us/welcome/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5504680",
@@ -11594,8 +11594,8 @@
 "note": "HTTP 403 at https://www.gpschools.org/about-gppss/school-board",
 "platform": "site",
 "url": "https://www.gpschools.org/about-gppss/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3414640",
@@ -11762,8 +11762,8 @@
 "note": "HTTP 403 at https://www.hpisd.org/board/board-of-trustees",
 "platform": "site",
 "url": "https://www.hpisd.org/board/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5309100",
@@ -11882,8 +11882,8 @@
 "note": "HTTP 403 at https://www.eagleschools.net/about-us/board-of-education",
 "platform": "site",
 "url": "https://www.eagleschools.net/about-us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1742210",
@@ -12026,8 +12026,8 @@
 "note": "HTTP 403 at https://www.psdr3.org/about/board-of-education",
 "platform": "site",
 "url": "https://www.psdr3.org/about/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "904230",
@@ -12645,8 +12645,8 @@
 "note": "HTTP 403 at https://www.smyrna.k12.de.us/board-of-education",
 "platform": "site",
 "url": "https://www.smyrna.k12.de.us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5305130",
@@ -12765,8 +12765,8 @@
 "note": "HTTP 403 at https://www.cnpschools.org/cnp-district/school-board",
 "platform": "site",
 "url": "https://www.cnpschools.org/cnp-district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3410470",
@@ -13305,8 +13305,8 @@
 "note": "HTTP 403 at https://www.cheneysd.org/our-district/board-of-directors/school-board-meeting-schedule",
 "platform": "site",
 "url": "https://www.cheneysd.org/our-district/board-of-directors/school-board-meeting-schedule",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3600094",
@@ -13425,8 +13425,8 @@
 "note": "HTTP 403 at https://www.pittsfordschools.org/board-of-education",
 "platform": "site",
 "url": "https://www.pittsfordschools.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2200180",
@@ -13689,8 +13689,8 @@
 "note": "HTTP 403 at https://www.lancasterschools.org/district/board-of-education",
 "platform": "site",
 "url": "https://www.lancasterschools.org/district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "400432",
@@ -13761,8 +13761,8 @@
 "note": "HTTP 403 at https://www.piedmontschools.org/district/board-of-education",
 "platform": "site",
 "url": "https://www.piedmontschools.org/district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "100120",
@@ -13833,8 +13833,8 @@
 "note": "HTTP 403 at https://www.wbsd-schools.org/school-board",
 "platform": "site",
 "url": "https://www.wbsd-schools.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3614340",
@@ -14073,8 +14073,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/co/adams14/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/co/adams14/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4202400",
@@ -14517,8 +14517,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/chuh/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/chuh/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4703000",
@@ -14608,8 +14608,8 @@
 "note": "HTTP 403 at https://www.denisonisd.net/board-of-trustees",
 "platform": "site",
 "url": "https://www.denisonisd.net/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2502670",
@@ -14704,8 +14704,8 @@
 "note": "HTTP 403 at https://www.pennsauken.net/board-of-education",
 "platform": "site",
 "url": "https://www.pennsauken.net/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4503810",
@@ -14884,8 +14884,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/orchard/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/orchard/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "402430",
@@ -15179,8 +15179,8 @@
 "note": "HTTP 403 at https://www.fortosage.net/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.fortosage.net/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3625950",
@@ -15359,8 +15359,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/nusd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/nusd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5504830",
@@ -15659,8 +15659,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/solo/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/solo/board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5102100",
@@ -15930,8 +15930,8 @@
 "note": "HTTP 403 at https://www.district205.net/board-of-ed",
 "platform": "site",
 "url": "https://www.district205.net/board-of-ed",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3409720",
@@ -16297,8 +16297,8 @@
 "note": "HTTP 403 at https://www.mpsdk12.net/about-us/administration/mpsd-board-of-trustees",
 "platform": "site",
 "url": "https://www.mpsdk12.net/about-us/administration/mpsd-board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3103990",
@@ -16597,8 +16597,8 @@
 "note": "HTTP 403 at https://www.nmcusd.org/board/board-meetings",
 "platform": "site",
 "url": "https://www.nmcusd.org/board/board-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1716920",
@@ -16621,8 +16621,8 @@
 "note": "HTTP 403 at https://www.herricks.org/board-of-education/board-members",
 "platform": "site",
 "url": "https://www.herricks.org/board-of-education/board-members",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3910029",
@@ -16897,8 +16897,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/pa/ctsd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/pa/ctsd/board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3105340",
@@ -17005,8 +17005,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/egcsd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/egcsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "606270",
@@ -17053,8 +17053,8 @@
 "note": "HTTP 403 at https://www.moonarea.net/school-board",
 "platform": "site",
 "url": "https://www.moonarea.net/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3608880",
@@ -17444,8 +17444,8 @@
 "note": "HTTP 403 at https://www.summit.k12.nj.us/board-of-education",
 "platform": "site",
 "url": "https://www.summit.k12.nj.us/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2721390",
@@ -17492,8 +17492,8 @@
 "note": "HTTP 403 at https://www.sufferncentral.org/board-of-education",
 "platform": "site",
 "url": "https://www.sufferncentral.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1601590",
@@ -17528,8 +17528,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/misd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/misd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4219290",
@@ -17588,8 +17588,8 @@
 "note": "HTTP 403 at https://www.fifeschools.com/district/school-board",
 "platform": "site",
 "url": "https://www.fifeschools.com/district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1304050",
@@ -17780,8 +17780,8 @@
 "note": "HTTP 403 at https://www.ttusd.org/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.ttusd.org/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3018540",
@@ -18272,8 +18272,8 @@
 "note": "HTTP 403 at https://www.princetonk12.org/board",
 "platform": "site",
 "url": "https://www.princetonk12.org/board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1300660",
@@ -18416,8 +18416,8 @@
 "note": "HTTP 403 at https://www.hoodriver.k12.or.us/our-district/school-board",
 "platform": "site",
 "url": "https://www.hoodriver.k12.or.us/our-district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1600270",
@@ -18632,8 +18632,8 @@
 "note": "HTTP 403 at https://www.nssd112.org/about/strategic-change",
 "platform": "site",
 "url": "https://www.nssd112.org/about/strategic-change",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1602970",
@@ -19112,8 +19112,8 @@
 "note": "HTTP 403 at https://www.huffmanisd.net/board-of-trustees",
 "platform": "site",
 "url": "https://www.huffmanisd.net/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5308970",
@@ -19352,8 +19352,8 @@
 "note": "HTTP 403 at https://www.cottonwoodk12.org/compliance/school-board",
 "platform": "site",
 "url": "https://www.cottonwoodk12.org/compliance/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "101590",
@@ -19412,8 +19412,8 @@
 "note": "HTTP 403 at https://www.bcsdny.org/board-of-ed",
 "platform": "site",
 "url": "https://www.bcsdny.org/board-of-ed",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2623250",
@@ -19604,8 +19604,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/mi/nwcom/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/mi/nwcom/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3904657",
@@ -19772,8 +19772,8 @@
 "note": "HTTP 403 at https://www.d41.org/school-board/schoolboardmembers",
 "platform": "site",
 "url": "https://www.d41.org/school-board/schoolboardmembers",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2504360",
@@ -19784,8 +19784,8 @@
 "note": "HTTP 403 at https://www.dcrsd.org/about-dcrsd/school-committee/upcoming-meeting-agendas",
 "platform": "site",
 "url": "https://www.dcrsd.org/about-dcrsd/school-committee/upcoming-meeting-agendas",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4502790",
@@ -19808,8 +19808,8 @@
 "note": "HTTP 403 at https://www.summitk12.org/about-ssd/board-of-education",
 "platform": "site",
 "url": "https://www.summitk12.org/about-ssd/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5400900",
@@ -19904,8 +19904,8 @@
 "note": "HTTP 403 at https://www.eurekacityschools.org/business/2020-bond-measure-t/citizens-oversight-committee-agendas-clone",
 "platform": "site",
 "url": "https://www.eurekacityschools.org/business/2020-bond-measure-t/citizens-oversight-committee-agendas-clone",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3304740",
@@ -21267,8 +21267,8 @@
 "note": "HTTP 403 at https://www.asd5.org/our-district/school-board-agendas-policy",
 "platform": "site",
 "url": "https://www.asd5.org/our-district/school-board-agendas-policy",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3904506",
@@ -21435,8 +21435,8 @@
 "note": "HTTP 403 at https://www.cantonschools.net/our-district/about-our-district/board-meetings",
 "platform": "site",
 "url": "https://www.cantonschools.net/our-district/about-our-district/board-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4207590",
@@ -21514,8 +21514,8 @@
 "note": "HTTP 403 at https://www.cambriansd.org/board-of-trustees",
 "platform": "site",
 "url": "https://www.cambriansd.org/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1305040",
@@ -21725,8 +21725,8 @@
 "note": "HTTP 403 at https://www.upsd.org/school-board",
 "platform": "site",
 "url": "https://www.upsd.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2201110",
@@ -22013,8 +22013,8 @@
 "note": "HTTP 403 at https://www.wboro.org/our-district/board-of-education",
 "platform": "site",
 "url": "https://www.wboro.org/our-district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3304050",
@@ -22181,8 +22181,8 @@
 "note": "HTTP 403 at https://www.steilacoom.k12.wa.us/who-we-are/school-board",
 "platform": "site",
 "url": "https://www.steilacoom.k12.wa.us/who-we-are/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4207080",
@@ -22421,8 +22421,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ks/usd373/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ks/usd373/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3403120",
@@ -22469,8 +22469,8 @@
 "note": "HTTP 403 at https://gfps.k12.mt.us/school-board",
 "platform": "site",
 "url": "https://gfps.k12.mt.us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "600061",
@@ -22697,8 +22697,8 @@
 "note": "HTTP 403 at https://www.bullardisd.net/about-us/board-of-trustees",
 "platform": "site",
 "url": "https://www.bullardisd.net/about-us/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5511010",
@@ -22757,8 +22757,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/nyack/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/nyack/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2508790",
@@ -22920,8 +22920,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/tukwila/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/tukwila/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4214940",
@@ -23400,8 +23400,8 @@
 "note": "HTTP 403 at https://www.coolidgeschools.org/",
 "platform": "site",
 "url": "https://www.coolidgeschools.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5306450",
@@ -23959,8 +23959,8 @@
 "note": "HTTP 403 at https://www.fridleyschools.org/school-board",
 "platform": "site",
 "url": "https://www.fridleyschools.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2200690",
@@ -24206,8 +24206,8 @@
 "note": "HTTP 403 at https://www.ioniaschools.org/departments/about-us/annual-notices/board-of-education-district-policies",
 "platform": "site",
 "url": "https://www.ioniaschools.org/departments/about-us/annual-notices/board-of-education-district-policies",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2104110",
@@ -24302,8 +24302,8 @@
 "note": "HTTP 403 at https://www.jefftwp.org/board-of-ed",
 "platform": "site",
 "url": "https://www.jefftwp.org/board-of-ed",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4800009",
@@ -24314,8 +24314,8 @@
 "note": "HTTP 403 at https://www.wimberleyisd.net/board-of-trustees1",
 "platform": "site",
 "url": "https://www.wimberleyisd.net/board-of-trustees1",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1305490",
@@ -24525,8 +24525,8 @@
 "note": "HTTP 403 at https://www.mhrd.org/administration/board-of-education/boe-meetings",
 "platform": "site",
 "url": "https://www.mhrd.org/administration/board-of-education/boe-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2931680",
@@ -24537,8 +24537,8 @@
 "note": "HTTP 403 at https://www.zizzers.org/our-district/board-meeting-updates",
 "platform": "site",
 "url": "https://www.zizzers.org/our-district/board-meeting-updates",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1304950",
@@ -24861,8 +24861,8 @@
 "note": "HTTP 403 at https://www.antioch34.com/district1/board-of-education",
 "platform": "site",
 "url": "https://www.antioch34.com/district1/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "100840",
@@ -25101,8 +25101,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/wiseburn/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/wiseburn/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4700154",
@@ -25197,8 +25197,8 @@
 "note": "district site: robots.txt disallows https://www.taylor.k12.fl.us/sys/content/newspost/102356f0c2c84d8388c92a3f5edd931c",
 "platform": "diligent",
 "url": "https://taylor-k12.community.diligentoneplatform.com/Portal/",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2608580",
@@ -25636,8 +25636,8 @@
 "note": "HTTP 403 at https://www.westonka.k12.mn.us/about-us/school-board",
 "platform": "site",
 "url": "https://www.westonka.k12.mn.us/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2922650",
@@ -26394,8 +26394,8 @@
 "note": "HTTP 403 at https://www.gltech.org/about-us/school-committee/minutes",
 "platform": "site",
 "url": "https://www.gltech.org/about-us/school-committee/minutes",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "624870",
@@ -26670,8 +26670,8 @@
 "note": "HTTP 403 at https://www.scappoosek12.org/departments/board-of-education",
 "platform": "site",
 "url": "https://www.scappoosek12.org/departments/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "803720",
@@ -27126,8 +27126,8 @@
 "note": "HTTP 403 at https://www.mascharterschool.com/",
 "platform": "site",
 "url": "https://www.mascharterschool.com/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "613840",
@@ -28076,8 +28076,8 @@
 "note": "HTTP 403 at https://www.newburyport.k12.ma.us/district/school-committee/meeting-agendas-and-minutes",
 "platform": "site",
 "url": "https://www.newburyport.k12.ma.us/district/school-committee/meeting-agendas-and-minutes",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "624900",
@@ -28268,8 +28268,8 @@
 "note": "HTTP 403 at https://www.gunnisonschools.net/board-of-education",
 "platform": "site",
 "url": "https://www.gunnisonschools.net/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1300150",
@@ -28352,8 +28352,8 @@
 "note": "HTTP 403 at https://www.fsd79.org/board-of-education",
 "platform": "site",
 "url": "https://www.fsd79.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3303330",
@@ -28966,8 +28966,8 @@
 "note": "HTTP 403 at https://www.norleb.org/school-board/board-of-directors",
 "platform": "site",
 "url": "https://www.norleb.org/school-board/board-of-directors",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5102980",
@@ -29170,8 +29170,8 @@
 "note": "HTTP 403 at https://www.hitchcockisd.org/main-district/board-of-trustees",
 "platform": "site",
 "url": "https://www.hitchcockisd.org/main-district/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3411280",
@@ -29249,8 +29249,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/oh/oakwood/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/oh/oakwood/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3413620",
@@ -29657,8 +29657,8 @@
 "note": "HTTP 403 at https://www.lew-port.com/board-of-education",
 "platform": "site",
 "url": "https://www.lew-port.com/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3620160",
@@ -29669,8 +29669,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/mtplcsd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/mtplcsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2105580",
@@ -30026,11 +30026,11 @@
 "state": "New York",
 "students": 1906,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x7fe39c04e450>, ",
+"note": "HTTPConnectionPool(host='www.malverne.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.malverne.k12.ny.us', port=80) at 0x7f3e54cd2f90>, ",
 "platform": "site",
 "url": "http://www.malverne.k12.ny.us/",
-"attempts": 6,
-"last": "2026-12-19"
+"attempts": 7,
+"last": "2026-12-20"
 },
 {
 "nces_id": "102640",
@@ -30281,8 +30281,8 @@
 "note": "HTTP 403 at https://www.wyomingcityschools.org/board-of-education",
 "platform": "site",
 "url": "https://www.wyomingcityschools.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4200891",
@@ -32464,11 +32464,11 @@
 "state": "Kentucky",
 "students": 1675,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.green.kyschools.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.green.kyschools.us', port=80) at 0x7fe39b6e0c20>, ",
+"note": "HTTPConnectionPool(host='www.green.kyschools.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.green.kyschools.us', port=80) at 0x7f3e546c87d0>, ",
 "platform": "site",
 "url": "http://www.green.kyschools.us/",
-"attempts": 5,
-"last": "2026-12-19"
+"attempts": 6,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3904769",
@@ -32491,8 +32491,8 @@
 "note": "HTTPSConnectionPool(host='www.lawcosd.org', port=443): Max retries exceeded with url: /77401_2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fail",
 "platform": "site",
 "url": "https://www.lawcosd.org/77401_2",
-"attempts": 14,
-"last": "2026-12-19"
+"attempts": 15,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5510950",
@@ -33043,8 +33043,8 @@
 "note": "district site: robots.txt disallows https://files.smartsites.parentsquare.com/8126/regular_meeting_agenda_6-22-26.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032190",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3408040",
@@ -33799,8 +33799,8 @@
 "note": "522 Server Error: <none> for url: https://www.linkmoaa.com/",
 "platform": "site",
 "url": "https://pleasantvilleschools.com/",
-"attempts": 4,
-"last": "2026-12-19"
+"attempts": 5,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3610050",
@@ -33871,8 +33871,8 @@
 "note": "district site: robots.txt disallows https://files.smartsites.parentsquare.com/10363/school_board_budget_memo_2026-27.pdf",
 "platform": "diligent",
 "url": "https://winfield.community.diligentoneplatform.com/Portal/",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5103980",
@@ -35452,11 +35452,11 @@
 "state": "New York",
 "students": 1437,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7fe399328890>, 'C",
+"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7f3e4476d8b0>, 'C",
 "platform": "site",
 "url": "http://www.ryeneck.k12.ny.us/",
-"attempts": 11,
-"last": "2026-12-19"
+"attempts": 12,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1704050",
@@ -37197,8 +37197,8 @@
 "note": "district site: robots.txt disallows https://4.files.edl.io/73d0/05/31/24/231231-f32d732a-6590-43d6-8c41-01177967c969.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030313",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4829580",
@@ -37233,8 +37233,8 @@
 "note": "district site: robots.txt disallows https://4.files.edl.io/b78c/01/26/26/123513-236a12f4-538c-40b2-a202-3b178b0c251c.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=4116",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5602370",
@@ -37305,8 +37305,8 @@
 "note": "HTTP 403 at https://www.mersd.org/school-committee/meeting-agendas",
 "platform": "site",
 "url": "https://www.mersd.org/school-committee/meeting-agendas",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1601260",
@@ -37425,8 +37425,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030315 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030315",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5305610",
@@ -37497,8 +37497,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/mo/mcr1/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/mo/mcr1/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1903390",
@@ -37540,8 +37540,8 @@
 "note": "HTTP 403 at https://www.mboro.k12.ky.us/district-information/board-of-education",
 "platform": "site",
 "url": "https://www.mboro.k12.ky.us/district-information/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3405370",
@@ -37823,8 +37823,8 @@
 "note": "HTTP 403 at https://www.pamlicoschools.org/board",
 "platform": "site",
 "url": "https://www.pamlicoschools.org/board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3305880",
@@ -37871,8 +37871,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wi/cbus/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wi/cbus/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5512960",
@@ -37919,8 +37919,8 @@
 "note": "HTTP 403 at https://www.quaboagrsd.org/",
 "platform": "site",
 "url": "https://www.quaboagrsd.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4216020",
@@ -38034,8 +38034,8 @@
 "note": "HTTP 403 at https://www.mwcsd.org/district/board-of-education",
 "platform": "site",
 "url": "https://www.mwcsd.org/district/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1602520",
@@ -38070,8 +38070,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030416 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030416",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3178210",
@@ -38094,8 +38094,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030222 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030222",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "606990",
@@ -38118,8 +38118,8 @@
 "note": "HTTP 403 at https://www.wickenburgschools.org/",
 "platform": "site",
 "url": "https://www.wickenburgschools.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5309810",
@@ -38166,8 +38166,8 @@
 "note": "HTTP 403 at https://www.wolfe.kyschools.us/quick-links/board-of-education",
 "platform": "site",
 "url": "https://www.wolfe.kyschools.us/quick-links/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4110680",
@@ -38178,8 +38178,8 @@
 "note": "HTTP 403 at https://www.rogueriver.k12.or.us/school-board/school-board-information",
 "platform": "site",
 "url": "https://www.rogueriver.k12.or.us/school-board/school-board-information",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5514430",
@@ -38274,8 +38274,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/nv/lander/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/nv/lander/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5500870",
@@ -38358,8 +38358,8 @@
 "note": "HTTP 403 at https://www.oksd.wednet.edu/our-district/school-board",
 "platform": "site",
 "url": "https://www.oksd.wednet.edu/our-district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2914840",
@@ -38437,8 +38437,8 @@
 "note": "HTTP 403 at https://www.cvsu.org/school-boards",
 "platform": "site",
 "url": "https://www.cvsu.org/school-boards",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5604860",
@@ -38461,8 +38461,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wy/laco2/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wy/laco2/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2010260",
@@ -38581,8 +38581,8 @@
 "note": "bot protection page at https://www.denver-cyclones.com/82062_3",
 "platform": "site",
 "url": "https://www.denver-cyclones.com/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3171940",
@@ -38641,8 +38641,8 @@
 "note": "HTTP 403 at https://www.twinhillsusd.org/foundation/thabef/agendas-and-minutes",
 "platform": "site",
 "url": "https://www.twinhillsusd.org/foundation/thabef/agendas-and-minutes",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2803090",
@@ -38665,8 +38665,8 @@
 "note": "HTTP 403 at https://www.midfield.k12.al.us/our-district/school-board",
 "platform": "site",
 "url": "https://www.midfield.k12.al.us/our-district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5513230",
@@ -38797,8 +38797,8 @@
 "note": "HTTP 403 at https://www.coupeville.k12.wa.us/about-us/school-board",
 "platform": "site",
 "url": "https://www.coupeville.k12.wa.us/about-us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1900022",
@@ -38953,8 +38953,8 @@
 "note": "HTTP 403 at https://www.northconejos.com/school-board",
 "platform": "site",
 "url": "https://www.northconejos.com/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "1600001",
@@ -39061,8 +39061,8 @@
 "note": "HTTP 403 at https://www.anwsd.org/school-board",
 "platform": "site",
 "url": "https://www.anwsd.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2800600",
@@ -39169,8 +39169,8 @@
 "note": "HTTP 403 at https://www.sb320.org/board/board-meetings",
 "platform": "site",
 "url": "https://www.sb320.org/board/board-meetings",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4837710",
@@ -39272,8 +39272,8 @@
 "note": "district site: robots.txt disallows https://www.wbcsdk12.org/sys/content/newspost/11f8974b86d542be8c146e9b278d6843",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36031804&amp;revid=QJVLslshi9zQnplusATRpcpCSAbQ==&amp;ptid=9slshUHzTHxaaYMVf6zKpJz3Q==&amp;secid=hSGrPqF4gplus5plusbZ62PcQufA==&amp;PG=6&amp;IRP=0&amp;isPndg=false",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3104980",
@@ -39308,8 +39308,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030505 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030505",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2711190",
@@ -39320,8 +39320,8 @@
 "note": "HTTP 403 at https://www.evw.k12.mn.us/our-school/district/district-school-board-and-policies",
 "platform": "site",
 "url": "https://www.evw.k12.mn.us/our-school/district/district-school-board-and-policies",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3905048",
@@ -39392,8 +39392,8 @@
 "note": "HTTP 403 at https://www.pelicanrapids.k12.mn.us/",
 "platform": "site",
 "url": "https://www.pelicanrapids.k12.mn.us/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "101680",
@@ -39404,8 +39404,8 @@
 "note": "HTTP 403 at https://greenecoboe.greene.k12.al.us/about-gcs/board-of-education",
 "platform": "site",
 "url": "https://greenecoboe.greene.k12.al.us/about-gcs/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4800063",
@@ -39536,8 +39536,8 @@
 "note": "district site: robots.txt disallows https://files.smartsites.parentsquare.com/12319/72925_agendadocx.pdf",
 "platform": "diligent",
 "url": "https://thousandislandcsd.community.diligentoneplatform.com/",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3016490",
@@ -39548,8 +39548,8 @@
 "note": "HTTP 403 at https://www.lewistown.k12.mt.us/board/board-home-page",
 "platform": "site",
 "url": "https://www.lewistown.k12.mt.us/board/board-home-page",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5000400",
@@ -39560,8 +39560,8 @@
 "note": "HTTP 403 at https://www.orangesouthwest.org/schoolboard",
 "platform": "site",
 "url": "https://www.orangesouthwest.org/schoolboard",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3904556",
@@ -39644,8 +39644,8 @@
 "note": "HTTP 403 at https://www.region-12.org/board-of-education",
 "platform": "site",
 "url": "https://www.region-12.org/board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5307650",
@@ -39656,8 +39656,8 @@
 "note": "HTTP 403 at https://www.sjisd.wednet.edu/about/our-school-board",
 "platform": "site",
 "url": "https://www.sjisd.wednet.edu/about/our-school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "604080",
@@ -39668,8 +39668,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030707 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030707",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3910028",
@@ -39680,8 +39680,8 @@
 "note": "HTTP 403 at https://www.rittmanschools.org/board-of-ed/board-information",
 "platform": "site",
 "url": "https://www.rittmanschools.org/board-of-ed/board-information",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2803180",
@@ -39704,8 +39704,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ny/millbrookcsd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ny/millbrookcsd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "691041",
@@ -39740,8 +39740,8 @@
 "note": "HTTP 403 at https://www.benson.k12.mn.us/",
 "platform": "site",
 "url": "https://www.benson.k12.mn.us/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2741060",
@@ -39752,8 +39752,8 @@
 "note": "HTTP 403 at https://www.wabasha-kellogg.k12.mn.us/school-board",
 "platform": "site",
 "url": "https://www.wabasha-kellogg.k12.mn.us/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "400395",
@@ -39776,8 +39776,8 @@
 "note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030491 | fallback: Blocked",
 "platform": "simbli",
 "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030491",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5308520",
@@ -39840,18 +39840,6 @@
 "last": "2026-12-12"
 },
 {
-"nces_id": "1923340",
-"district": "Postville Comm School District",
-"state": "Iowa",
-"students": 737,
-"code": "bot_wall",
-"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031521 | fallback: ConnectTimeout",
-"platform": "simbli",
-"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031521",
-"attempts": 1,
-"last": "2026-12-06"
-},
-{
 "nces_id": "691021",
 "district": "Monterey County Office of Education",
 "state": "California",
@@ -39908,8 +39896,8 @@
 "note": "HTTP 403 at https://www.rsu24.org/apps/events/",
 "platform": "site",
 "url": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=200827&type=d&pREC_ID=435620",
-"attempts": 2,
-"last": "2026-12-06"
+"attempts": 3,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3305310",
@@ -39932,8 +39920,8 @@
 "note": "HTTP 403 at https://www.flandreau.k12.sd.us/district/school-board-home",
 "platform": "site",
 "url": "https://www.flandreau.k12.sd.us/district/school-board-home",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "601339",
@@ -39992,8 +39980,8 @@
 "note": "HTTP 403 at https://www.oesu.org/",
 "platform": "site",
 "url": "https://www.oesu.org/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "500408",
@@ -40016,8 +40004,8 @@
 "note": "HTTP 403 at https://www.csdk12.net/about-us/csd-board-of-education",
 "platform": "site",
 "url": "https://www.csdk12.net/about-us/csd-board-of-education",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5000426",
@@ -40044,18 +40032,6 @@
 "last": "2026-12-18"
 },
 {
-"nces_id": "637590",
-"district": "Southern Humboldt Joint Unified",
-"state": "California",
-"students": 647,
-"code": "bot_wall",
-"note": "bot protection page at https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030455 | fallback: Blocked",
-"platform": "simbli",
-"url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030455",
-"attempts": 1,
-"last": "2026-12-06"
-},
-{
 "nces_id": "1602850",
 "district": "SALMON DISTRICT",
 "state": "Idaho",
@@ -40076,8 +40052,8 @@
 "note": "bot protection page at https://www.madrid.k12.ia.us/school-board-simbli-page",
 "platform": "site",
 "url": "https://www.madrid.k12.ia.us/school-board-simbli-page",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2913770",
@@ -40112,8 +40088,8 @@
 "note": "bot protection page at https://www.bears.k12.mo.us/district_info/school_board_policy_manual",
 "platform": "site",
 "url": "https://www.bears.k12.mo.us/district_info/school_board_policy_manual",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5305700",
@@ -40124,8 +40100,8 @@
 "note": "HTTP 403 at https://www.northbeachschools.org/our-district/board-of-directors/general-board-meeting-information",
 "platform": "site",
 "url": "https://www.northbeachschools.org/our-district/board-of-directors/general-board-meeting-information",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2000351",
@@ -40335,8 +40311,8 @@
 "note": "district site: bot protection page at https://www.crb2.org/86109_3",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031911&amp;ptid=UbQL1xGtQpuhwEoCYu2lOw==",
-"attempts": 2,
-"last": "2026-12-06"
+"attempts": 3,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3502400",
@@ -40371,8 +40347,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/wa/marywalker/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/wa/marywalker/Board.nsf/Public",
-"attempts": 2,
-"last": "2026-12-06"
+"attempts": 3,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3905049",
@@ -40431,8 +40407,8 @@
 "note": "HTTP 403 at https://www.hollandalesd.org/about-us/board-of-trustees",
 "platform": "site",
 "url": "https://www.hollandalesd.org/about-us/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3200330",
@@ -40443,8 +40419,8 @@
 "note": "HTTP 403 at https://www.nvmcsd.org/school-board",
 "platform": "site",
 "url": "https://www.nvmcsd.org/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "5301660",
@@ -40503,8 +40479,8 @@
 "note": "bot protection page at https://www.icoe.org/agenda",
 "platform": "site",
 "url": "https://www.icoe.org/agenda",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3100170",
@@ -40539,8 +40515,8 @@
 "note": "HTTP 403 at https://www.okolona.k12.ms.us/apps/events/2026/11/12/57817105/?REC_ID=57817105&id=0",
 "platform": "site",
 "url": "https://www.okolona.k12.ms.us/apps/events/2026/11/12/57817105/?REC_ID=57817105&id=0",
-"attempts": 2,
-"last": "2026-12-06"
+"attempts": 3,
+"last": "2026-12-20"
 },
 {
 "nces_id": "805460",
@@ -40587,8 +40563,8 @@
 "note": "district site: page needs JavaScript: https://www.malta.k12.mt.us/staff?filter_ids=135231",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031313\\",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4647942",
@@ -40611,8 +40587,8 @@
 "note": "HTTP 403 at https://www.coastusd.org/board-of-trustees",
 "platform": "site",
 "url": "https://www.coastusd.org/board-of-trustees",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "636670",
@@ -40776,11 +40752,11 @@
 "state": "California",
 "students": 414,
 "code": "robots",
-"note": "district site: robots.txt disallows https://4.files.edl.io/3349/11/06/26/172242-dbba0bf2-c80d-4b06-92a7-c049fec8661f.pdf",
+"note": "district site: robots.txt disallows https://4.files.edl.io/f286/12/12/26/011507-1375f76c-3000-46a4-bc89-d888cb0d9ba4.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Index.aspx?S=36030473",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3023900",
@@ -40803,8 +40779,8 @@
 "note": "HTTP 403 at https://www.driscollisd.us/district1/school-board",
 "platform": "site",
 "url": "https://www.driscollisd.us/district1/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "200070",
@@ -40887,8 +40863,8 @@
 "note": "HTTP 403 at https://www.allenvillageschool.com/",
 "platform": "site",
 "url": "https://www.allenvillageschool.com/",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "3102790",
@@ -40947,8 +40923,8 @@
 "note": "district site: robots.txt disallows https://4.files.edl.io/5daa/07/22/26/202451-97d7f637-e832-403a-b2aa-cb9dc97152eb.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/sd/howard",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4600028",
@@ -41007,8 +40983,8 @@
 "note": "HTTP 403 at https://www.castlewood.k12.sd.us/district/school-board",
 "platform": "site",
 "url": "https://www.castlewood.k12.sd.us/district/school-board",
-"attempts": 1,
-"last": "2026-12-06"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "4830180",
@@ -41043,8 +41019,8 @@
 "note": "district site: robots.txt disallows https://4.files.edl.io/7e9f/08/25/26/085914-b8267906-fb00-4ca9-83c7-3a2ccb81373d.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=1126&ptid=amIgTZiB9plushNjl6WXhfiOQ==",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "805910",
@@ -41098,8 +41074,8 @@
 "note": "district site: robots.txt disallows https://4.files.edl.io/5aae/11/09/26/190554-5ace4749-7a99-462a-bb6f-c2975a68d3ed.pdf",
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031539",
-"attempts": 1,
-"last": "2026-11-20"
+"attempts": 2,
+"last": "2026-12-20"
 },
 {
 "nces_id": "2012390",

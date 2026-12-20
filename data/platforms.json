@@ -1638,18 +1638,22 @@
 "web_tried": ""
 },
 "1300120": {
-"agenda_url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031014",
-"checked": "2026-11-19",
-"fallback": "https://www.atlantapublicschools.us/about/departments/teaching-learning/student-handbook/board-of-education",
+"agenda_url": "https://www.atlantapublicschools.us",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/Index.aspx?S=36031014",
+"platform": "eboard",
+"until": "2026-12-20"
 }
 ],
-"note": "",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.atlantapublicschools.us",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.atlantapublicschools.us"
 },
@@ -1910,18 +1914,22 @@
 "web_tried": ""
 },
 "1301020": {
-"agenda_url": "https://sccpss.community.diligentoneplatform.com/Portal/",
-"checked": "2026-11-19",
-"fallback": "https://www.sccpss.com/news/news-landing-page/~board/district-news/post/highlights-from-the-november-2026-board-meeting",
+"agenda_url": "https://www.sccpss.com",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://sccpss.community.diligentoneplatform.com/Portal/",
+"platform": "diligent",
+"until": "2026-12-20"
 }
 ],
-"note": "",
-"platform": "diligent",
+"note": "HTTP 403 at https://www.sccpss.com",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.sccpss.com"
 },
@@ -2279,18 +2287,22 @@
 "platform": "site"
 },
 "1302280": {
-"agenda_url": "https://simbli.eboardsolutions.com/fulton",
-"checked": "2026-11-19",
-"fallback": "https://www.fultonschools.org/fcs-board-of-education/meeting-calendar",
+"agenda_url": "https://www.fultonschools.org",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/fulton",
+"platform": "eboard",
+"until": "2026-12-20"
 }
 ],
-"note": "",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.fultonschools.org",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.fultonschools.org"
 },
@@ -2448,7 +2460,7 @@
 },
 "1302880": {
 "agenda_url": "https://simbli.eboardsolutions.com/Index.aspx?S=4089",
-"checked": "2026-11-19",
+"checked": "2026-12-20",
 "fallback": "https://www.hcbe.net/boe",
 "history": [
 {
@@ -2673,18 +2685,22 @@
 "web_tried": ""
 },
 "1303870": {
-"agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=4121",
-"checked": "2026-11-19",
-"fallback": "https://www.muscogee.k12.ga.us/about-us-clone/board-of-education-clone",
+"agenda_url": "https://www.muscogee.k12.ga.us",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=4121",
+"platform": "eboard",
+"until": "2026-12-20"
 }
 ],
-"note": "via board page",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.muscogee.k12.ga.us",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.muscogee.k12.ga.us"
 },
@@ -2720,18 +2736,22 @@
 "web_tried": ""
 },
 "1304020": {
-"agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=4125",
-"checked": "2026-11-19",
-"fallback": "https://www.paulding.k12.ga.us/board-of-education/about-the-board",
+"agenda_url": "https://www.paulding.k12.ga.us",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/index.aspx?S=4125",
+"platform": "eboard",
+"until": "2026-12-20"
 }
 ],
-"note": "",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.paulding.k12.ga.us",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.paulding.k12.ga.us"
 },
@@ -3375,7 +3395,7 @@
 },
 "1602100": {
 "agenda_url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031062\\",
-"checked": "2026-11-19",
+"checked": "2026-12-20",
 "fallback": "https://www.westada.org/o/wasd/page/board-of-trustees",
 "history": [
 {
@@ -10497,7 +10517,7 @@
 },
 "2200300": {
 "agenda_url": "https://caddoschools-org.community.diligentoneplatform.com/Portal/\\",
-"checked": "2026-11-19",
+"checked": "2026-12-20",
 "fallback": "https://www.caddoschools.org/page/school-board-information",
 "history": [
 {
@@ -10935,18 +10955,22 @@
 "web_tried": ""
 },
 "2201650": {
-"agenda_url": "https://stpsb.community.diligentoneplatform.com/Portal/",
-"checked": "2026-11-19",
-"fallback": "https://www.stpsb.org/our-district/school-board",
+"agenda_url": "https://www.stpsb.org",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-19"
+},
+{
+"agenda_url": "https://stpsb.community.diligentoneplatform.com/Portal/",
+"platform": "diligent",
+"until": "2026-12-20"
 }
 ],
-"note": "",
-"platform": "diligent",
+"note": "HTTP 403 at https://www.stpsb.org",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.stpsb.org"
 },
@@ -39587,7 +39611,7 @@
 },
 "4900480": {
 "agenda_url": "https://kanek12.org",
-"checked": "2026-11-19",
+"checked": "2026-12-20",
 "history": [
 {
 "agenda_url": "http://www.kane.k12.ut.us",
