@@ -5,6 +5,12 @@
   "source": "weekly repair 2026-12-15: web search, district domain (HubSpot chilton.k12.al.us is old)",
   "web": "https://www.chiltonboe.com"
  },
+ "103180": {
+  "added": "2026-12-22",
+  "district": "Talladega County",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.tcboe.org"
+ },
  "1200030": {
   "added": "2026-11-24",
   "district": "ALACHUA",
@@ -64,6 +70,12 @@
   "district": "Bulloch County",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.bulloch.k12.ga.us"
+ },
+ "1300840": {
+  "added": "2026-12-22",
+  "district": "Carroll County",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.carrollcountyschools.com"
  },
  "1300930": {
   "added": "2026-12-08",
@@ -209,11 +221,23 @@
   "source": "weekly repair 2026-12-15: web search, district domain",
   "web": "https://www.marietta-city.org"
  },
+ "1303840": {
+  "added": "2026-12-22",
+  "district": "Murray County",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.murray.k12.ga.us"
+ },
  "1303870": {
   "added": "2026-11-19",
   "district": "Muscogee County",
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.muscogee.k12.ga.us"
+ },
+ "1303930": {
+  "added": "2026-12-22",
+  "district": "Newton County",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.newtoncountyschools.org"
  },
  "1303960": {
   "added": "2026-12-15",
@@ -281,6 +305,12 @@
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://www.vallivue.org"
  },
+ "1600780": {
+  "added": "2026-12-22",
+  "district": "COEUR D'ALENE DISTRICT",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.cdaschools.org"
+ },
  "1600930": {
   "added": "2026-12-01",
   "district": "BONNEVILLE JOINT DISTRICT",
@@ -292,6 +322,12 @@
   "district": "IDAHO FALLS DISTRICT",
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://www.ifschools.org"
+ },
+ "1601570": {
+  "added": "2026-12-22",
+  "district": "JEFFERSON COUNTY JOINT DISTRICT",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.jeffersonsd251.org"
  },
  "1602100": {
   "added": "2026-11-19",
@@ -329,6 +365,12 @@
   "source": "Claude seed Nov 19 2026 from known district domain (crawler verifies on fetch)",
   "web": "https://www.cps.edu"
  },
+ "1713530": {
+  "added": "2026-12-22",
+  "district": "Edwardsville CUSD 7",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.ecusd7.org"
+ },
  "1803940": {
   "added": "2026-12-08",
   "district": "Greater Clark County Schools",
@@ -352,6 +394,12 @@
   "district": "Hardin County",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.hardin.kyschools.us"
+ },
+ "2200030": {
+  "added": "2026-12-22",
+  "district": "Acadia Parish",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.acadia.k12.la.us"
  },
  "2200090": {
   "added": "2026-11-24",
@@ -413,11 +461,23 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.lpsb.org"
  },
+ "2201080": {
+  "added": "2026-12-22",
+  "district": "City of Monroe School District",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.mcschools.net"
+ },
  "2201200": {
   "added": "2026-11-24",
   "district": "Ouachita Parish",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.opsb.net"
+ },
+ "2201290": {
+  "added": "2026-12-22",
+  "district": "Rapides Parish",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.rpsb.us"
  },
  "2201410": {
   "added": "2026-12-15",
@@ -436,6 +496,18 @@
   "district": "St. Landry Parish",
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://www.slpsb.org"
+ },
+ "2201590": {
+  "added": "2026-12-22",
+  "district": "St. Martin Parish",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.saintmartinschools.org"
+ },
+ "2201620": {
+  "added": "2026-12-22",
+  "district": "St. Mary Parish",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.stmaryk12.net"
  },
  "2201650": {
   "added": "2026-11-19",
@@ -467,6 +539,12 @@
   "source": "weekly repair 2026-12-15: web search, district domain",
   "web": "https://vpsb.us"
  },
+ "2503270": {
+  "added": "2026-12-22",
+  "district": "Cambridge",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.cpsd.us"
+ },
  "2628560": {
   "added": "2026-11-24",
   "district": "Plymouth-Canton Community Schools",
@@ -485,6 +563,24 @@
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.troy.k12.mi.us"
  },
+ "2635310": {
+  "added": "2026-12-22",
+  "district": "Waterford School District",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.waterford.k12.mi.us"
+ },
+ "2804470": {
+  "added": "2026-12-22",
+  "district": "Vicksburg Warren School District",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES vwsd.k12.ms.us unreachable; HubSpot has the old domain)",
+  "web": "https://www.vwsd.org"
+ },
+ "2913830": {
+  "added": "2026-12-22",
+  "district": "HAZELWOOD",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES hazelwood.k12.mo.us unreachable; HubSpot has the old domain)",
+  "web": "https://www.hazelwoodschools.org"
+ },
  "3100016": {
   "added": "2026-12-08",
   "district": "GRAND ISLAND PUBLIC SCHOOLS",
@@ -502,6 +598,12 @@
   "district": "ELKHORN PUBLIC SCHOOLS",
   "source": "weekly repair 2026-12-01: web search, district domain",
   "web": "https://www.elkhornweb.org"
+ },
+ "3171220": {
+  "added": "2026-12-22",
+  "district": "GRETNA PUBLIC SCHOOLS",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.gpsne.org"
  },
  "3172840": {
   "added": "2026-11-19",
@@ -608,8 +710,14 @@
  "408800": {
   "added": "2026-12-08",
   "district": "Tucson Unified District (4403)",
-  "source": "weekly repair 2026-12-15: bare domain seen in search; www.tusd1.org failed (HTTPError)",
-  "web": "https://tusd1.org"
+  "source": "weekly repair 2026-12-15: bare domain seen in search; www.tusd1.org failed (HTTPError); weekly repair 2026-12-22: tusd1.org returned an HTTP error to the crawler, switched to the district governing board site (web search)",
+  "web": "https://govboard.tusd1.org"
+ },
+ "4215330": {
+  "added": "2026-12-22",
+  "district": "Millcreek Township SD",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES path mtsd.org/main/index.html is dead; homepage works)",
+  "web": "https://www.mtsd.org"
  },
  "4216410": {
   "added": "2026-12-08",
@@ -647,11 +755,29 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.ddtwo.org"
  },
+ "4702580": {
+  "added": "2026-12-22",
+  "district": "Madison County",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES jmcss.net unreachable; HubSpot has the old domain)",
+  "web": "https://www.jmcss.org"
+ },
+ "4703990": {
+  "added": "2026-12-22",
+  "district": "Sullivan County",
+  "source": "weekly repair 2026-12-22: HubSpot website, confirmed by web search (NCES scde.k12.tn.us unreachable)",
+  "web": "https://www.sullivank12.net"
+ },
  "4800030": {
   "added": "2026-11-24",
   "district": "UPLIFT EDUCATION",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.uplifteducation.org"
+ },
+ "4800195": {
+  "added": "2026-12-22",
+  "district": "VANGUARD ACADEMY",
+  "source": "weekly repair 2026-12-22: HubSpot domain, confirmed by web search (NCES vanguardacademy.edu unreachable)",
+  "web": "https://www.vanguardacademy.education"
  },
  "4819650": {
   "added": "2026-11-19",
@@ -726,6 +852,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.edmonds.wednet.edu"
  },
+ "5302940": {
+  "added": "2026-12-22",
+  "district": "Franklin Pierce School District",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.fpschools.org"
+ },
  "5303960": {
   "added": "2026-11-24",
   "district": "Kent School District",
@@ -762,6 +894,12 @@
   "source": "weekly repair 2026-12-08: web search, district domain",
   "web": "https://www.sno.wednet.edu"
  },
+ "5308040": {
+  "added": "2026-12-22",
+  "district": "Snoqualmie Valley School District",
+  "source": "weekly repair 2026-12-22: web search, district domain (no website in NCES)",
+  "web": "https://www.svsd410.org"
+ },
  "5308610": {
   "added": "2026-12-08",
   "district": "Sumner-Bonney Lake School District",
@@ -792,6 +930,12 @@
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://kcs.kana.k12.wv.us"
  },
+ "5400720": {
+  "added": "2026-12-22",
+  "district": "Marion County Schools",
+  "source": "weekly repair 2026-12-22: web search, district domain, homepage shows Fairmont WV address (no website in NCES)",
+  "web": "https://www.marionboe.com"
+ },
  "5401620": {
   "added": "2026-12-01",
   "district": "Wood County Schools",
@@ -821,6 +965,18 @@
   "district": "Madera Unified",
   "source": "weekly repair 2026-11-24: web search, district domain",
   "web": "https://www.maderausd.org"
+ },
+ "624600": {
+  "added": "2026-12-22",
+  "district": "Merced City Elementary",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES mcsd.k12.ca.us unreachable; HubSpot has the old domain)",
+  "web": "https://www.mercedcsd.org"
+ },
+ "632130": {
+  "added": "2026-12-22",
+  "district": "Redwood City Elementary",
+  "source": "weekly repair 2026-12-22: web search, district domain (NCES rcsd.k12.ca.us unreachable; HubSpot has the old domain)",
+  "web": "https://www.rcsdk8.net"
  },
  "634680": {
   "added": "2026-12-08",
