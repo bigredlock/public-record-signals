@@ -1,56 +1,53 @@
 {
-"generated": "2026-12-21T11:13:46+00:00",
-"run_id": "20261221T085320Z",
+"generated": "2026-12-22T11:14:10+00:00",
+"run_id": "20261222T085350Z",
 "status": "partial",
-"last_agenda_run": "2026-12-21",
-"districts_read": 26,
-"new_matches": 0,
-"feed_size": 4694,
+"last_agenda_run": "2026-12-22",
+"districts_read": 0,
+"new_matches": 1,
+"feed_size": 4695,
 "walked_total": 5855,
-"checked_last_7_days": 1322,
+"checked_last_7_days": 1309,
 "failed_total": 2331,
-"deferred": 538,
+"deferred": 1063,
 "ledger": {
-"records": 7019,
-"review": 1232,
+"records": 7020,
+"review": 1233,
 "changed": 13,
 "low": 3449,
 "duplicate": 2325,
-"groups": 4428,
-"next_seq": 7020
+"groups": 4429,
+"next_seq": 7021
 },
 "counts": {
 "classified": 0,
-"discovered": 965,
-"queued": 965,
-"failed": 401,
-"failed_bot_wall": 77,
-"failed_forbidden": 320,
-"failed_timeout": 4,
-"fetched": 26,
-"fallback_reads": 23,
-"parsed_matches": 131,
-"duplicated": 131,
-"deferred": 538,
+"discovered": 1063,
+"queued": 1063,
+"deferred": 1063,
 "not_queued": 0,
-"money_matches": 125
+"money_matches": 126,
+"parsed_matches": 126,
+"duplicated": 125,
+"new_records": 1,
+"disp_review": 1,
+"qualified": 1
 },
 "sources": {
 "classify": {
-"last_attempted": "2026-12-21T08:53:20+00:00",
-"last_success": "2026-12-21T08:53:20+00:00"
+"last_attempted": "2026-12-22T08:53:50+00:00",
+"last_success": "2026-12-22T08:53:50+00:00"
 },
 "agendas": {
-"last_attempted": "2026-12-21T11:13:22+00:00",
+"last_attempted": "2026-12-22T11:13:52+00:00",
 "last_success": "2026-11-22T03:03:04+00:00"
 },
 "usaspending": {
-"last_attempted": "2026-12-21T11:13:37+00:00",
-"last_success": "2026-12-21T11:13:37+00:00"
+"last_attempted": "2026-12-22T11:14:03+00:00",
+"last_success": "2026-12-22T11:14:03+00:00"
 },
 "grants_gov": {
-"last_attempted": "2026-12-21T11:13:41+00:00",
-"last_success": "2026-12-21T11:13:41+00:00"
+"last_attempted": "2026-12-22T11:14:07+00:00",
+"last_success": "2026-12-22T11:14:07+00:00"
 }
 },
 "blocked": [

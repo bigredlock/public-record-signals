@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T11:13:43+00:00",
+"generated": "2026-12-22T11:14:08+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -12920,6 +12920,33 @@
 "found": "2026-12-19",
 "seq": 7008,
 "group_key": "25e86f5b8921d892",
+"text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "grant-27jd30",
+"district": "",
+"state": "",
+"nces_id": "",
+"students": 0,
+"source_type": "grant_window",
+"platform": "grants.gov",
+"url": "https://www.grants.gov/search-results-detail/364465",
+"page": null,
+"title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision",
+"date": "12/21/2026",
+"close_date": "02/19/2027",
+"agency": "National Institute of Corrections",
+"status": "posted",
+"matched": [
+"safe schools"
+],
+"strong": true,
+"snippet": " 27JD30: Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision (opens 12/21/2026, closes 02/19/2027)",
+"found": "2026-12-22",
+"seq": 7020,
+"group_key": "829973ef1213ca97",
 "text_hash": "",
 "disposition": "review",
 "reason": "specific term"
