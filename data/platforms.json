@@ -883,12 +883,20 @@
 "web_tried": "http://www.talladega-cs.net"
 },
 "103180": {
+"agenda_url": "https://www.tcboe.org/board-of-education",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.tcboe.org"
 },
 "103210": {
 "agenda_url": "https://www.tallapoosak12.org/departments/payroll-employee-benefits/tallapoosa-county-board-of-education-payroll-schedule",
@@ -1866,12 +1874,20 @@
 "web_tried": ""
 },
 "1300840": {
+"agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4027",
+"checked": "2026-12-23",
+"fallback": "https://www.carrollcountyschools.com/page/board-information",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "via board page",
+"platform": "simbli",
+"web_source": "override",
+"web_tried": "https://www.carrollcountyschools.com"
 },
 "1300870": {
 "agenda_url": "",
@@ -2677,12 +2693,20 @@
 "web_tried": ""
 },
 "1303840": {
+"agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=4120",
+"checked": "2026-12-23",
+"fallback": "https://www.murray.k12.ga.us/page/board-information",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "via board page",
+"platform": "simbli",
+"web_source": "override",
+"web_tried": "https://www.murray.k12.ga.us"
 },
 "1303870": {
 "agenda_url": "https://www.muscogee.k12.ga.us",
@@ -2705,12 +2729,20 @@
 "web_tried": "https://www.muscogee.k12.ga.us"
 },
 "1303930": {
+"agenda_url": "https://www.newtoncountyschools.org/departments/communications/news/abigail_coggin_-_a_legacy_of_impact",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.newtoncountyschools.org"
 },
 "1303960": {
 "agenda_url": "https://www.oconeeschools.org",
@@ -3227,12 +3259,20 @@
 "web_tried": ""
 },
 "1600780": {
+"agenda_url": "https://cdaschools.community.diligentoneplatform.com/Portal/Policy.aspx\\",
+"checked": "2026-12-23",
+"fallback": "https://www.cdaschools.org/page/board-of-trustees",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "",
+"platform": "diligent",
+"web_source": "override",
+"web_tried": "https://www.cdaschools.org"
 },
 "1600930": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/1349",
@@ -3314,12 +3354,20 @@
 "web_tried": "https://www.ifschools.org"
 },
 "1601570": {
+"agenda_url": "https://www.jeffersonsd251.org/board-of-trustees/",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.jeffersonsd251.org"
 },
 "1601590": {
 "agenda_url": "",
@@ -4378,12 +4426,19 @@
 "platform": "boarddocs"
 },
 "1713530": {
+"agenda_url": "https://www.ecusd7.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.ecusd7.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.ecusd7.org"
 },
 "1713560": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/1670",
@@ -10364,12 +10419,19 @@
 "platform": "site"
 },
 "2200030": {
+"agenda_url": "https://www.acadia.k12.la.us",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "unreachable: ConnectionError",
+"platform": "none",
+"web_source": "override",
+"web_tried": "https://www.acadia.k12.la.us"
 },
 "2200039": {
 "agenda_url": "",
@@ -10781,12 +10843,20 @@
 "web_tried": ""
 },
 "2201080": {
+"agenda_url": "https://www.mcschools.net/school-board",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.mcschools.net"
 },
 "2201110": {
 "agenda_url": "",
@@ -10845,12 +10915,19 @@
 "web_tried": ""
 },
 "2201290": {
+"agenda_url": "https://www.rpsb.us",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.rpsb.us",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.rpsb.us"
 },
 "2201320": {
 "agenda_url": "",
@@ -10939,20 +11016,34 @@
 "web_tried": "https://www.slpsb.org"
 },
 "2201590": {
+"agenda_url": "https://www.saintmartinschools.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.saintmartinschools.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.saintmartinschools.org"
 },
 "2201620": {
+"agenda_url": "https://www.stmaryk12.net",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.stmaryk12.net",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.stmaryk12.net"
 },
 "2201650": {
 "agenda_url": "https://www.stpsb.org",
@@ -11930,12 +12021,19 @@
 "platform": "site"
 },
 "2503270": {
+"agenda_url": "https://www.cpsd.us",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.cpsd.us",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.cpsd.us"
 },
 "2503300": {
 "agenda_url": "http://www.cantonma.org/",
@@ -15256,12 +15354,20 @@
 "web_tried": ""
 },
 "2635310": {
+"agenda_url": "https://www.waterford.k12.mi.us/our-district/administration-departments/board-of-education/",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.waterford.k12.mi.us"
 },
 "2635460": {
 "agenda_url": "https://www.watervlietps.org/page/wps-board-of-education",
@@ -17464,12 +17570,20 @@
 "platform": "boardbook"
 },
 "2804470": {
+"agenda_url": "https://www.vwsd.org/",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.vwsd.k12.ms.us/",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectionError",
 "platform": "none",
-"web_tried": "http://www.vwsd.k12.ms.us/"
+"until": "2026-12-23"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.vwsd.org"
 },
 "2804530": {
 "agenda_url": "https://www.wcsdms.com/board-of-education",
@@ -17973,12 +18087,19 @@
 "web_tried": "http://www.hartville.k12.mo.us"
 },
 "2913830": {
+"agenda_url": "https://www.hazelwoodschools.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "http://www.hazelwood.k12.mo.us/",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectionError",
 "platform": "none",
-"web_tried": "http://www.hazelwood.k12.mo.us/"
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.hazelwoodschools.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.hazelwoodschools.org"
 },
 "2914250": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=240",
@@ -19371,12 +19492,20 @@
 "web_tried": ""
 },
 "3171220": {
+"agenda_url": "https://www.gpsne.org/page/board-members",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.gpsne.org"
 },
 "3171580": {
 "agenda_url": "",
@@ -30322,8 +30451,8 @@
 "platform": "site"
 },
 "408800": {
-"agenda_url": "https://tusd1.org",
-"checked": "2026-12-15",
+"agenda_url": "https://govboard.tusd1.org",
+"checked": "2026-12-23",
 "history": [
 {
 "agenda_url": "http://www.tusd1.org",
@@ -30344,12 +30473,17 @@
 "agenda_url": "https://www.tusd1.org",
 "platform": "none",
 "until": "2026-12-15"
+},
+{
+"agenda_url": "https://tusd1.org",
+"platform": "none",
+"until": "2026-12-23"
 }
 ],
 "note": "unreachable: HTTPError",
 "platform": "none",
 "web_source": "override",
-"web_tried": "https://tusd1.org"
+"web_tried": "https://govboard.tusd1.org"
 },
 "408820": {
 "agenda_url": "https://www.unionesd.org/",
@@ -32361,12 +32495,20 @@
 "platform": "site"
 },
 "4215330": {
+"agenda_url": "https://go.boarddocs.com/pa/mctsd/Board.nsf/Public",
+"checked": "2026-12-23",
+"fallback": "https://www.mtsd.org/school-board",
+"history": [
+{
 "agenda_url": "http://www.mtsd.org/main/index.html",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: HTTPError",
 "platform": "none",
-"web_tried": "http://www.mtsd.org/main/index.html"
+"until": "2026-12-23"
+}
+],
+"note": "via board page",
+"platform": "boarddocs",
+"web_source": "override",
+"web_tried": "https://www.mtsd.org"
 },
 "4215480": {
 "agenda_url": "https://www.miltonsd.org/",
@@ -35264,12 +35406,20 @@
 "platform": "site"
 },
 "4702580": {
+"agenda_url": "https://www.jmcss.org/",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://www.jmcss.net/",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectionError",
 "platform": "none",
-"web_tried": "http://www.jmcss.net/"
+"until": "2026-12-23"
+}
+],
+"note": "no board link found; homepage only",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.jmcss.org"
 },
 "4702610": {
 "agenda_url": "https://www.manchestercitysch.org/29762_1",
@@ -35483,12 +35633,19 @@
 "platform": "site"
 },
 "4703990": {
+"agenda_url": "https://www.sullivank12.net",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "http://www.scde.k12.tn.us",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectTimeout",
 "platform": "none",
-"web_tried": "http://www.scde.k12.tn.us"
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.sullivank12.net",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.sullivank12.net"
 },
 "4704020": {
 "agenda_url": "https://www.sumnerschools.org/school-board",
@@ -35849,12 +36006,20 @@
 "platform": "site"
 },
 "4800195": {
+"agenda_url": "https://www.vanguardacademy.education/page/previous-board-agendas",
+"checked": "2026-12-23",
+"fallback": "",
+"history": [
+{
 "agenda_url": "http://vanguardacademy.edu",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectionError",
 "platform": "none",
-"web_tried": "http://vanguardacademy.edu"
+"until": "2026-12-23"
+}
+],
+"note": "board page on district site",
+"platform": "site",
+"web_source": "override",
+"web_tried": "https://www.vanguardacademy.education"
 },
 "4800202": {
 "agenda_url": "https://www.winfreeacademy.com/about-us/board-of-directors/board-meetings/",
@@ -41935,12 +42100,19 @@
 "platform": "site"
 },
 "5302940": {
+"agenda_url": "https://www.fpschools.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.fpschools.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.fpschools.org"
 },
 "5303090": {
 "agenda_url": "https://meetings.boardbook.org/Public/Organization/780",
@@ -42537,12 +42709,19 @@
 "web_tried": "https://www.sno.wednet.edu"
 },
 "5308040": {
+"agenda_url": "https://www.svsd410.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.svsd410.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.svsd410.org"
 },
 "5308100": {
 "agenda_url": "",
@@ -43023,12 +43202,20 @@
 "web_tried": "http://logancs.schoolsites.com/"
 },
 "5400720": {
+"agenda_url": "https://go.boarddocs.com/wv/mar/Board.nsf/Public",
+"checked": "2026-12-23",
+"fallback": "https://www.marionboe.com/page/board-meeting-agendas",
+"history": [
+{
 "agenda_url": "",
-"checked": "2026-12-08",
-"history": [],
-"note": "no website in NCES",
 "platform": "none",
-"web_tried": ""
+"until": "2026-12-23"
+}
+],
+"note": "",
+"platform": "boarddocs",
+"web_source": "override",
+"web_tried": "https://www.marionboe.com"
 },
 "5400750": {
 "agenda_url": "https://boe.mars.k12.wv.us/page/agendas-minutes-personnel-action-recordings",
@@ -47632,12 +47819,19 @@
 "platform": "site"
 },
 "624600": {
+"agenda_url": "https://www.mercedcsd.org",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "http://www.mcsd.k12.ca.us",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: HTTPError",
 "platform": "none",
-"web_tried": "http://www.mcsd.k12.ca.us"
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.mercedcsd.org",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.mercedcsd.org"
 },
 "624660": {
 "agenda_url": "https://www.muhsd.org/36730_2",
@@ -48290,12 +48484,19 @@
 "platform": "site"
 },
 "632130": {
+"agenda_url": "https://www.rcsdk8.net",
+"checked": "2026-12-23",
+"history": [
+{
 "agenda_url": "http://www.rcsd.k12.ca.us",
-"checked": "2026-12-08",
-"history": [],
-"note": "unreachable: ConnectionError",
 "platform": "none",
-"web_tried": "http://www.rcsd.k12.ca.us"
+"until": "2026-12-23"
+}
+],
+"note": "HTTP 403 at https://www.rcsdk8.net",
+"platform": "blocked",
+"web_source": "override",
+"web_tried": "https://www.rcsdk8.net"
 },
 "632270": {
 "agenda_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030367",
