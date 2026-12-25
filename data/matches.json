@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T11:12:13+00:00",
+"generated": "2026-12-25T11:21:00+00:00",
 "note": "compatibility copy; use data/ledger/ (stable seq) instead",
 "matches": [
 {
@@ -24618,6 +24618,31 @@
 "reason": "specific term"
 },
 {
+"id": "8aa927600a788dc7",
+"district": "Albert Lea Public School District",
+"state": "Minnesota",
+"nces_id": "2702970",
+"students": 3335,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1252?meeting=782852",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-21",
+"matched": [
+"lock"
+],
+"strong": false,
+"snippet": "29-2030 Master Calendar (10) 12/17/2026 at 1:11 PM 2030-2031 Master Calendar (4) 12/17/2026 at 12:35 PM 9.2. Approval of the 4x4 block schedule at the Albert Lea High School beginning in 2027-2028 School Year - ACTION Presenter: Sean Gaston 9.3. Second of three Re",
+"found": "2026-12-25",
+"page_hash": "47a7e6d8bf5b",
+"seq": 7160,
+"group_key": "758f5b1914eb9354",
+"text_hash": "47a7e6d8bf5b",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "e815d1f0581a010a",
 "district": "Keystone Central SD",
 "state": "Pennsylvania",
@@ -25845,6 +25870,32 @@
 "reason": "new specific term on page first seen at seq 3561"
 },
 {
+"id": "aff751abdf188fbd",
+"district": "New Prairie United School Corp",
+"state": "Indiana",
+"nces_id": "1807560",
+"students": 2815,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.npusc.k12.in.us/wp-content/uploads/2026/12/Bd-Agenda-12-21-26.pdf",
+"page": 3,
+"title": "2026 Board Meeting Agenda December 21st",
+"date": "",
+"matched": [
+"locking",
+"locks"
+],
+"strong": false,
+"snippet": "Request (J) Approve the Renewal of the American Fidelity PlanServ Agreement (K) Approve the Purchase of Updated Replacement Easy Clocking Time Clocks (L) Approve the Resolution of the New Prairie United School Corporation Board of School Trustees Concerning the Exchange of Real",
+"found": "2026-12-25",
+"page_hash": "8f1224ce8e53",
+"seq": 7185,
+"group_key": "cdca1431ba2daca7",
+"text_hash": "8f1224ce8e53",
+"disposition": "review",
+"reason": "specific term"
+},
+{
 "id": "3558d47be310a425",
 "district": "Alleghany Highlands Public Schools",
 "state": "Virginia",
@@ -26430,6 +26481,32 @@
 "seq": 3787,
 "group_key": "e45b3bcef07a1d7b",
 "text_hash": "",
+"disposition": "review",
+"reason": "specific term"
+},
+{
+"id": "92fc614f4ecfe103",
+"district": "St. Johns Public Schools",
+"state": "Michigan",
+"nces_id": "2632820",
+"students": 2458,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1654?meeting=775395",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"vestibule"
+],
+"strong": false,
+"snippet": "Service * Superintendent Evaluation and Rater Reliability Training January 13, 2027 VI.C. State School Aid Act Section 31aa (3) - Safety Funding * Oakview and Gateway Vestibules Update VI.D. Oakview Parking Lot Request for Proposal (RFP) VI.E. Pool Elevator Update VI.F. SET SEG Playground Review VI.G. Feb",
+"found": "2026-12-25",
+"page_hash": "6b021ca0b1cb",
+"seq": 7202,
+"group_key": "36c7a66aa2c67a4b",
+"text_hash": "6b021ca0b1cb",
 "disposition": "review",
 "reason": "specific term"
 },
@@ -78990,6 +79067,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "f3ee14f51fbace13",
+"district": "Barberton City",
+"state": "Ohio",
+"nces_id": "3904353",
+"students": 3448,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.barbertonschools.org/Downloads/Regular Meeting 12-9-2026 Agenda (5).pdf",
+"page": 4,
+"title": "December 9, 2026",
+"date": "2026-12-09",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Matters required to be kept conﬁdential by federal law or regulations or state statutes;. Details relative to the security arrangements and emergency response protocols for a public body or a public ofﬁce, if disclosure of the matters discussed could reasonably be expected to jeopardize the security of the public body or public ofﬁce. MOTION: SECOND: Comments or Questions: Boyle A/N Cheatham A/N Harnden A/N Rickenbacker A/N Su",
+"found": "2026-12-25",
+"page_hash": "6ab8b31b6052",
+"seq": 7159,
+"group_key": "566274f0b0522b10",
+"text_hash": "6ab8b31b6052",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "06cc845596f6ff0e",
 "district": "VALLEY VIEW ISD",
 "state": "Texas",
@@ -79109,6 +79211,31 @@
 "seq": 6007,
 "group_key": "18d2b9b9e30c3a1c",
 "text_hash": "b1ff13e5cade",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "fe664967b5cbd463",
+"district": "Kildeer Countryside CCSD 96",
+"state": "Illinois",
+"nces_id": "1721030",
+"students": 3419,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2806?meeting=782208",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "ied I.3.c. Acceptance of FY26 Audit Findings I.3.d. Approval of Policy J. Discussion Items J.1. Annual E-Rate Notice and Internet Safety J.2. Annual Disclosure of Cash Reserve Balances J.3. Geometry Math Curriculum Adoption K. Information Items K.1. IASB Lake Divisi",
+"found": "2026-12-25",
+"page_hash": "6f8e04b3b2e2",
+"seq": 7158,
+"group_key": "b5940fb05ac45f8d",
+"text_hash": "6f8e04b3b2e2",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -79872,6 +79999,31 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "3f6b504d72d585db",
+"district": "Chisago Lakes School District",
+"state": "Minnesota",
+"nces_id": "2700017",
+"students": 3317,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1066?meeting=781851",
+"page": null,
+"title": "Agenda",
+"date": "2027-01-04",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "te the following institutions as depositories of the district: Minnesota School District Liquid Asset Fund Plus Old National Bank Security State Bank of Marine US Bank Edward Jones And any additional depositories throughout the year to accommodate the investment portf",
+"found": "2026-12-25",
+"page_hash": "7ea3e38a4637",
+"seq": 7161,
+"group_key": "0a492d3e92232dc3",
+"text_hash": "7ea3e38a4637",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "8577a9392938a35f",
 "district": "Dexter Community School District",
 "state": "Michigan",
@@ -80536,6 +80688,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "6bb00696755d0d22",
+"district": "Jacksonville SD 117",
+"state": "Illinois",
+"nces_id": "1720280",
+"students": 3231,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1241?meeting=779331",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "tion Item IX.A. Policy Committee—First Read 2:150 Committees 4:10 Fiscal and Business Management 4:80 Accounting and Audits 4:170 Safety 5:10 Equal Employment Opportunity and Minority Recruitment 5:80 Court Duty 5:100 Staff Development Program 5:120 Employee Ethics;",
+"found": "2026-12-25",
+"page_hash": "ac5002071f9d",
+"seq": 7162,
+"group_key": "6c0deca43430842b",
+"text_hash": "ac5002071f9d",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "a702165a3e830df8",
 "district": "Bethel School District",
 "state": "Connecticut",
@@ -80629,6 +80806,31 @@
 "page_hash": "811d7dc2208f",
 "seq": 6026,
 "group_key": "30396d2d13d67178",
+"text_hash": "811d7dc2208f",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "546a4ca0fef7f694",
+"district": "Michigan Virtual Charter Academy",
+"state": "Michigan",
+"nces_id": "2600972",
+"students": 3199,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://mvca.k12.com/wp-content/uploads/sites/41/2026/11/2.-mvca-board-meeting-agenda-11.23.2026.pdf",
+"page": 2,
+"title": "November 23, 2026 – Agenda [PDF]",
+"date": "2026-11-23",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "accept the October finance report Motion Second Ayes Nays 7. Head of School Report Assessment Update 8. Discussion Items a. Cybersecurity Policy (recent updates) b. Privacy Policy (recent updates) c. Risk Assessment Questionnaire (recent updates) d. Acceptable Use Te",
+"found": "2026-12-25",
+"page_hash": "811d7dc2208f",
+"seq": 7222,
+"group_key": "b13078783644ad3a",
 "text_hash": "811d7dc2208f",
 "disposition": "low",
 "reason": "generic words only (security)"
@@ -80784,6 +80986,31 @@
 "reason": "generic words only (school resource officer, sro)"
 },
 {
+"id": "1306b1875d22a486",
+"district": "CHSD 128",
+"state": "Illinois",
+"nces_id": "1722830",
+"students": 3196,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/3238?meeting=780916",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "nal Items 11.A. FOIA Requests Attachments: ( 1 ) 2026-12 FOIA Report to Board 11.B. IASB, SEDOL, ED-RED Updates 11.C. D128 Campus Safety: Lanyard Protocol 11.D. 12.8.26: D128 BOE-Union Leadership Team Meeting 11.E. Correspondence from a Community Member Attachments:",
+"found": "2026-12-25",
+"page_hash": "5dc74db9b467",
+"seq": 7163,
+"group_key": "05d386f1093482bc",
+"text_hash": "5dc74db9b467",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "82a93a601f77bf6c",
 "district": "GODLEY ISD",
 "state": "Texas",
@@ -80831,6 +81058,32 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "5c714741eb37bae6",
+"district": "CANANDAIGUA CITY SCHOOL DISTRICT",
+"state": "New York",
+"nces_id": "3606330",
+"students": 3189,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.canandaiguaschools.org/290821_3",
+"page": null,
+"title": "December 14 2026 BOE Agenda",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "information may need to be shared on an as needed basis. Character Education Committee Council for Instructional Excellence (CIE) Safety / Health / Security Committee XII. Upcoming Events December 15 – Holiday Prism Concert December 17 – 7th Grade Band & Chorus Concert December 24-Janu",
+"found": "2026-12-25",
+"page_hash": "f068ddaa3adf",
+"seq": 7164,
+"group_key": "279f9020347df006",
+"text_hash": "f068ddaa3adf",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "1558e70d9c87e346",
@@ -83204,6 +83457,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "3a999354654ce9d9",
+"district": "SEMINOLE ISD",
+"state": "Texas",
+"nces_id": "4839750",
+"students": 3089,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/719?meeting=778339",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "neral Personnel 11.A.2. Superintendent Evaluation 11.B. Considering the deployment, specific occasions for, or implementation of, security personnel or devices (Texas Government Code §551.076) 12. Action after reconvening in open session (if needed) 13. Adjourn Web Vi",
+"found": "2026-12-25",
+"page_hash": "050cb48e62db",
+"seq": 7169,
+"group_key": "63137f48411a43f5",
+"text_hash": "050cb48e62db",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "9df3e2c9659555d5",
 "district": "San Marino Unified",
 "state": "California",
@@ -83824,6 +84102,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "2b8e57f2d77031c4",
+"district": "Eduprize Schools LLC (89412)",
+"state": "Arizona",
+"nces_id": "400746",
+"students": 3052,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.eduprize.com/wp-content/uploads/2026/12/EDU-Board-Minutes-2026.12.17.pdf",
+"page": 3,
+"title": "Download",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "thon, enrollment, athletics. b. Heather Vehon gave a report on current events at Gilbert Elementary, including enrollment, school safety training, the new staff, teacher evaluations, 7th grade informational meeting, spelling bee, PTO and school events, and academics",
+"found": "2026-12-25",
+"page_hash": "5db514568abb",
+"seq": 7170,
+"group_key": "542da6f506cf682f",
+"text_hash": "5db514568abb",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "3b2025f1c53da2c3",
 "district": "Sonoma Valley Unified",
 "state": "California",
@@ -83993,6 +84296,31 @@
 "seq": 6093,
 "group_key": "f74ddffbee2c9506",
 "text_hash": "702ea8b24302",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "4bc32da06ee29705",
+"district": "BEEVILLE ISD",
+"state": "Texas",
+"nces_id": "4809720",
+"students": 3033,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2183?meeting=782697",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "n Lee, Director of Transportation, Isidro Reyna, Director of Maintenance, Dr. Robert Bostic and Dela Castillo, Bond Projects 7.C. Security Update Presenter: Mr. Art Gamez, Chief of Police 7.D. Human Resources Update Presenter: Dr. Darryl O. Cobb, Chief of Human Resour",
+"found": "2026-12-25",
+"page_hash": "48715e4f6796",
+"seq": 7171,
+"group_key": "62bd42ceb5b993b9",
+"text_hash": "48715e4f6796",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -84438,6 +84766,56 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "bd18f6f889e71171",
+"district": "FERRIS ISD",
+"state": "Texas",
+"nces_id": "4819170",
+"students": 3010,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2326?meeting=781011",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "SIGNMENTS, RESIGNATIONS, RETIREMENTS, TERMINATIONS, NON-RENEWALS AND COMPENSATION IX.B. REAL PROPERTY OWNED BY THE DISTRICT IX.C. SECURITY PERSONNEL AND DEVICES IX.D. JUNIOR HIGH AUDIT X. RECONVENE IN OPEN SESSION AND TAKE ANY ACTION NECESSARY FROM CLOSED SESSION DELI",
+"found": "2026-12-25",
+"page_hash": "6c52f68b52d8",
+"seq": 7173,
+"group_key": "1556eb27ced89abd",
+"text_hash": "6c52f68b52d8",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "49d275440301d3b7",
+"district": "FERRIS ISD",
+"state": "Texas",
+"nces_id": "4819170",
+"students": 3010,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2326?meeting=780964",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-15",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "SIGNMENTS, RESIGNATIONS, RETIREMENTS, TERMINATIONS, NON-RENEWALS AND COMPENSATION IV.B. REAL PROPERTY OWNED BY THE DISTRICT IV.C. SECURITY PERSONNEL AND DEVICES V. RECONVENE IN OPEN SESSION AND TAKE ANY ACTION NECESSARY FROM CLOSED SESSION DELIBERATIONS VI. ADJOURNMEN",
+"found": "2026-12-25",
+"page_hash": "1ce8b731e31c",
+"seq": 7174,
+"group_key": "2fd630b9b6365438",
+"text_hash": "1ce8b731e31c",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "1c5797f936a666ed",
 "district": "Steilacoom Hist. School District",
 "state": "Washington",
@@ -84512,6 +84890,31 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "d7ff2f60e224c1c8",
+"district": "Melvindale-Northern Allen Park Schools",
+"state": "Michigan",
+"nces_id": "2623460",
+"students": 2997,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.melnapschools.com/downloads/board-of-education-documents/december_2026_regular_board_meeting_agenda.pdf",
+"page": 2,
+"title": "December 2026 Regular Board Meeting Agenda",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "0165.6, 9211 B. Accept the 2025–2026 Single Audit, as presented. C. Approve the BusRight transportation routing, GPS tracking and Safety Pass proposal for 14 buses, as presented, in the annual amount of $30,400.00. D. Approve $16,950.00 to upgrade the paging system",
+"found": "2026-12-25",
+"page_hash": "8d42cbd68a05",
+"seq": 7175,
+"group_key": "e0b4a45fe0286bd4",
+"text_hash": "8d42cbd68a05",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "92d9fb577f0b2886",
 "district": "East Grand Rapids Public Schools",
 "state": "Michigan",
@@ -84582,6 +84985,31 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (school resource officer)"
+},
+{
+"id": "87d0bf5522c47ce6",
+"district": "Cahokia CUSD 187",
+"state": "Illinois",
+"nces_id": "1708040",
+"students": 2991,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1497?meeting=778187",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "nt of $692,589.75 be approved; and that January 2027 salaries and bills to be quick paid be authorized. 6.B. Approve the District Security Assessment and Policy Review prepared by Stratagem Development Group, LLC. 6.C. Approve the equipment maintenance program with Da",
+"found": "2026-12-25",
+"page_hash": "900bce0c146a",
+"seq": 7176,
+"group_key": "3df2819ce9710a0f",
+"text_hash": "900bce0c146a",
+"disposition": "low",
+"reason": "generic words only (security)"
 },
 {
 "id": "4ff5b41e3ba20f7a",
@@ -86161,6 +86589,31 @@
 "reason": "generic words only (secure)"
 },
 {
+"id": "2fb2be4edd99b2cb",
+"district": "Hamtramck School District of the City of",
+"state": "Michigan",
+"nces_id": "2617520",
+"students": 2877,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://hamtramckschools-cdn.fxbrt.com/downloads/_news_/regular_meeting_minutes_11-18-26.docx.pdf",
+"page": 9,
+"title": "PDF File Regular Meeting Minutes 11-18-26",
+"date": "",
+"matched": [
+"secure"
+],
+"strong": false,
+"snippet": "976, as amended (the “Act”), the School District is authorized to obtain a line of credit from a private financial institution to secure funds for school operations, pledging for the repayment of funds secured under the line of credit, monies to be received by it pu",
+"found": "2026-12-25",
+"page_hash": "f300b094c303",
+"seq": 7178,
+"group_key": "7bec0b3ee510bfa5",
+"text_hash": "f300b094c303",
+"disposition": "low",
+"reason": "generic words only (secure)"
+},
+{
 "id": "0f9a7ef943773a5f",
 "district": "Talawanda City",
 "state": "Ohio",
@@ -86313,6 +86766,32 @@
 "reason": "generic words only (safety, security)"
 },
 {
+"id": "63daaefa2b686f2a",
+"district": "COLUMBIA-BRAZORIA ISD",
+"state": "Texas",
+"nces_id": "4814670",
+"students": 2871,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/1290?meeting=775793",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-15",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Heard VI. Business Items VI.A. Reports VI.A.1. Public Hearing on the 2025 School First Report VI.A.2. Maintenance Report VI.A.3. Safety and Security Report VI.A.4. Instructional Update VI.A.5. Financial Report VI.A.6. Home School Participation Report VI.B. Action Items VI.B.1.",
+"found": "2026-12-25",
+"page_hash": "ba726c7cdf42",
+"seq": 7181,
+"group_key": "8de12121eb9c1607",
+"text_hash": "ba726c7cdf42",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "c1c7db3a4985a579",
 "district": "Cocalico SD",
 "state": "Pennsylvania",
@@ -86423,6 +86902,31 @@
 "text_hash": "bd23e4b0a3dd",
 "disposition": "low",
 "reason": "generic words only (safety, school resource officer, security, threat assessment)"
+},
+{
+"id": "2bf5ab7d6b449107",
+"district": "Cocalico SD",
+"state": "Pennsylvania",
+"nces_id": "4206270",
+"students": 2869,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.cocalico.org/district/school_board/board_meeting_info",
+"page": null,
+"title": "Board Meeting Info",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "d may delay a response until a later time and assign it to staff for follow-up. Loading... Documents Loading Add Display Settings Security Activity Multi Select Subscribe Move selected to... 2026-2027 Meeting Dates: July 27, 2026 August 24, 2026 September 28, 2026 Oct",
+"found": "2026-12-25",
+"page_hash": "ed9ad5cf96a4",
+"seq": 7182,
+"group_key": "5ed41fc97a23327e",
+"text_hash": "ed9ad5cf96a4",
+"disposition": "low",
+"reason": "page text changed since seq 6107"
 },
 {
 "id": "25eebd83e381dab4",
@@ -86644,6 +87148,56 @@
 "reason": "generic words only (locking)"
 },
 {
+"id": "442c4b77aefdf124",
+"district": "Celina City",
+"state": "Ohio",
+"nces_id": "3910030",
+"students": 2815,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.celinaschools.org/Downloads/Nov 23, 2026 reg.pdf",
+"page": 1,
+"title": "November 23, 2026 Board Minutes",
+"date": "2026-11-23",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "sed installing a six-foot chain-link fence around the entire property. He raised concerns about access to practice fields, player safety zones, and evacuation routes, and recommended limiting fencing to ticketed areas initially, adding perimeter fencing later if nee",
+"found": "2026-12-25",
+"page_hash": "07fa16039774",
+"seq": 7183,
+"group_key": "4b5efe5b864aeeb6",
+"text_hash": "07fa16039774",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "1911356500386f65",
+"district": "Celina City",
+"state": "Ohio",
+"nces_id": "3910030",
+"students": 2815,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.celinaschools.org/Downloads/Nov 23, 2026 reg.pdf",
+"page": 2,
+"title": "November 23, 2026 Board Minutes",
+"date": "2026-11-23",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "016 Ford Explorer police cruiser (value of $4,500) from Auglaize County Sheriff/County Commissioners to the Tri Star Law & Public Safety Program -- $15,000 from Celina Eagles towards transportation for the 8th grade Washington DC trip -- $15,000 from Celina Moose to",
+"found": "2026-12-25",
+"page_hash": "f48ac1245871",
+"seq": 7184,
+"group_key": "1cd53530bf9a611b",
+"text_hash": "f48ac1245871",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "021a301c6c375487",
 "district": "Alleghany Highlands Public Schools",
 "state": "Virginia",
@@ -86836,6 +87390,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "5d0a094a037bcfb7",
+"district": "Harper Creek Community Schools",
+"state": "Michigan",
+"nces_id": "2617730",
+"students": 2778,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1420?meeting=778296",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "ittee Meeting Minutes IX.D. Approve December 10, 2026, Budget Committee Meeting Minutes X. Information and Discussion X.A. School Safety X.B. Strategic Plan Update X.C. 2026 Refunding Bond X.D. CASB Nominations X.E. 2027 School of Choice Kindergarten X.F. New Hire XI. Comments From the Audience XII. ACTION XII.A. 2026 Refunding Bond XII.B. CASB Nominations XII.C. 2027 School of Choice Kindergarten XII.D. New Hire XIII. Closed Session XIII.A. Attorney-client Privilege XIV. Action XIV.A. 31aa Safety XV. Items for the Next Meeting XVI. Adjournment Web Viewer << Back to the Public Page for Harper Creek Community Schools",
+"found": "2026-12-25",
+"page_hash": "d8c997c9fac4",
+"seq": 7187,
+"group_key": "39dff58d18478b76",
+"text_hash": "d8c997c9fac4",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "2ab09ef384f838f7",
 "district": "BERNALILLO",
 "state": "New Mexico",
@@ -86856,6 +87435,31 @@
 "seq": 3622,
 "group_key": "d77d2366974abb5a",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "70527f0fde948dbf",
+"district": "BERNALILLO",
+"state": "New Mexico",
+"nces_id": "3500210",
+"students": 2773,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/bernalillo?meeting=782329",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "onsored by Wire Nut Electric 10.5. Student of the Month - Sponsored by Circle B Ranch 10.6. Special Recognition 11. REPORTS 11.1. Safety Report 11.2. Superintendent's Report 12. CONSENT AGENDA ITEMS: There will be no discussion of these items unless a Board member s",
+"found": "2026-12-25",
+"page_hash": "4acde0e27d6d",
+"seq": 7188,
+"group_key": "4339b5944c38b1d9",
+"text_hash": "4acde0e27d6d",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -86958,6 +87562,57 @@
 "page_hash": "9604036281a1",
 "seq": 6710,
 "group_key": "e632a02c33e6f501",
+"text_hash": "9604036281a1",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
+"id": "22a0c928ec52ddbe",
+"district": "Pennsylvania Virtual CS",
+"state": "Pennsylvania",
+"nces_id": "4200088",
+"students": 2772,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.pavcsk12.org/hubfs/Approved%20BoT_Minutes%2022Jun26%20(1)-1.pdf",
+"page": 2,
+"title": "June 22nd 2026",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "3023 Procurement - Uniform Grant Guidance ● 3101 Proof of Residence/ Change of Residency Policy ● 3201 Acceptable Use & Internet Safety Policy PA Virtual 2 Doc ID: 3a35eb1e46a0fca768bd758b61cf2a411ed8180b",
+"found": "2026-12-25",
+"page_hash": "47bec9d6accf",
+"seq": 7189,
+"group_key": "7d74f497698aef4a",
+"text_hash": "47bec9d6accf",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "bf638048c5f6d711",
+"district": "Pennsylvania Virtual CS",
+"state": "Pennsylvania",
+"nces_id": "4200088",
+"students": 2772,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.pavcsk12.org/hubfs/Approved%20BoT_Minutes%2022Jun26%20(1)-1.pdf",
+"page": 4,
+"title": "June 22nd 2026",
+"date": "",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "Ms. Riana Rahman x Mr. Victor Valentine x E. Acceptance of the 2025-26 School Safety and Security Coordinator Report Be it resolved that the Board of Trustees hereby accepts the 2025-26 School Safety and Security Coordinator Report and was reviewed in Executive Session as permitted by law. MM: Brenda Sacheleben SM: Victor Valentine Action:",
+"found": "2026-12-25",
+"page_hash": "9604036281a1",
+"seq": 7190,
+"group_key": "d558a24a6c43ef20",
 "text_hash": "9604036281a1",
 "disposition": "low",
 "reason": "generic words only (safety, security)"
@@ -87162,6 +87817,83 @@
 "text_hash": "0822904d8ba7",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "233641bb3ad57b6b",
+"district": "Juab District",
+"state": "Utah",
+"nces_id": "4900450",
+"students": 2758,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1500?meeting=780604",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "e of an individual, collective bargaining, threatened or pending litigation, purchase and/or sale of real property, water shares, security systems, investigative proceedings, deliberations, information regarding trade secrets, procurement process. Web Viewer << Back t",
+"found": "2026-12-25",
+"page_hash": "88bd6a7630f9",
+"seq": 7191,
+"group_key": "1b22ad0db9a86c5b",
+"text_hash": "88bd6a7630f9",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "35258d8e8fecae38",
+"district": "Juab District",
+"state": "Utah",
+"nces_id": "4900450",
+"students": 2758,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/1500?meeting=780604",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-16",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "e of an individual, collective bargaining, threatened or pending litigation, purchase and/or sale of real property, water shares, security systems, investigative proceedings, deliberations, information regarding trade secrets, procurement process. Web Viewer << Back t",
+"found": "2026-12-25",
+"page_hash": "47b3c129b38c",
+"seq": 7192,
+"group_key": "40cec8cf8f1a6fa2",
+"text_hash": "47b3c129b38c",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "dd0684909150634f",
+"district": "Juab District",
+"state": "Utah",
+"nces_id": "4900450",
+"students": 2758,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/1500?meeting=777808",
+"page": null,
+"title": "Minutes",
+"date": "2026-11-18",
+"matched": [
+"safety",
+"school resource officer",
+"security"
+],
+"strong": false,
+"snippet": "curement: Small Purchases CBG Procurement: Contracts & Contract Limitations CCB Procurement of Construction: Construction Bonds & Security CDA Procurement Appeals & Oversight: Procurement Protests & Debarment Proceedings CDD Procurement Appeals & Oversight: Procurement Violations & Offenses CEA School Safety: Video & Audio Surveillance CEC Contracts for School Resource Officers CG School Plant CJ Transportation CJAA Transportation: Planning & Funding: Funding CJAC Transportation: Planning & Funding: Rout",
+"found": "2026-12-25",
+"page_hash": "5ae1ef7d4121",
+"seq": 7193,
+"group_key": "b81ad70e5b0c0528",
+"text_hash": "5ae1ef7d4121",
+"disposition": "low",
+"reason": "generic words only (safety, school resource officer, security)"
 },
 {
 "id": "f90649540f4d5d20",
@@ -88457,6 +89189,32 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "2ba3954938bd816f",
+"district": "East Moline SD 37",
+"state": "Illinois",
+"nces_id": "1713170",
+"students": 2641,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1688?meeting=782568",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "gainst an employee of the public body or against legal counsel for the public body to determine its validity. 5 ILCS 120/2(c)(1). Security procedures and the use of personnel and equipment to respond to an actual, a threatened, or a reasonably potential danger to the safety of employees, students, staff, the public, or public property. 5 ILCS 120/2(c)(8). Collective negotiating matters between the pub",
+"found": "2026-12-25",
+"page_hash": "0f3d51cf52c1",
+"seq": 7197,
+"group_key": "c3c0b588567b30ec",
+"text_hash": "0f3d51cf52c1",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
+},
+{
 "id": "7c83454ffd1e537c",
 "district": "Madison Local",
 "state": "Ohio",
@@ -89183,6 +89941,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "fa17e7b2bb29d0c5",
+"district": "Vicksburg Community Schools",
+"state": "Michigan",
+"nces_id": "2634950",
+"students": 2560,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1649?meeting=781622",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-14",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "STANDARDS ACT FLSA 12/8/2026 at 11:35 AM IV.E.12. PO 7540 Attachments: ( 1 ) po7540.0 Revised STAFF TECHNOLOGY ACCEPTABLE USE AND SAFETY 12/8/2026 at 11:35 AM IV.E.13. PO 7540.03 Attachments: ( 1 ) po7540.03 Revised STUDENT TECHNOLOGY ACCEPTABLE USE AND SAFETY 12/8/2026 at 11:35 AM IV.E.14. PO 8310 Attachments: ( 1 ) po8310 Revised PUBLIC RECORDS 12/8/2026 at 11:36 AM IV.E.15. PO 8320 At",
+"found": "2026-12-25",
+"page_hash": "7225f649466f",
+"seq": 7198,
+"group_key": "67a27a5397ed4ca7",
+"text_hash": "7225f649466f",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "381455c0d5efbb50",
 "district": "GONZALES ISD",
 "state": "Texas",
@@ -89803,6 +90586,56 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "b325b47c223b6589",
+"district": "Rocky Hill School District",
+"state": "Connecticut",
+"nces_id": "903840",
+"students": 2539,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://content.myconnectsuite.com/api/documents/f3661be488c54b76a7d538d2b50000ba.pdf",
+"page": 1,
+"title": "AGENDA BOE Mtg. 12-17-2026.pdf",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "8. Curriculum 9. Facilities 10. Finance 11. Personnel & Negotiations 12. Policy 13. Special Education 14. CREC Council 15. School Safety 16. Technology 17. V.O.I.C.E. Unfinished Business None New Business 18. Review of Board of Education DRAFT Policy # 9401 Committe",
+"found": "2026-12-25",
+"page_hash": "63ccba039952",
+"seq": 7199,
+"group_key": "5f8006f93c7fcb33",
+"text_hash": "63ccba039952",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "b788c49d1040a76e",
+"district": "Rocky Hill School District",
+"state": "Connecticut",
+"nces_id": "903840",
+"students": 2539,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://content.myconnectsuite.com/api/documents/8425f2160b234edf8d98e53ad55e5cd7.pdf",
+"page": 2,
+"title": "MINUTES BOE Mtg 12-17-2026.pdf",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "nel & Negotiations - Met December 17, 2026, before the Board meeting 12. Policy 13. Special Education 14. CREC Council 15. School Safety 16. Technology – Met December 17, 2026, before the Board meeting. 17. V.O.I.C.E. – Will meet on January 11, 2027. 18. Review of B",
+"found": "2026-12-25",
+"page_hash": "d0aac32a43ad",
+"seq": 7200,
+"group_key": "0c2d085857493365",
+"text_hash": "d0aac32a43ad",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "2bb34585a84cbc90",
 "district": "Uniontown Area SD",
 "state": "Pennsylvania",
@@ -89897,6 +90730,32 @@
 "text_hash": "",
 "disposition": "low",
 "reason": "generic words only (safety)"
+},
+{
+"id": "9403e3ca4f16ece9",
+"district": "KINGSVILLE ISD",
+"state": "Texas",
+"nces_id": "4825680",
+"students": 2534,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/2237?meeting=783530",
+"page": null,
+"title": "Agenda",
+"date": "2027-01-05",
+"matched": [
+"safety",
+"security"
+],
+"strong": false,
+"snippet": "e Employment of Contracted Personnel (Principal of Middle School) Presenter: Ms. Desiree Adams 6.B. Discussion Regarding the KISD Safety & Security Audit Presenter: Mr. Ron Zachary 6.C. Consider and Deliberate with Legal Counsel Regarding Legal and Personnel Matters 7. Return",
+"found": "2026-12-25",
+"page_hash": "eeaef4d065ae",
+"seq": 7201,
+"group_key": "ca041bc6ec800965",
+"text_hash": "eeaef4d065ae",
+"disposition": "low",
+"reason": "generic words only (safety, security)"
 },
 {
 "id": "078ecf1e760577b0",
@@ -90581,6 +91440,32 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "40ce5f123cdea5f0",
+"district": "Dixon USD 170",
+"state": "Illinois",
+"nces_id": "1712330",
+"students": 2436,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1258?meeting=781170",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-16",
+"matched": [
+"school resource officer",
+"sro"
+],
+"strong": false,
+"snippet": "aduates Attachments: ( 1 ) Action Item - Approve the Mid-Year Dixon High School Graduates 12/14/2026 at 2:33 PM XI.G. Approve the School Resource Officer Memorandum of Understanding Attachments: ( 3 ) Action Item - Approve the the School Resource Officer Memorandum of Understanding 12/11/2026 at 12:56 PM IGA w.DPD Board Packet - 12-16-26 12/11/2026 at 10:23 AM IGA for SRO 2026 12/11/2026 at 10:23 AM XI.H. Approve the Student Teacher Stipend for Hard-to-Fill Positions Attachments: ( 2 ) Action Item -",
+"found": "2026-12-25",
+"page_hash": "521704371a8f",
+"seq": 7203,
+"group_key": "14a0019517aa9dc6",
+"text_hash": "521704371a8f",
+"disposition": "low",
+"reason": "generic words only (school resource officer, sro)"
+},
+{
 "id": "b38d0142cb494c30",
 "district": "SALADO ISD",
 "state": "Texas",
@@ -90825,6 +91710,31 @@
 "seq": 3863,
 "group_key": "7d92c38ed4aec942",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "15e92ed315008b10",
+"district": "BLOOMFIELD",
+"state": "New Mexico",
+"nces_id": "3500240",
+"students": 2388,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.bsin.k12.nm.us/cms/One.aspx?portalId=138310&pageId=2152354",
+"page": null,
+"title": "School Board",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "Clans 26-27 District Wide Literacy Team 2026 New Mexico Dual Credit Program Survey Communications Flow Chart School and Community Safety Links AHERA Annual Notification Letter Bloomfield Schools 2023-2024 Report Card Sick and School Attendance Letter Calendars Depar",
+"found": "2026-12-25",
+"page_hash": "1412346524e8",
+"seq": 7204,
+"group_key": "474cae001dd10bf4",
+"text_hash": "1412346524e8",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -91250,6 +92160,31 @@
 "seq": 6691,
 "group_key": "66721e2a69ae1cd0",
 "text_hash": "6c0b08252778",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "29b34259e9eabac6",
+"district": "VAN ISD",
+"state": "Texas",
+"nces_id": "4843920",
+"students": 2358,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1879?meeting=783370",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-21",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "sonnel or to hear complaints against personnel; 551.076 Considering the deployment, specific, occasions for, or implementation of security, personnel or devices; 551.082 Considering discipline of a public school child or complaint or charge against personnel. Descript",
+"found": "2026-12-25",
+"page_hash": "fd036938c6de",
+"seq": 7208,
+"group_key": "8862923bc2dcd69b",
+"text_hash": "fd036938c6de",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
@@ -92011,6 +92946,31 @@
 "reason": "generic words only (security)"
 },
 {
+"id": "0df75e5991b7375b",
+"district": "Odyssey Charter School",
+"state": "Delaware",
+"nces_id": "1000026",
+"students": 2286,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://odysseycharterschooldel.com/documents/board%20meeting%20agendas/2026/20260520-Board-Meeting-Agenda.pdf",
+"page": 1,
+"title": "Agenda and How To Join",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Join Zoom Meeting: https://odyssey-k12-de-us.zoom.us/j/85873962600?pwd=RYHkGVev7Lnbhl4CNzF2toXxI8bb44.1 Meeting ID 858 7396 2600. Security Passcode 2026 1 All agenda items are potential action items for which a vote may be taken.",
+"found": "2026-12-25",
+"page_hash": "89415a59d74f",
+"seq": 7209,
+"group_key": "88dfbc4ebb1aeffe",
+"text_hash": "89415a59d74f",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "03cee32038d6d8cd",
 "district": "Selinsgrove Area SD",
 "state": "Pennsylvania",
@@ -92177,6 +93137,56 @@
 "seq": 6149,
 "group_key": "aec958873aa88e8c",
 "text_hash": "a814c4530004",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "3a37cbc83b1c82c9",
+"district": "Selinsgrove Area SD",
+"state": "Pennsylvania",
+"nces_id": "4221120",
+"students": 2284,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.seal-pa.org/our-district/school-board/",
+"page": null,
+"title": "School Board",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "rove Area School District Skip to content 570-374-1144 Recent News: Comprehensive Planning – Parent, Family, and Community Survey Safety Notification - 12/16/2026 2025-26 Title IV PIAA Athletic Report Beginning-of-the-Year Packets in SAPPHIRE COMMUNITY PORTAL Staff",
+"found": "2026-12-25",
+"page_hash": "28e4919adb42",
+"seq": 7210,
+"group_key": "62ef58c1c5dcf23d",
+"text_hash": "28e4919adb42",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "640ff933ccf75be2",
+"district": "Selinsgrove Area SD",
+"state": "Pennsylvania",
+"nces_id": "4221120",
+"students": 2284,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.seal-pa.org/our-district/school-board/agendas-and-minutes/",
+"page": null,
+"title": "School Board Meeting Agendas and Minutes",
+"date": "",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "rove Area School District Skip to content 570-374-1144 Recent News: Comprehensive Planning – Parent, Family, and Community Survey Safety Notification - 12/16/2026 2025-26 Title IV PIAA Athletic Report Beginning-of-the-Year Packets in SAPPHIRE COMMUNITY PORTAL Staff",
+"found": "2026-12-25",
+"page_hash": "139566a4f1d7",
+"seq": 7211,
+"group_key": "371096885503012f",
+"text_hash": "139566a4f1d7",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -94342,6 +95352,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "2476df62226afbf5",
+"district": "Richland County CUSD 1",
+"state": "Illinois",
+"nces_id": "1713290",
+"students": 2145,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/1308?meeting=780718",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "achments: ( 1 ) 4.165 Awareness and Prevention of Child Sexual Abuse and Grooming Behaviors 12/9/2026 at 10:55 AM V.I.10. * 4.170 Safety Attachments: ( 1 ) 4.170 Safety 12/9/2026 at 10:55 AM V.I.11. * 4.180 Pandemic Preparedness; Management; and Recovery Attachments: ( 1 ) 4.180 Pandemic Preparedn",
+"found": "2026-12-25",
+"page_hash": "556cedb8a110",
+"seq": 7213,
+"group_key": "96265150a6dd29dc",
+"text_hash": "556cedb8a110",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
 "id": "31334d0ce6d82164",
 "district": "Tolland School District",
 "state": "Connecticut",
@@ -95092,6 +96127,31 @@
 "reason": "generic words only (safety)"
 },
 {
+"id": "3981c42d23768359",
+"district": "New Fairfield School District",
+"state": "Connecticut",
+"nces_id": "902730",
+"students": 2123,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Agenda/newfairfield?meeting=782529",
+"page": null,
+"title": "Agenda",
+"date": "2026-12-17",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "Budget vs Actual BoE 20261130 III.B. Review Preliminary Capital Plan Attachments: ( 1 ) BOE FY28 CAPITAL NEEDS DRAFT III.C. Cybersecurity Insurance IV. ACTION ITEMS V. OTHER VI. ADJOURNMENT Web Viewer << Back to the Public Page for New Fairfield Public Schools",
+"found": "2026-12-25",
+"page_hash": "eb43c38f065b",
+"seq": 7214,
+"group_key": "d2f57b237201fa41",
+"text_hash": "eb43c38f065b",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
 "id": "3ef78b4cc18d3c20",
 "district": "Palos CCSD 118",
 "state": "Illinois",
@@ -95112,6 +96172,31 @@
 "seq": 4103,
 "group_key": "f3b8d5fe680d6694",
 "text_hash": "",
+"disposition": "low",
+"reason": "generic words only (safety)"
+},
+{
+"id": "59b2214716eb3dfa",
+"district": "Palos CCSD 118",
+"state": "Illinois",
+"nces_id": "1730600",
+"students": 2122,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/3362?meeting=767035",
+"page": null,
+"title": "Minutes",
+"date": "2026-12-15",
+"matched": [
+"safety"
+],
+"strong": false,
+"snippet": "esponsibility of the Building Principal 4:10 Fiscal and Business Management 4:80 Accounting and Audits 4:110 Transportation 4:170 Safety 5:10 Equal Employment Opportunity and Minority Recruitment 5:80 Court Duty 5:100 Staff Development Program 5:120 Employee Ethics",
+"found": "2026-12-25",
+"page_hash": "611f0072e8ca",
+"seq": 7215,
+"group_key": "f0d4c06acbc12c7e",
+"text_hash": "611f0072e8ca",
 "disposition": "low",
 "reason": "generic words only (safety)"
 },
@@ -95186,6 +96271,31 @@
 "seq": 6165,
 "group_key": "f7085e7ae969665b",
 "text_hash": "888d08a0fcdf",
+"disposition": "low",
+"reason": "generic words only (school resource officer)"
+},
+{
+"id": "a67f9b911110db6b",
+"district": "Hermantown Community Schools",
+"state": "Minnesota",
+"nces_id": "2713920",
+"students": 2118,
+"source_type": "agenda",
+"platform": "boardbook",
+"url": "https://meetings.boardbook.org/Public/Minutes/2711?meeting=778468",
+"page": null,
+"title": "Minutes",
+"date": "2026-11-23",
+"matched": [
+"school resource officer"
+],
+"strong": false,
+"snippet": "utes. VIII. Recognition of Visitor Business Discussion: No Visitor Business. IX. Administrative Report IX.A. Officer Jason Salo - School Resource Officer Update Discussion: School Resource Officer, Jason Salo, gave an update to the Board regarding his role in the school, which includes maintaining a safe learning environment",
+"found": "2026-12-25",
+"page_hash": "7024ae0a6122",
+"seq": 7216,
+"group_key": "c56b4cc060924ce3",
+"text_hash": "7024ae0a6122",
 "disposition": "low",
 "reason": "generic words only (school resource officer)"
 },
@@ -96786,6 +97896,31 @@
 "seq": 6166,
 "group_key": "81d5cf883abc8aab",
 "text_hash": "78a4a4386f06",
+"disposition": "low",
+"reason": "generic words only (sro)"
+},
+{
+"id": "baa6ac30143b95d7",
+"district": "Macomb CUSD 185",
+"state": "Illinois",
+"nces_id": "1723920",
+"students": 2075,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.macomb185.org/Archive.aspx?ADID=1002",
+"page": null,
+"title": "Most Current Regular Board Meeting Agenda",
+"date": "",
+"matched": [
+"sro"
+],
+"strong": false,
+"snippet": "&ޛ�8�@����t\u0002�(���}y ���(b�\u0003�\u0019<�����Gd�h�n]˟�U�D�]�m�?�� ����ag ȖBM�� ���5%��my���Ƚcq� �\\��(��(��(��(��(��*�����j$ٽٶ��\u0015�5�[#:i#�7�]sRO���\" x�7��R��lj&%�t�(�\b$��J�&���yl��X����\u0011�����]-\u0014QE\u0014QE\u0014QE\u0014QE\u0014QE\u0014Q\\޽ ����)\"\u0016 ?69���G\u001aE\u001a�j\u0015\u0014`\u0001ڱ�����R7R ��� ���w�> \u0012 3=�����ZTQU5 :",
+"found": "2026-12-25",
+"page_hash": "c7eeeab9430e",
+"seq": 7218,
+"group_key": "66d988bf723d7493",
+"text_hash": "c7eeeab9430e",
 "disposition": "low",
 "reason": "generic words only (sro)"
 },
@@ -104995,6 +106130,56 @@
 "seq": 6351,
 "group_key": "e79b0fc0c8405827",
 "text_hash": "6f853dc0281b",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "418fe99d470842d9",
+"district": "Liberty-Benton Local",
+"state": "Ohio",
+"nces_id": "3904744",
+"students": 1640,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.liberty-benton.org/Downloads/12-22-2026%20BOE%20Meeting%20Agenda.pdf",
+"page": 5,
+"title": "12-22-2026 BOE Meeting Agenda",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "nst an employee, official licensee or student, or if any of these individuals request a public hearing. 6. Specialized details of security arrangements. 15.1 Policy 4.3 To accomplish its job products with a governance style consistent with Board policies, the Board wi",
+"found": "2026-12-25",
+"page_hash": "90a0b458d7b8",
+"seq": 7219,
+"group_key": "25b145ebbbcd4dfe",
+"text_hash": "90a0b458d7b8",
+"disposition": "low",
+"reason": "generic words only (security)"
+},
+{
+"id": "386e9349f75278cf",
+"district": "Liberty-Benton Local",
+"state": "Ohio",
+"nces_id": "3904744",
+"students": 1640,
+"source_type": "agenda",
+"platform": "site",
+"url": "https://www.liberty-benton.org/Downloads/12-12-2026%20Special%20BOE%20Meeting%20Agenda.pdf",
+"page": 2,
+"title": "12-12-2026 Special BOE Meeting Agenda",
+"date": "",
+"matched": [
+"security"
+],
+"strong": false,
+"snippet": "with employees. 5. Matters required to be kept confidential by federal law or rules or state statutes. 6. Specialized details of security arrangements. 7. Protect the interest of an applicant or the investment or expenditure of public funds made in connection with ec",
+"found": "2026-12-25",
+"page_hash": "e6665fdf9cd2",
+"seq": 7221,
+"group_key": "9fd0b2b4fc0c7a0b",
+"text_hash": "e6665fdf9cd2",
 "disposition": "low",
 "reason": "generic words only (security)"
 },
