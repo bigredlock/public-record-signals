@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-25T11:21:04+00:00",
-"count": 3408,
+"generated": "2026-12-26T10:59:40+00:00",
+"count": 3406,
 "by_code": {
 "forbidden": 1736,
 "bot_wall": 224,
@@ -8,7 +8,7 @@
 "robots": 357,
 "site_blocked": 264,
 "no_portal_found": 638,
-"timeout": 12,
+"timeout": 10,
 "no_reader_eboard": 107,
 "no_reader_diligent": 45,
 "not_found": 17,
@@ -1563,7 +1563,7 @@
 "platform": "civicclerk",
 "url": "https://santarosacosdfl.portal.civicclerk.com/\\",
 "attempts": 0,
-"last": "2026-11-25",
+"last": "2026-12-26",
 "history": [
 {
 "agenda_url": "http://www.santarosa.k12.fl.us/",
@@ -1731,7 +1731,7 @@
 "platform": "eboard",
 "url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031361",
 "attempts": 0,
-"last": "2026-11-25",
+"last": "2026-12-26",
 "history": [
 {
 "agenda_url": "",
@@ -2314,7 +2314,7 @@
 "platform": "blocked",
 "url": "https://www.mpsomaha.org",
 "attempts": 0,
-"last": "2026-11-25",
+"last": "2026-12-26",
 "history": [
 {
 "agenda_url": "",
@@ -2525,7 +2525,7 @@
 "platform": "diligent",
 "url": "https://bossierschools.community.diligentoneplatform.com/Portal/MeetingTypeList.aspx\\",
 "attempts": 0,
-"last": "2026-11-25",
+"last": "2026-12-26",
 "history": [
 {
 "agenda_url": "",
@@ -33871,8 +33871,8 @@
 "note": "522 Server Error: <none> for url: https://www.linkmoaa.com/",
 "platform": "site",
 "url": "https://pleasantvilleschools.com/",
-"attempts": 6,
-"last": "2026-12-23"
+"attempts": 7,
+"last": "2026-12-26"
 },
 {
 "nces_id": "3610050",
@@ -34207,8 +34207,8 @@
 "note": "404 Client Error: Not Found for url: https://www.grayson.k12.va.us/school-board-boe-f45e06f7",
 "platform": "site",
 "url": "https://www.grayson.k12.va.us/school-board-boe-f45e06f7",
-"attempts": 3,
-"last": "2026-12-16"
+"attempts": 4,
+"last": "2026-12-26"
 },
 {
 "nces_id": "903536",
@@ -34711,8 +34711,8 @@
 "note": "HTTP 403 at https://www.nls.k12.mn.us/district/schoolboard",
 "platform": "site",
 "url": "https://www.nls.k12.mn.us/district/schoolboard",
-"attempts": 1,
-"last": "2026-12-10"
+"attempts": 2,
+"last": "2026-12-26"
 },
 {
 "nces_id": "1719200",
@@ -34771,8 +34771,8 @@
 "note": "HTTP 403 at https://go.boarddocs.com/ca/mpesd/Board.nsf/Public | fallback: Blocked",
 "platform": "boarddocs",
 "url": "https://go.boarddocs.com/ca/mpesd/Board.nsf/Public",
-"attempts": 1,
-"last": "2026-12-10"
+"attempts": 2,
+"last": "2026-12-26"
 },
 {
 "nces_id": "1301530",
@@ -34963,8 +34963,8 @@
 "note": "404 Client Error: Not Found for url: https://www.mastschools.org/o/masti/page/boardmeetingstream",
 "platform": "site",
 "url": "https://www.mastschools.org/o/masti/page/boardmeetingstream",
-"attempts": 3,
-"last": "2026-12-16"
+"attempts": 4,
+"last": "2026-12-26"
 },
 {
 "nces_id": "3905018",
@@ -35524,11 +35524,11 @@
 "state": "New York",
 "students": 1437,
 "code": "timeout",
-"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7f1ea80756a0>, 'C",
+"note": "HTTPConnectionPool(host='www.ryeneck.k12.ny.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ryeneck.k12.ny.us', port=80) at 0x7f90f4a9e840>, 'C",
 "platform": "site",
 "url": "http://www.ryeneck.k12.ny.us/",
-"attempts": 13,
-"last": "2026-12-24"
+"attempts": 14,
+"last": "2026-12-26"
 },
 {
 "nces_id": "1704050",
@@ -38031,18 +38031,6 @@
 "last": "2026-12-17"
 },
 {
-"nces_id": "4835740",
-"district": "PRAIRILAND ISD",
-"state": "Texas",
-"students": 1105,
-"code": "timeout",
-"note": "HTTPSConnectionPool(host='meetings.boardbook.org', port=443): Read timed out. (read timeout=25)",
-"platform": "boardbook",
-"url": "https://meetings.boardbook.org/Public/Organization/2317",
-"attempts": 1,
-"last": "2026-12-24"
-},
-{
 "nces_id": "3616170",
 "district": "AUSABLE VALLEY CENTRAL SCHOOL DISTRICT",
 "state": "New York",
@@ -38065,18 +38053,6 @@
 "url": "",
 "attempts": 0,
 "last": "2026-12-12"
-},
-{
-"nces_id": "2623910",
-"district": "Millington Community Schools",
-"state": "Michigan",
-"students": 1102,
-"code": "timeout",
-"note": "HTTPSConnectionPool(host='meetings.boardbook.org', port=443): Read timed out. (read timeout=25)",
-"platform": "boardbook",
-"url": "https://meetings.boardbook.org/Public/Organization/2551",
-"attempts": 1,
-"last": "2026-12-24"
 },
 {
 "nces_id": "5308100",

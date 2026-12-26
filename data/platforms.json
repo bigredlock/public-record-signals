@@ -1484,8 +1484,8 @@
 },
 "1201650": {
 "agenda_url": "https://santarosacosdfl.portal.civicclerk.com/\\",
-"checked": "2026-11-25",
-"fallback": "https://www.santarosaschools.org/page/our-school-board",
+"checked": "2026-12-26",
+"fallback": "https://www.santarosaschools.org/",
 "history": [
 {
 "agenda_url": "http://www.santarosa.k12.fl.us/",
@@ -1753,18 +1753,22 @@
 "platform": "site"
 },
 "1300420": {
-"agenda_url": "https://simbli.eboardsolutions.com/AboutUs/AboutUs.aspx?S=4013&amp;TID=1",
-"checked": "2026-11-25",
-"fallback": "https://www.bcsdk12.net/",
+"agenda_url": "https://www.bcsdk12.net",
+"checked": "2026-12-26",
 "history": [
 {
 "agenda_url": "http://www.bibb.k12.ga.us",
 "platform": "none",
 "until": "2026-11-25"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/AboutUs/AboutUs.aspx?S=4013&amp;TID=1",
+"platform": "eboard",
+"until": "2026-12-26"
 }
 ],
-"note": "",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.bcsdk12.net",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.bcsdk12.net"
 },
@@ -2043,7 +2047,7 @@
 },
 "1301410": {
 "agenda_url": "https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031361",
-"checked": "2026-11-25",
+"checked": "2026-12-26",
 "fallback": "https://www.ccboe.net/apps/pages/index.jsp?uREC_ID=1197232&type=d&pREC_ID=1438919",
 "history": [
 {
@@ -2849,18 +2853,22 @@
 "web_tried": "http://www.rabun.k12.ga.us"
 },
 "1304380": {
-"agenda_url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=4137&amp;revid=plusN9z4sxop9qO5pBQQe7kNg==&amp;ptid=amIgTZiB9plushNjl6WXhfiOQ==&amp;secid=p6v70fD4K8ukRv6vtplusTtSg==&amp;PG=6&amp;IRP=0",
-"checked": "2026-11-25",
-"fallback": "https://www.rcboe.org/about-us12/board-of-education/board",
+"agenda_url": "https://www.rcboe.org",
+"checked": "2026-12-26",
 "history": [
 {
 "agenda_url": "",
 "platform": "none",
 "until": "2026-11-25"
+},
+{
+"agenda_url": "https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=4137&amp;revid=plusN9z4sxop9qO5pBQQe7kNg==&amp;ptid=amIgTZiB9plushNjl6WXhfiOQ==&amp;secid=p6v70fD4K8ukRv6vtplusTtSg==&amp;PG=6&amp;IRP=0",
+"platform": "eboard",
+"until": "2026-12-26"
 }
 ],
-"note": "",
-"platform": "eboard",
+"note": "HTTP 403 at https://www.rcboe.org",
+"platform": "blocked",
 "web_source": "override",
 "web_tried": "https://www.rcboe.org"
 },
@@ -10555,7 +10563,7 @@
 },
 "2200270": {
 "agenda_url": "https://bossierschools.community.diligentoneplatform.com/Portal/MeetingTypeList.aspx\\",
-"checked": "2026-11-25",
+"checked": "2026-12-26",
 "fallback": "https://www.bossierschools.org/page/school-board",
 "history": [
 {
@@ -19581,7 +19589,7 @@
 },
 "3173740": {
 "agenda_url": "https://www.mpsomaha.org",
-"checked": "2026-11-25",
+"checked": "2026-12-26",
 "history": [
 {
 "agenda_url": "",
